@@ -1,0 +1,2873 @@
+{
+ "source": "agtwood.ru",
+ "date": "2026-12-02",
+ "decors": [
+  {
+   "code": "3051",
+   "id": "agt-3051",
+   "name": "Оливково зеленый",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/caretta-green",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#626c4a"
+  },
+  {
+   "code": "3052",
+   "id": "agt-3052",
+   "name": "Комфортный серый",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/comfort-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#969590"
+  },
+  {
+   "code": "3064",
+   "id": "agt-3064",
+   "name": "Кроко Крем",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/croco-cream",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#efebe5",
+   "span": 600
+  },
+  {
+   "code": "3063",
+   "id": "agt-3063",
+   "name": "Кроко серый",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/croco-grey",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#9d9993",
+   "span": 600
+  },
+  {
+   "code": "3049",
+   "id": "agt-3049",
+   "name": "Глубокий синий",
+   "collection": "3P",
+   "surface": "Mat",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/deep-blue",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#333b48"
+  },
+  {
+   "code": "3048",
+   "id": "agt-3048",
+   "name": "Элитный серый",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/elite-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#434343"
+  },
+  {
+   "code": "3054",
+   "id": "agt-3054",
+   "name": "Кроко синий",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/latte-cream",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#ebdabe"
+  },
+  {
+   "code": "3050",
+   "id": "agt-3050",
+   "name": "Листовой зеленый",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/leaf-green",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#495a52"
+  },
+  {
+   "code": "3066",
+   "id": "agt-3066",
+   "name": "Светло-серая лимба",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/limba-light-grey",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#c6c2b7",
+   "span": 400
+  },
+  {
+   "code": "3047",
+   "id": "agt-3047",
+   "name": "Ночной черный",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/night-black",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#0d0f0e"
+  },
+  {
+   "code": "3055",
+   "id": "agt-3055",
+   "name": "Полярный белый",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/polar-white",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#fbfaf6"
+  },
+  {
+   "code": "3069",
+   "id": "agt-3069",
+   "name": "Сланцевый бежевый",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/slate-beige",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#ac9e8c",
+   "span": 600
+  },
+  {
+   "code": "3058",
+   "id": "agt-3058",
+   "name": "Сланцевый коричневый",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/slate-coffee",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#645f57",
+   "span": 600
+  },
+  {
+   "code": "3056",
+   "id": "agt-3056",
+   "name": "Сланцевый кремовый",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/slate-cream",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#d2c7b7",
+   "span": 600
+  },
+  {
+   "code": "3057",
+   "id": "agt-3057",
+   "name": "Сланцевый серый",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/slate-gray",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#42403a",
+   "span": 600
+  },
+  {
+   "code": "3059",
+   "id": "agt-3059",
+   "name": "Светлый текстиль",
+   "collection": "3P",
+   "surface": "текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/textile-light",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#e5e3da",
+   "span": 600
+  },
+  {
+   "code": "3060",
+   "id": "agt-3060",
+   "name": "Текстиль визон",
+   "collection": "3P",
+   "surface": "текстурный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/textile-vison",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#a8a598",
+   "span": 600
+  },
+  {
+   "code": "3071",
+   "id": "agt-3071",
+   "name": "Серый тимбер",
+   "collection": "3P",
+   "surface": "текстурный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/timber-grey",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#716b5f",
+   "span": 400
+  },
+  {
+   "code": "3061",
+   "id": "agt-3061",
+   "name": "Светлый тимбер",
+   "collection": "3P",
+   "surface": "текстурный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/timber-light",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#c3b9a4",
+   "span": 400
+  },
+  {
+   "code": "3053",
+   "id": "agt-3053",
+   "name": "Винтажный бежевый",
+   "collection": "3P",
+   "surface": "матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/3p-panel/vintage-beige",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#cec6b1"
+  },
+  {
+   "code": "3025",
+   "id": "agt-3025",
+   "name": "горький шоколад",
+   "collection": "Supramat",
+   "surface": "Mat",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/bitter",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#312624"
+  },
+  {
+   "code": "3014",
+   "id": "agt-3014",
+   "name": "облачно-серый",
+   "collection": "Supramat",
+   "surface": "Mat",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/cloudy-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#4b4e55"
+  },
+  {
+   "code": "3023",
+   "id": "agt-3023",
+   "name": "серый дельфин",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/dolphin-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#474745"
+  },
+  {
+   "code": "3029",
+   "id": "agt-3029",
+   "name": "Пасифик",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/glamorous-pacific",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#234c50"
+  },
+  {
+   "code": "3021",
+   "id": "agt-3021",
+   "name": "ледяной серый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/ice-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#bdc2c6"
+  },
+  {
+   "code": "3028",
+   "id": "agt-3028",
+   "name": "жемчужно-белый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/inci-pearl-white",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#fafafa"
+  },
+  {
+   "code": "3011",
+   "id": "agt-3011",
+   "name": "Лондонский синий",
+   "collection": "Supramat",
+   "surface": "Mat",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/london-blue",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#0f2435"
+  },
+  {
+   "code": "3015",
+   "id": "agt-3015",
+   "name": "пастельно-зеленый",
+   "collection": "Supramat",
+   "surface": "Mat",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/macaron-green",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#8c9791"
+  },
+  {
+   "code": "3013",
+   "id": "agt-3013",
+   "name": "бежевый бриз",
+   "collection": "Supramat",
+   "surface": "Mat",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/meltem-bej",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#cacabe"
+  },
+  {
+   "code": "3018",
+   "id": "agt-3018",
+   "name": "лунный свет",
+   "collection": "Supramat",
+   "surface": "Mat",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/moonlight",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#eaebed"
+  },
+  {
+   "code": "3027",
+   "id": "agt-3027",
+   "name": "лесной зеленый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/orman-yesili",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#45544d"
+  },
+  {
+   "code": "3010",
+   "id": "agt-3010",
+   "name": "жемчужно-черный",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/pearl-black",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#1b1e25"
+  },
+  {
+   "code": "3024",
+   "id": "agt-3024",
+   "name": "галечно-серый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/pebble-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#616267"
+  },
+  {
+   "code": "3016",
+   "id": "agt-3016",
+   "name": "розовая ромашка",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/pembe-papatya",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#be9d94"
+  },
+  {
+   "code": "3022",
+   "id": "agt-3022",
+   "name": "роял серый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/royal-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#5e5d5b"
+  },
+  {
+   "code": "3026",
+   "id": "agt-3026",
+   "name": "рустикальный красный",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/rustic-red",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#532527"
+  },
+  {
+   "code": "3020",
+   "id": "agt-3020",
+   "name": "сафари-серый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/safari-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#a4a2a3"
+  },
+  {
+   "code": "3019",
+   "id": "agt-3019",
+   "name": "песочно-кремовый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/sahara-cream",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#c8bfae"
+  },
+  {
+   "code": "3012",
+   "id": "agt-3012",
+   "name": "снежно-белый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/snow-white",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#ffffff"
+  },
+  {
+   "code": "3017",
+   "id": "agt-3017",
+   "name": "вневременной серый",
+   "collection": "Supramat",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/supramat-panel/timeless-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#898d96"
+  },
+  {
+   "code": "3079",
+   "id": "agt-3079",
+   "name": "Деревянный дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/ahsap-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#6d4b2d",
+   "span": 400
+  },
+  {
+   "code": "3042",
+   "id": "agt-3042",
+   "name": "Акра дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/akra-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#676359",
+   "span": 400
+  },
+  {
+   "code": "3043",
+   "id": "agt-3043",
+   "name": "Аляска дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/alaska-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#eaece9",
+   "span": 400
+  },
+  {
+   "code": "3081",
+   "id": "agt-3081",
+   "name": "Ардуаз",
+   "collection": "Trendy",
+   "surface": "Текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/ardoise",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#26262c",
+   "span": 600
+  },
+  {
+   "code": "3039",
+   "id": "agt-3039",
+   "name": "Дельфийский дуб",
+   "collection": "Trendy",
+   "surface": "Синхронное тиснение",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/delphi-mese",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#cea989",
+   "span": 400
+  },
+  {
+   "code": "3078",
+   "id": "agt-3078",
+   "name": "Фрезерованный дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/freze-mese",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#8f7f6a",
+   "span": 400
+  },
+  {
+   "code": "3109",
+   "id": "agt-3109",
+   "name": "Графитово-серый",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/graphite-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#3e403c"
+  },
+  {
+   "code": "6013",
+   "id": "agt-6013",
+   "name": "ХГ светло-серый",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-acik-gri",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#eff0eb"
+  },
+  {
+   "code": "6022",
+   "id": "agt-6022",
+   "name": "ХГ Антрацит",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-anthracite",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#282725"
+  },
+  {
+   "code": "647",
+   "id": "agt-647",
+   "name": "ХГ Бьянко",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-bianco",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#fffae7"
+  },
+  {
+   "code": "6021",
+   "id": "agt-6021",
+   "name": "ХГ Хромовый серый",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-chrome-gray",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#77827e"
+  },
+  {
+   "code": "6017",
+   "id": "agt-6017",
+   "name": "ХГ Холодный серый",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-cool-gri",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#525357"
+  },
+  {
+   "code": "605",
+   "id": "agt-605",
+   "name": "ХГ Кремовый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-cream",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#fef8ed"
+  },
+  {
+   "code": "6008",
+   "id": "agt-6008",
+   "name": "ХГ Делюкс Серый",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-deluxe-gray",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#d6cec3"
+  },
+  {
+   "code": "6015",
+   "id": "agt-6015",
+   "name": "ХГ Алмазный серый",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-elmas-gri",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#908f89"
+  },
+  {
+   "code": "6007",
+   "id": "agt-6007",
+   "name": "ХГ Эфес Белый",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-ephesus-white",
+   "finish": "глянец",
+   "kind": "material",
+   "color": "#f5f5ef",
+   "span": 600
+  },
+  {
+   "code": "678",
+   "id": "agt-678",
+   "name": "ХГ Галакси Кремовый",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-galaxy-cream",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#feefce"
+  },
+  {
+   "code": "640",
+   "id": "agt-640",
+   "name": "ХГ Галакси Медовый",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-galaxy-honey-mist",
+   "finish": "глянец",
+   "kind": "material",
+   "color": "#b49e7d",
+   "span": 600
+  },
+  {
+   "code": "670",
+   "id": "agt-670",
+   "name": "ХГ Галакси Белый",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-galaxy-white",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#f6fafb"
+  },
+  {
+   "code": "608",
+   "id": "agt-608",
+   "name": "ХГ Металлический антрацит",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-metallic-anthracite",
+   "finish": "глянец",
+   "kind": "material",
+   "color": "#4a4e4f",
+   "span": 600
+  },
+  {
+   "code": "699",
+   "id": "agt-699",
+   "name": "ХГ Белый металлик",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-metallic-white",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#efeee1"
+  },
+  {
+   "code": "627",
+   "id": "agt-627",
+   "name": "ХГ Милано Грецкий орех",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-milano-walnut",
+   "finish": "глянец",
+   "kind": "wood",
+   "color": "#725830",
+   "span": 400
+  },
+  {
+   "code": "6002",
+   "id": "agt-6002",
+   "name": "ХГ Новый черный",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-new-black",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#000003"
+  },
+  {
+   "code": "878",
+   "id": "agt-878",
+   "name": "ХГ Новый Визон",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-new-vison",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#a6967d"
+  },
+  {
+   "code": "6016",
+   "id": "agt-6016",
+   "name": "ХГ Оникс серый",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-onyx-gri",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#b6bab7"
+  },
+  {
+   "code": "6019",
+   "id": "agt-6019",
+   "name": "ХГ Торос Сиях Мермер",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-toros-black-marble",
+   "finish": "глянец",
+   "kind": "stone",
+   "color": "#31302f",
+   "span": 600
+  },
+  {
+   "code": "6018",
+   "id": "agt-6018",
+   "name": "ХГ Торос Белый мрамор",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-toros-white-marble",
+   "finish": "глянец",
+   "kind": "stone",
+   "color": "#efefef",
+   "span": 600
+  },
+  {
+   "code": "6020",
+   "id": "agt-6020",
+   "name": "ХГ Трендовый серый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-trend-gray",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#ced0c8"
+  },
+  {
+   "code": "623",
+   "id": "agt-623",
+   "name": "ХГ Визон",
+   "collection": "Trendy",
+   "surface": "Parlak",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-vison",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#b7b1a0"
+  },
+  {
+   "code": "601",
+   "id": "agt-601",
+   "name": "ХГ Белый",
+   "collection": "Trendy",
+   "surface": "Глянцевый",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/hg-white",
+   "finish": "глянец",
+   "kind": "uni",
+   "color": "#fdfcf7"
+  },
+  {
+   "code": "3077",
+   "id": "agt-3077",
+   "name": "Дымчатый дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/isli-mese",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#4d3f32",
+   "span": 400
+  },
+  {
+   "code": "3076",
+   "id": "agt-3076",
+   "name": "Классический дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/klasik-mese",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#dcbf8f",
+   "span": 400
+  },
+  {
+   "code": "390",
+   "id": "agt-390",
+   "name": "Матовый студийный серый",
+   "collection": "Trendy",
+   "surface": "Matte",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/mat-stone-gri",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#aeb7a2",
+   "span": 600
+  },
+  {
+   "code": "385",
+   "id": "agt-385",
+   "name": "Матовый кремовый кашемир",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/matt-cashmere-cream",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#8f8b80"
+  },
+  {
+   "code": "384",
+   "id": "agt-384",
+   "name": "Матовый золотистый кашемир",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/matt-cashmere-gold",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#3f362a",
+   "span": 600
+  },
+  {
+   "code": "387",
+   "id": "agt-387",
+   "name": "Матовый серый кашемир",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/matt-cashmere-gray",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#8f8b80"
+  },
+  {
+   "code": "383",
+   "id": "agt-383",
+   "name": "Матовый белый кашемир",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/matt-cashmere-white",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#f5f5fe"
+  },
+  {
+   "code": "391",
+   "id": "agt-391",
+   "name": "Матовый бежевый камень",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/matt-stone-beige",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#d4d7bf",
+   "span": 600
+  },
+  {
+   "code": "3032",
+   "id": "agt-3032",
+   "name": "Матовый каменный лофт",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/matt-stone-loft",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#6c6861",
+   "span": 600
+  },
+  {
+   "code": "399",
+   "id": "agt-399",
+   "name": "Матовый студийный серый",
+   "collection": "Trendy",
+   "surface": "Синхронное тиснение",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/matt-studio-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#9ea1a0"
+  },
+  {
+   "code": "397",
+   "id": "agt-397",
+   "name": "Дуб Нэчурал Тач",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/natural-touch-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#bb9265",
+   "span": 400
+  },
+  {
+   "code": "3111",
+   "id": "agt-3111",
+   "name": "Орбит Инокс",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/orbit-inox",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#9e998a",
+   "span": 600
+  },
+  {
+   "code": "3041",
+   "id": "agt-3041",
+   "name": "Перу дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/peru-mese",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#896b47",
+   "span": 400
+  },
+  {
+   "code": "395",
+   "id": "agt-395",
+   "name": "Пикассо Золото",
+   "collection": "Trendy",
+   "surface": "Металлик",
+   "roughness": 0.35,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/picasso-gold",
+   "finish": "металлик",
+   "kind": "material",
+   "color": "#a78d55",
+   "span": 600
+  },
+  {
+   "code": "394",
+   "id": "agt-394",
+   "name": "Пикассо Инокс",
+   "collection": "Trendy",
+   "surface": "Металлик",
+   "roughness": 0.35,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/picasso-inoks",
+   "finish": "металлик",
+   "kind": "material",
+   "color": "#86745e",
+   "span": 600
+  },
+  {
+   "code": "3080",
+   "id": "agt-3080",
+   "name": "Перламутровый мрамор",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/sedefli-mermer",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#e8e7e8",
+   "span": 600
+  },
+  {
+   "code": "3108",
+   "id": "agt-3108",
+   "name": "Пикассо Инокс",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/silk-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#6e7879"
+  },
+  {
+   "code": "740",
+   "id": "agt-740",
+   "name": "Софт Тач бежево-серый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-beige-grey",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#676957"
+  },
+  {
+   "code": "723",
+   "id": "agt-723",
+   "name": "Софт Тач Черный",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-black",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#000002"
+  },
+  {
+   "code": "738",
+   "id": "agt-738",
+   "name": "Софт Тач терракотовый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-clay",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#8f503f"
+  },
+  {
+   "code": "730",
+   "id": "agt-730",
+   "name": "Софт Тач Кремовый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-cream",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#e2e0d1"
+  },
+  {
+   "code": "729",
+   "id": "agt-729",
+   "name": "Софт Тач Новый серый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-new-gray",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#c2bea6"
+  },
+  {
+   "code": "736",
+   "id": "agt-736",
+   "name": "Софт Тач Синий океан",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-ocean-blue",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#6593aa"
+  },
+  {
+   "code": "735",
+   "id": "agt-735",
+   "name": "Софт Тач Мятно-зеленый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-relax-green",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#a6c6b9"
+  },
+  {
+   "code": "728",
+   "id": "agt-728",
+   "name": "Софт Тач Скально-серый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-rock-gray",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#868774"
+  },
+  {
+   "code": "737",
+   "id": "agt-737",
+   "name": "Софт Тач Сиена Древесный",
+   "collection": "Trendy",
+   "surface": "Металлик",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-siena-wood",
+   "finish": "суперматовый",
+   "kind": "wood",
+   "color": "#6a5544",
+   "span": 400
+  },
+  {
+   "code": "726",
+   "id": "agt-726",
+   "name": "Софт Тач Серый шторм",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-storm-gray",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#4b544c"
+  },
+  {
+   "code": "732",
+   "id": "agt-732",
+   "name": "Софт Тач Визон",
+   "collection": "Trendy",
+   "surface": "Текстурированный",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-vison",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#bfa88e"
+  },
+  {
+   "code": "734",
+   "id": "agt-734",
+   "name": "Софт Тач Белый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-white",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#fefffa"
+  },
+  {
+   "code": "739",
+   "id": "agt-739",
+   "name": "Софт Тач терракотовый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/soft-touch-yellow",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#f8ba17"
+  },
+  {
+   "code": "6023",
+   "id": "agt-6023",
+   "name": "Спектрум светлый",
+   "collection": "Trendy",
+   "surface": "Металлик",
+   "roughness": 0.35,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/spektrum-acik",
+   "finish": "металлик",
+   "kind": "uni",
+   "color": "#8a8279"
+  },
+  {
+   "code": "6024",
+   "id": "agt-6024",
+   "name": "Спектрум темный",
+   "collection": "Trendy",
+   "surface": "Металлик",
+   "roughness": 0.35,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/spektrum-koyu",
+   "finish": "металлик",
+   "kind": "uni",
+   "color": "#958881"
+  },
+  {
+   "code": "6025",
+   "id": "agt-6025",
+   "name": "Спектрум синий",
+   "collection": "Trendy",
+   "surface": "Металлик",
+   "roughness": 0.35,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/spektrum-mavi",
+   "finish": "металлик",
+   "kind": "uni",
+   "color": "#777a74"
+  },
+  {
+   "code": "6026",
+   "id": "agt-6026",
+   "name": "Спектрум розовый",
+   "collection": "Trendy",
+   "surface": "Металлик",
+   "roughness": 0.35,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/spektrum-rose",
+   "finish": "металлик",
+   "kind": "uni",
+   "color": "#867566"
+  },
+  {
+   "code": "3001",
+   "id": "agt-3001",
+   "name": "Супер матовый светло-серый",
+   "collection": "Trendy",
+   "surface": "",
+   "roughness": 0.75,
+   "size": "",
+   "thickness": "",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/super-mat-acik-gri",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#f8f9f4"
+  },
+  {
+   "code": "398",
+   "id": "agt-398",
+   "name": "Супер матовый светло-кремовый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.75,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/super-mat-acik-krem",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#f5eee4"
+  },
+  {
+   "code": "3006",
+   "id": "agt-3006",
+   "name": "Супер матовый галактический белый",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.75,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/super-mat-galaksi-beyaz",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#f8fbf7"
+  },
+  {
+   "code": "3033",
+   "id": "agt-3033",
+   "name": "Супер Матовый галактический серый",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.75,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/super-matt-galaxy-grey",
+   "finish": "суперматовый",
+   "kind": "material",
+   "color": "#747478",
+   "span": 600
+  },
+  {
+   "code": "3037",
+   "id": "agt-3037",
+   "name": "Техас Дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/teksas-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#63503f",
+   "span": 400
+  },
+  {
+   "code": "3075",
+   "id": "agt-3075",
+   "name": "Токио Белый",
+   "collection": "Trendy",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/tokyo-beyaz",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#eeeae5",
+   "span": 600
+  },
+  {
+   "code": "3074",
+   "id": "agt-3074",
+   "name": "Токио Серый",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/tokyo-gri",
+   "finish": "матовый",
+   "kind": "material",
+   "color": "#b8b4a8",
+   "span": 600
+  },
+  {
+   "code": "389",
+   "id": "agt-389",
+   "name": "Толедо Темное дерево",
+   "collection": "Trendy",
+   "surface": "Текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/toledo-dark-wood",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#43372c",
+   "span": 400
+  },
+  {
+   "code": "388",
+   "id": "agt-388",
+   "name": "Толедо Светлое дерево",
+   "collection": "Trendy",
+   "surface": "Текстурированный",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "18 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/toledo-light-wood",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#8d7761",
+   "span": 400
+  },
+  {
+   "code": "3038",
+   "id": "agt-3038",
+   "name": "Вермонт Дуб",
+   "collection": "Trendy",
+   "surface": "Перламутровый",
+   "roughness": 0.5,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/panel/trendy-panel/vermont-mese",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#46403a",
+   "span": 400
+  },
+  {
+   "code": "L159",
+   "id": "agt-l159",
+   "name": "Вавилонский дуб",
+   "collection": "МДФ-Лам",
+   "surface": "Матовая сосна, Матовая древесина",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/babylon-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#997a54",
+   "span": 400
+  },
+  {
+   "code": "L030",
+   "id": "agt-l030",
+   "name": "Бамбук",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/bambu",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#ba8356",
+   "span": 400
+  },
+  {
+   "code": "L002",
+   "id": "agt-l002",
+   "name": "Бьянко",
+   "collection": "МДФ-Лам",
+   "surface": "Matto,NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/bianco",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#e7e0cf"
+  },
+  {
+   "code": "L003",
+   "id": "agt-l003",
+   "name": "Черный",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/black",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#19181d"
+  },
+  {
+   "code": "L152",
+   "id": "agt-l152",
+   "name": "Каппадокия кремовый",
+   "collection": "МДФ-Лам",
+   "surface": "Матовый, NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/cappadocia-cream",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#aca8a7"
+  },
+  {
+   "code": "L154",
+   "id": "agt-l154",
+   "name": "Угольно-серый",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, M.Wood",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/carbon-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#262626"
+  },
+  {
+   "code": "L051",
+   "id": "agt-l051",
+   "name": "Корсико",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/corsico",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#876945",
+   "span": 400
+  },
+  {
+   "code": "L160",
+   "id": "agt-l160",
+   "name": "Дуб Коста",
+   "collection": "МДФ-Лам",
+   "surface": "M.Wood, Freze",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/costa-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#876945",
+   "span": 400
+  },
+  {
+   "code": "L146",
+   "id": "agt-l146",
+   "name": "Темный антрацит",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/dark-anthracite",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#5a5c5b"
+  },
+  {
+   "code": "L157",
+   "id": "agt-l157",
+   "name": "Фоссильный серый",
+   "collection": "МДФ-Лам",
+   "surface": "Матовый, Матовая древесина",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/fossil-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#868774"
+  },
+  {
+   "code": "L032",
+   "id": "agt-l032",
+   "name": "Немецкий дуб",
+   "collection": "МДФ-Лам",
+   "surface": "HGS, M.Pine",
+   "roughness": 0.08,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/german-oak",
+   "finish": "глянец",
+   "kind": "wood",
+   "color": "#b5a494",
+   "span": 400
+  },
+  {
+   "code": "L143",
+   "id": "agt-l143",
+   "name": "Гиза",
+   "collection": "МДФ-Лам",
+   "surface": "M.Pine",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/giza",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#ac8d6f",
+   "span": 400
+  },
+  {
+   "code": "L034",
+   "id": "agt-l034",
+   "name": "Золотой дуб",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, HGS, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/golden-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#c6ab93",
+   "span": 400
+  },
+  {
+   "code": "L145",
+   "id": "agt-l145",
+   "name": "Бежевый Гранд",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/grand-bej",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#a4978e"
+  },
+  {
+   "code": "L151",
+   "id": "agt-l151",
+   "name": "Серый Джаз",
+   "collection": "МДФ-Лам",
+   "surface": "Матовый, Матовая древесина",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/jazz-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#95989d"
+  },
+  {
+   "code": "L155",
+   "id": "agt-l155",
+   "name": "Cвинцово-серый",
+   "collection": "МДФ-Лам",
+   "surface": "Матовый, Матовая древесина",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/lead-grey",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#1f1f21"
+  },
+  {
+   "code": "L031",
+   "id": "agt-l031",
+   "name": "Светлый орех",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/light-walnut",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#8c664d",
+   "span": 400
+  },
+  {
+   "code": "L139",
+   "id": "agt-l139",
+   "name": "Мармара Черный",
+   "collection": "МДФ-Лам",
+   "surface": "Matto",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/marmara-black",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#363732",
+   "span": 600
+  },
+  {
+   "code": "L140",
+   "id": "agt-l140",
+   "name": "Мармара Этра",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, HGS",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/marmara-etra",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#f2eadf",
+   "span": 600
+  },
+  {
+   "code": "L138",
+   "id": "agt-l138",
+   "name": "Мармара Серый",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/marmara-gray",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#c1bbb0",
+   "span": 600
+  },
+  {
+   "code": "L158",
+   "id": "agt-l158",
+   "name": "Мармара ритмичный белый",
+   "collection": "МДФ-Лам",
+   "surface": "Матовый",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/marmara-rhythmic-white",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#e0e0e0",
+   "span": 600
+  },
+  {
+   "code": "L170",
+   "id": "agt-l170",
+   "name": "Белый туман",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, HGS",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/mist-white",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#cfd0d1"
+  },
+  {
+   "code": "L053",
+   "id": "agt-l053",
+   "name": "Монтебелло",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/montebello",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#d2bea7",
+   "span": 400
+  },
+  {
+   "code": "L133",
+   "id": "agt-l133",
+   "name": "Пера",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/pera",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#9f8257",
+   "span": 400
+  },
+  {
+   "code": "L144",
+   "id": "agt-l144",
+   "name": "Сапфировый серый",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/safir-gri",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#bab2a5"
+  },
+  {
+   "code": "L153",
+   "id": "agt-l153",
+   "name": "Сепия с линейной текстурой",
+   "collection": "МДФ-Лам",
+   "surface": "Матовый, NTR",
+   "roughness": 0.65,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/sepia-line",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#b79068",
+   "span": 400
+  },
+  {
+   "code": "L156",
+   "id": "agt-l156",
+   "name": "Софт Тач мятный",
+   "collection": "МДФ-Лам",
+   "surface": "Матовый, Матовая древесина",
+   "roughness": 0.8,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/soft-touch-mint",
+   "finish": "суперматовый",
+   "kind": "uni",
+   "color": "#535955"
+  },
+  {
+   "code": "L019",
+   "id": "agt-l019",
+   "name": "Тик",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/tik",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#ab8a66",
+   "span": 400
+  },
+  {
+   "code": "L161",
+   "id": "agt-l161",
+   "name": "Дуб Торонто",
+   "collection": "МДФ-Лам",
+   "surface": "M.Wood, Freze",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/toronto-oak",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#8c7866",
+   "span": 400
+  },
+  {
+   "code": "L126",
+   "id": "agt-l126",
+   "name": "Тоскана",
+   "collection": "МДФ-Лам",
+   "surface": "M.Pine",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/toskana",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#bb9a6c",
+   "span": 400
+  },
+  {
+   "code": "L171",
+   "id": "agt-l171",
+   "name": "Травертин цвета слоновой кости",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, NTR",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/traverten-fildisi",
+   "finish": "матовый",
+   "kind": "stone",
+   "color": "#c3b5a0",
+   "span": 600
+  },
+  {
+   "code": "L020",
+   "id": "agt-l020",
+   "name": "Табак",
+   "collection": "МДФ-Лам",
+   "surface": "NTR, M.Pine",
+   "roughness": 0.6,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/tutun",
+   "finish": "матовый",
+   "kind": "wood",
+   "color": "#9f8257",
+   "span": 400
+  },
+  {
+   "code": "L001",
+   "id": "agt-l001",
+   "name": "Белый",
+   "collection": "МДФ-Лам",
+   "surface": "Matto, HGS",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/white",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#e3e2e0"
+  },
+  {
+   "code": "L168",
+   "id": "agt-l168",
+   "name": "Оливковый камень",
+   "collection": "МДФ-Лам",
+   "surface": "Matto",
+   "roughness": 0.55,
+   "size": "",
+   "thickness": "8 mm",
+   "uses": [
+    "walls",
+    "furniture"
+   ],
+   "url": "https://www.agtwood.ru/products/panel/mdf-lam/zeytin-tasi",
+   "finish": "матовый",
+   "kind": "uni",
+   "color": "#4f686d"
+  }
+ ],
+ "profiles": [
+  {
+   "code": "ЛБ-5014-Акустик",
+   "id": "agt-lb-5014-acoustic",
+   "name": "рейки на войлоке, ламель 134 мм",
+   "width": 134,
+   "thickness": "18 mm",
+   "shape": {
+    "type": "felt",
+    "count": 2,
+    "gap": 27
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/acoustic-wall-covering/lb-5014-acoustic"
+  },
+  {
+   "code": "ЛБ 3771-Y",
+   "id": "agt-3771-y",
+   "name": "пазы, ламель 126 мм",
+   "width": 126,
+   "thickness": "18 mm",
+   "shape": {
+    "type": "grooves",
+    "count": 3,
+    "gap": 9
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/3771-y"
+  },
+  {
+   "code": "ЛБ-2003",
+   "id": "agt-lb-2003",
+   "name": "пазы, ламель 216 мм",
+   "width": 216,
+   "thickness": "",
+   "shape": {
+    "type": "grooves",
+    "count": 1,
+    "gap": 4
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-2003"
+  },
+  {
+   "code": "ЛБ-2050",
+   "id": "agt-lb-2050",
+   "name": "желобки, ламель 144 мм",
+   "width": 144,
+   "thickness": "18 mm",
+   "shape": {
+    "type": "concave",
+    "count": 4
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-2050"
+  },
+  {
+   "code": "ЛБ-2200-M",
+   "id": "agt-lb-2200-m",
+   "name": "валики, ламель 106 мм",
+   "width": 106,
+   "thickness": "18 mm",
+   "shape": {
+    "type": "convex",
+    "count": 4
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-2200-m"
+  },
+  {
+   "code": "ЛБ-2250",
+   "id": "agt-lb-2250",
+   "name": "желобки, ламель 115 мм",
+   "width": 115,
+   "thickness": "12 mm",
+   "shape": {
+    "type": "concave",
+    "count": 3
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-2250"
+  },
+  {
+   "code": "ЛБ-3771",
+   "id": "agt-lb-3771",
+   "name": "пазы, ламель 120 мм",
+   "width": 120,
+   "thickness": "18 mm",
+   "shape": {
+    "type": "grooves",
+    "count": 3,
+    "gap": 9
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-3771"
+  },
+  {
+   "code": "ЛБ-3786",
+   "id": "agt-lb-3786",
+   "name": "пазы, ламель 195 мм",
+   "width": 195,
+   "thickness": "12 mm",
+   "shape": {
+    "type": "grooves",
+    "count": 2,
+    "gap": 5
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-3786"
+  },
+  {
+   "code": "ЛБ-3821",
+   "id": "agt-lb-3821",
+   "name": "желобки, ламель 127 мм",
+   "width": 127,
+   "thickness": "18 mm",
+   "shape": {
+    "type": "concave",
+    "count": 1
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-3821"
+  },
+  {
+   "code": "ЛБ 6500",
+   "id": "agt-lb-6500",
+   "name": "валики, ламель 170 мм",
+   "width": 170,
+   "thickness": "18 mm",
+   "shape": {
+    "type": "convex",
+    "count": 6
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/lb-6500"
+  },
+  {
+   "code": "МП-7057",
+   "id": "agt-mp-7057",
+   "name": "пазы, ламель 168 мм",
+   "width": 168,
+   "thickness": "8 mm",
+   "shape": {
+    "type": "grooves",
+    "count": 3,
+    "gap": 3
+   },
+   "url": "https://www.agtwood.ru/products/panel/3d-wall-covering/decorative-wall-covering/mp-7057"
+  }
+ ]
+}

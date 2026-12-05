@@ -1,0 +1,4862 @@
+{
+ "terrazzo": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.02
+ },
+ "marble": {
+  "size": [
+   2400,
+   2400
+  ],
+  "gain": 1.04
+ },
+ "oak": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.183,
+  "mirror": true
+ },
+ "parquet": {
+  "size": [
+   2000,
+   2000
+  ],
+  "gain": 1.182,
+  "rotate": 45
+ },
+ "parquet-coventry": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.224,
+  "rotate": 45,
+  "inserts": true
+ },
+ "wood-h1277": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.181,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1277"
+ },
+ "parquet-h1277": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.225,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1277"
+ },
+ "deck-h1277": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.245,
+  "ext": "jpg",
+  "decor": "H1277"
+ },
+ "wood-h1732": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.107,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1732"
+ },
+ "parquet-h1732": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.145,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1732"
+ },
+ "deck-h1732": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.164,
+  "ext": "jpg",
+  "decor": "H1732"
+ },
+ "wood-h1910": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.129,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1910"
+ },
+ "parquet-h1910": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.169,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1910"
+ },
+ "deck-h1910": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.185,
+  "ext": "jpg",
+  "decor": "H1910"
+ },
+ "wood-h1636": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.217,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1636"
+ },
+ "parquet-h1636": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.267,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1636"
+ },
+ "deck-h1636": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.299,
+  "ext": "jpg",
+  "decor": "H1636"
+ },
+ "wood-h1242": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.254,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1242"
+ },
+ "parquet-h1242": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.309,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1242"
+ },
+ "deck-h1242": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.311,
+  "ext": "jpg",
+  "decor": "H1242"
+ },
+ "wood-h3003": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.782,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3003"
+ },
+ "parquet-h3003": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.861,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3003"
+ },
+ "deck-h3003": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.895,
+  "ext": "jpg",
+  "decor": "H3003"
+ },
+ "wood-h3012": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.314,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3012"
+ },
+ "parquet-h3012": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.363,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3012"
+ },
+ "deck-h3012": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.405,
+  "ext": "jpg",
+  "decor": "H3012"
+ },
+ "wood-h3043": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.147,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3043"
+ },
+ "parquet-h3043": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.262,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3043"
+ },
+ "deck-h3043": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.268,
+  "ext": "jpg",
+  "decor": "H3043"
+ },
+ "wood-h3190": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.559,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3190"
+ },
+ "parquet-h3190": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.645,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3190"
+ },
+ "deck-h3190": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.658,
+  "ext": "jpg",
+  "decor": "H3190"
+ },
+ "wood-h3195": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.076,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3195"
+ },
+ "parquet-h3195": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.112,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3195"
+ },
+ "deck-h3195": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.128,
+  "ext": "jpg",
+  "decor": "H3195"
+ },
+ "wood-h3197": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.245,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3197"
+ },
+ "parquet-h3197": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.289,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3197"
+ },
+ "deck-h3197": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.293,
+  "ext": "jpg",
+  "decor": "H3197"
+ },
+ "wood-h3198": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.291,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3198"
+ },
+ "parquet-h3198": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.322,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3198"
+ },
+ "deck-h3198": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.349,
+  "ext": "jpg",
+  "decor": "H3198"
+ },
+ "wood-ah-h197": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.634,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "AH/H197"
+ },
+ "parquet-ah-h197": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.714,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "AH/H197"
+ },
+ "deck-ah-h197": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.797,
+  "ext": "jpg",
+  "decor": "AH/H197"
+ },
+ "wood-h1113": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.547,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1113"
+ },
+ "parquet-h1113": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.609,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1113"
+ },
+ "deck-h1113": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.656,
+  "ext": "jpg",
+  "decor": "H1113"
+ },
+ "wood-h1142": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.301,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1142"
+ },
+ "parquet-h1142": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.362,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1142"
+ },
+ "deck-h1142": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.385,
+  "ext": "jpg",
+  "decor": "H1142"
+ },
+ "wood-h1145": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.34,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1145"
+ },
+ "parquet-h1145": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.369,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1145"
+ },
+ "deck-h1145": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.448,
+  "ext": "jpg",
+  "decor": "H1145"
+ },
+ "wood-h1176": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.235,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1176"
+ },
+ "parquet-h1176": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.28,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1176"
+ },
+ "deck-h1176": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.278,
+  "ext": "jpg",
+  "decor": "H1176"
+ },
+ "wood-h1180": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.498,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1180"
+ },
+ "parquet-h1180": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.533,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1180"
+ },
+ "deck-h1180": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.56,
+  "ext": "jpg",
+  "decor": "H1180"
+ },
+ "wood-h1181": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.947,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1181"
+ },
+ "parquet-h1181": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.005,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1181"
+ },
+ "deck-h1181": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.087,
+  "ext": "jpg",
+  "decor": "H1181"
+ },
+ "wood-h1199": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.627,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1199"
+ },
+ "parquet-h1199": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.761,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1199"
+ },
+ "deck-h1199": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.706,
+  "ext": "jpg",
+  "decor": "H1199"
+ },
+ "wood-h1303": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.493,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1303"
+ },
+ "parquet-h1303": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.554,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1303"
+ },
+ "deck-h1303": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.595,
+  "ext": "jpg",
+  "decor": "H1303"
+ },
+ "wood-h1312": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.271,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1312"
+ },
+ "parquet-h1312": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.306,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1312"
+ },
+ "deck-h1312": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.339,
+  "ext": "jpg",
+  "decor": "H1312"
+ },
+ "wood-h1313": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.53,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1313"
+ },
+ "parquet-h1313": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.597,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1313"
+ },
+ "deck-h1313": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.592,
+  "ext": "jpg",
+  "decor": "H1313"
+ },
+ "wood-h1316": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.162,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1316"
+ },
+ "parquet-h1316": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.208,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1316"
+ },
+ "deck-h1316": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.254,
+  "ext": "jpg",
+  "decor": "H1316"
+ },
+ "wood-h1318": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.232,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1318"
+ },
+ "parquet-h1318": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.285,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1318"
+ },
+ "deck-h1318": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.284,
+  "ext": "jpg",
+  "decor": "H1318"
+ },
+ "wood-h1330": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.769,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1330"
+ },
+ "parquet-h1330": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.885,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1330"
+ },
+ "deck-h1330": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.914,
+  "ext": "jpg",
+  "decor": "H1330"
+ },
+ "wood-h1344": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.51,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1344"
+ },
+ "parquet-h1344": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.546,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1344"
+ },
+ "deck-h1344": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.565,
+  "ext": "jpg",
+  "decor": "H1344"
+ },
+ "wood-h1346": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.812,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1346"
+ },
+ "parquet-h1346": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.851,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1346"
+ },
+ "deck-h1346": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.916,
+  "ext": "jpg",
+  "decor": "H1346"
+ },
+ "wood-h1357": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.316,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1357"
+ },
+ "parquet-h1357": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.363,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1357"
+ },
+ "deck-h1357": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.356,
+  "ext": "jpg",
+  "decor": "H1357"
+ },
+ "wood-h1362": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.207,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1362"
+ },
+ "parquet-h1362": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.258,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1362"
+ },
+ "deck-h1362": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.25,
+  "ext": "jpg",
+  "decor": "H1362"
+ },
+ "wood-h1367": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.245,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1367"
+ },
+ "parquet-h1367": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.293,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1367"
+ },
+ "deck-h1367": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.303,
+  "ext": "jpg",
+  "decor": "H1367"
+ },
+ "wood-h1369": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.448,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1369"
+ },
+ "parquet-h1369": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.515,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1369"
+ },
+ "deck-h1369": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.521,
+  "ext": "jpg",
+  "decor": "H1369"
+ },
+ "wood-h1377": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.182,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1377"
+ },
+ "parquet-h1377": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.227,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1377"
+ },
+ "deck-h1377": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.244,
+  "ext": "jpg",
+  "decor": "H1377"
+ },
+ "wood-h1379": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.359,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1379"
+ },
+ "parquet-h1379": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.414,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1379"
+ },
+ "deck-h1379": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.452,
+  "ext": "jpg",
+  "decor": "H1379"
+ },
+ "wood-h1385": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.279,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1385"
+ },
+ "parquet-h1385": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.331,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1385"
+ },
+ "deck-h1385": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.357,
+  "ext": "jpg",
+  "decor": "H1385"
+ },
+ "wood-h1386": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.394,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1386"
+ },
+ "parquet-h1386": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.45,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1386"
+ },
+ "deck-h1386": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.49,
+  "ext": "jpg",
+  "decor": "H1386"
+ },
+ "wood-h1399": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.362,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1399"
+ },
+ "parquet-h1399": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.404,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1399"
+ },
+ "deck-h1399": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.415,
+  "ext": "jpg",
+  "decor": "H1399"
+ },
+ "wood-h193": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.329,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H193"
+ },
+ "parquet-h193": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.375,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H193"
+ },
+ "deck-h193": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.405,
+  "ext": "jpg",
+  "decor": "H193"
+ },
+ "wood-h2032": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.893,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H2032"
+ },
+ "parquet-h2032": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.052,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H2032"
+ },
+ "deck-h2032": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.053,
+  "ext": "jpg",
+  "decor": "H2032"
+ },
+ "wood-h2033": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.014,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H2033"
+ },
+ "parquet-h2033": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.112,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H2033"
+ },
+ "deck-h2033": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.123,
+  "ext": "jpg",
+  "decor": "H2033"
+ },
+ "wood-h2409": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.129,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H2409"
+ },
+ "parquet-h2409": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.225,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H2409"
+ },
+ "deck-h2409": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.248,
+  "ext": "jpg",
+  "decor": "H2409"
+ },
+ "wood-h305": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.287,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H305"
+ },
+ "parquet-h305": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.341,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H305"
+ },
+ "deck-h305": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.361,
+  "ext": "jpg",
+  "decor": "H305"
+ },
+ "wood-h309": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.494,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H309"
+ },
+ "parquet-h309": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.543,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H309"
+ },
+ "deck-h309": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.589,
+  "ext": "jpg",
+  "decor": "H309"
+ },
+ "wood-h3131": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.211,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3131"
+ },
+ "parquet-h3131": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.262,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3131"
+ },
+ "deck-h3131": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.308,
+  "ext": "jpg",
+  "decor": "H3131"
+ },
+ "wood-h3133": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.402,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3133"
+ },
+ "parquet-h3133": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.468,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3133"
+ },
+ "deck-h3133": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.467,
+  "ext": "jpg",
+  "decor": "H3133"
+ },
+ "wood-h3146": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.235,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3146"
+ },
+ "parquet-h3146": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.288,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3146"
+ },
+ "deck-h3146": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.328,
+  "ext": "jpg",
+  "decor": "H3146"
+ },
+ "wood-h3152": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.148,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3152"
+ },
+ "parquet-h3152": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.195,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3152"
+ },
+ "deck-h3152": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.195,
+  "ext": "jpg",
+  "decor": "H3152"
+ },
+ "wood-h3154": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.647,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3154"
+ },
+ "parquet-h3154": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.722,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3154"
+ },
+ "deck-h3154": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.789,
+  "ext": "jpg",
+  "decor": "H3154"
+ },
+ "wood-h3156": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.382,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3156"
+ },
+ "parquet-h3156": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.435,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3156"
+ },
+ "deck-h3156": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.45,
+  "ext": "jpg",
+  "decor": "H3156"
+ },
+ "wood-h3157": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.183,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3157"
+ },
+ "parquet-h3157": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.226,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3157"
+ },
+ "deck-h3157": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.242,
+  "ext": "jpg",
+  "decor": "H3157"
+ },
+ "wood-h3170": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.19,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3170"
+ },
+ "parquet-h3170": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.24,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3170"
+ },
+ "deck-h3170": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.25,
+  "ext": "jpg",
+  "decor": "H3170"
+ },
+ "wood-h3176": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.03,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3176"
+ },
+ "parquet-h3176": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.13,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3176"
+ },
+ "deck-h3176": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.188,
+  "ext": "jpg",
+  "decor": "H3176"
+ },
+ "wood-h3303": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.258,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3303"
+ },
+ "parquet-h3303": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.314,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3303"
+ },
+ "deck-h3303": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.305,
+  "ext": "jpg",
+  "decor": "H3303"
+ },
+ "wood-h3309": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.212,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3309"
+ },
+ "parquet-h3309": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.258,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3309"
+ },
+ "deck-h3309": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.274,
+  "ext": "jpg",
+  "decor": "H3309"
+ },
+ "wood-h3317": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.359,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3317"
+ },
+ "parquet-h3317": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.433,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3317"
+ },
+ "deck-h3317": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.437,
+  "ext": "jpg",
+  "decor": "H3317"
+ },
+ "wood-h3322": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.356,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3322"
+ },
+ "parquet-h3322": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.416,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3322"
+ },
+ "deck-h3322": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.458,
+  "ext": "jpg",
+  "decor": "H3322"
+ },
+ "wood-h3325": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.397,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3325"
+ },
+ "parquet-h3325": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.449,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3325"
+ },
+ "deck-h3325": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.494,
+  "ext": "jpg",
+  "decor": "H3325"
+ },
+ "wood-h3326": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.333,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3326"
+ },
+ "parquet-h3326": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.389,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3326"
+ },
+ "deck-h3326": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.409,
+  "ext": "jpg",
+  "decor": "H3326"
+ },
+ "wood-h3331": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.282,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3331"
+ },
+ "parquet-h3331": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.337,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3331"
+ },
+ "deck-h3331": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.367,
+  "ext": "jpg",
+  "decor": "H3331"
+ },
+ "wood-h3359": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.236,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3359"
+ },
+ "parquet-h3359": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.277,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3359"
+ },
+ "deck-h3359": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.321,
+  "ext": "jpg",
+  "decor": "H3359"
+ },
+ "wood-h3395": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.221,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3395"
+ },
+ "parquet-h3395": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.276,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3395"
+ },
+ "deck-h3395": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.278,
+  "ext": "jpg",
+  "decor": "H3395"
+ },
+ "wood-h3398": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.331,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3398"
+ },
+ "parquet-h3398": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.383,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3398"
+ },
+ "deck-h3398": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.388,
+  "ext": "jpg",
+  "decor": "H3398"
+ },
+ "wood-ah011": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.65,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "AH011"
+ },
+ "parquet-ah011": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.723,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "AH011"
+ },
+ "deck-ah011": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.778,
+  "ext": "jpg",
+  "decor": "AH011"
+ },
+ "wood-h1487": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.432,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1487"
+ },
+ "parquet-h1487": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.484,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1487"
+ },
+ "deck-h1487": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.526,
+  "ext": "jpg",
+  "decor": "H1487"
+ },
+ "wood-h1708": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.305,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1708"
+ },
+ "parquet-h1708": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.352,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1708"
+ },
+ "deck-h1708": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.351,
+  "ext": "jpg",
+  "decor": "H1708"
+ },
+ "wood-h1710": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.184,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1710"
+ },
+ "parquet-h1710": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.231,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1710"
+ },
+ "deck-h1710": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.257,
+  "ext": "jpg",
+  "decor": "H1710"
+ },
+ "wood-h3840": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.13,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3840"
+ },
+ "parquet-h3840": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.173,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3840"
+ },
+ "deck-h3840": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.219,
+  "ext": "jpg",
+  "decor": "H3840"
+ },
+ "wood-h3860": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.103,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3860"
+ },
+ "parquet-h3860": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.141,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3860"
+ },
+ "deck-h3860": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.15,
+  "ext": "jpg",
+  "decor": "H3860"
+ },
+ "wood-h7586": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.014,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H7586"
+ },
+ "parquet-h7586": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 2.053,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H7586"
+ },
+ "deck-h7586": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 2.037,
+  "ext": "jpg",
+  "decor": "H7586"
+ },
+ "wood-h1307": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.756,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1307"
+ },
+ "parquet-h1307": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.796,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1307"
+ },
+ "deck-h1307": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.868,
+  "ext": "jpg",
+  "decor": "H1307"
+ },
+ "wood-h1714": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.559,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1714"
+ },
+ "parquet-h1714": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.628,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1714"
+ },
+ "deck-h1714": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.651,
+  "ext": "jpg",
+  "decor": "H1714"
+ },
+ "wood-h1715": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.422,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1715"
+ },
+ "parquet-h1715": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.486,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1715"
+ },
+ "deck-h1715": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.479,
+  "ext": "jpg",
+  "decor": "H1715"
+ },
+ "wood-h3700": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.368,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3700"
+ },
+ "parquet-h3700": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.437,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3700"
+ },
+ "deck-h3700": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.457,
+  "ext": "jpg",
+  "decor": "H3700"
+ },
+ "wood-h3702": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.588,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3702"
+ },
+ "parquet-h3702": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.679,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3702"
+ },
+ "deck-h3702": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.621,
+  "ext": "jpg",
+  "decor": "H3702"
+ },
+ "wood-h3710": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.466,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3710"
+ },
+ "parquet-h3710": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.526,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3710"
+ },
+ "deck-h3710": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.563,
+  "ext": "jpg",
+  "decor": "H3710"
+ },
+ "wood-h3730": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.254,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3730"
+ },
+ "parquet-h3730": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.322,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3730"
+ },
+ "deck-h3730": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.333,
+  "ext": "jpg",
+  "decor": "H3730"
+ },
+ "wood-h3734": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.469,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3734"
+ },
+ "parquet-h3734": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.526,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3734"
+ },
+ "deck-h3734": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.569,
+  "ext": "jpg",
+  "decor": "H3734"
+ },
+ "wood-h3786": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.437,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3786"
+ },
+ "parquet-h3786": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.489,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3786"
+ },
+ "deck-h3786": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.537,
+  "ext": "jpg",
+  "decor": "H3786"
+ },
+ "wood-h3787": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.715,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3787"
+ },
+ "parquet-h3787": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.799,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3787"
+ },
+ "deck-h3787": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.826,
+  "ext": "jpg",
+  "decor": "H3787"
+ },
+ "wood-h1401": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.122,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1401"
+ },
+ "parquet-h1401": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.178,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1401"
+ },
+ "deck-h1401": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.184,
+  "ext": "jpg",
+  "decor": "H1401"
+ },
+ "wood-h3430": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.192,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3430"
+ },
+ "parquet-h3430": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.248,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3430"
+ },
+ "deck-h3430": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.253,
+  "ext": "jpg",
+  "decor": "H3430"
+ },
+ "wood-h3433": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.072,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3433"
+ },
+ "parquet-h3433": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.114,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3433"
+ },
+ "deck-h3433": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.093,
+  "ext": "jpg",
+  "decor": "H3433"
+ },
+ "wood-h3450": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.128,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H3450"
+ },
+ "parquet-h3450": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.176,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H3450"
+ },
+ "deck-h3450": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.185,
+  "ext": "jpg",
+  "decor": "H3450"
+ },
+ "wood-h1223": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.124,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1223"
+ },
+ "parquet-h1223": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.169,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1223"
+ },
+ "deck-h1223": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.17,
+  "ext": "jpg",
+  "decor": "H1223"
+ },
+ "wood-h1225": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.088,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1225"
+ },
+ "parquet-h1225": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.131,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1225"
+ },
+ "deck-h1225": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.145,
+  "ext": "jpg",
+  "decor": "H1225"
+ },
+ "wood-h1250": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.148,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "H1250"
+ },
+ "parquet-h1250": {
+  "size": [
+   2480,
+   2480
+  ],
+  "gain": 1.195,
+  "ext": "jpg",
+  "rotate": 45,
+  "decor": "H1250"
+ },
+ "deck-h1250": {
+  "size": [
+   2440,
+   1440
+  ],
+  "gain": 1.206,
+  "ext": "jpg",
+  "decor": "H1250"
+ },
+ "stone-f186": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.223,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F186"
+ },
+ "stone-f187": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.338,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F187"
+ },
+ "stone-f486": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.153,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F486"
+ },
+ "stone-f637": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.123,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F637"
+ },
+ "stone-f638": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.094,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F638"
+ },
+ "stone-af030": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.248,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "AF030"
+ },
+ "stone-af052": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.324,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "AF052"
+ },
+ "stone-f121": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.856,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F121"
+ },
+ "stone-f251": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.195,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F251"
+ },
+ "stone-f352": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.312,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F352"
+ },
+ "stone-f620": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.016,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F620"
+ },
+ "stone-f675": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.129,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F675"
+ },
+ "stone-f676": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.146,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F676"
+ },
+ "stone-f302": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.578,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F302"
+ },
+ "stone-f323": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.237,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F323"
+ },
+ "stone-f502": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.046,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F502"
+ },
+ "stone-f528": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.071,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F528"
+ },
+ "stone-f765": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.081,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F765"
+ },
+ "stone-af228": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.346,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "AF228"
+ },
+ "stone-f208": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.26,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F208"
+ },
+ "stone-f226": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.625,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F226"
+ },
+ "stone-f227": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.992,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F227"
+ },
+ "stone-af-f800": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.038,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "AF/F800"
+ },
+ "stone-f093": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.378,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F093"
+ },
+ "stone-f095": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.947,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F095"
+ },
+ "stone-f108": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.222,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F108"
+ },
+ "stone-f205": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.874,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F205"
+ },
+ "stone-f206": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 7.062,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F206"
+ },
+ "stone-f229": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.064,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F229"
+ },
+ "stone-f243": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.432,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F243"
+ },
+ "stone-f812": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.069,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F812"
+ },
+ "stone-f021": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.022,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F021"
+ },
+ "stone-af-f416": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.148,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "AF/F416"
+ },
+ "stone-f433": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.107,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F433"
+ },
+ "stone-f685": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.331,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F685"
+ },
+ "stone-f234": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.145,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F234"
+ },
+ "stone-f235": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 1.653,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F235"
+ },
+ "stone-f237": {
+  "size": [
+   2800,
+   1300
+  ],
+  "gain": 2.299,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "F237"
+ },
+ "agt-3064": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.159,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3064"
+ },
+ "agt-3063": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.702,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3063"
+ },
+ "wood-agt-3066": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.467,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3066"
+ },
+ "stone-agt-3069": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.721,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3069"
+ },
+ "stone-agt-3058": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.89,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3058"
+ },
+ "stone-agt-3056": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.44,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3056"
+ },
+ "stone-agt-3057": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.967,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3057"
+ },
+ "agt-3059": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.228,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3059"
+ },
+ "agt-3060": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.817,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3060"
+ },
+ "wood-agt-3071": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.093,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3071"
+ },
+ "wood-agt-3061": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.251,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3061"
+ },
+ "wood-agt-3079": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.745,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3079"
+ },
+ "wood-agt-3042": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.895,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3042"
+ },
+ "wood-agt-3043": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.075,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3043"
+ },
+ "stone-agt-3081": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 5.016,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3081"
+ },
+ "wood-agt-3039": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.392,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3039"
+ },
+ "wood-agt-3078": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 2.254,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3078"
+ },
+ "agt-6007": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.052,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "6007"
+ },
+ "agt-640": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.343,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "640"
+ },
+ "agt-608": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.328,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "608"
+ },
+ "wood-agt-627": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.775,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "627"
+ },
+ "stone-agt-6019": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 34.815,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "6019"
+ },
+ "stone-agt-6018": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.119,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "6018"
+ },
+ "wood-agt-3077": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 2.429,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3077"
+ },
+ "wood-agt-3076": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.449,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3076"
+ },
+ "stone-agt-390": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.169,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "390"
+ },
+ "agt-384": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.224,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "384"
+ },
+ "stone-agt-391": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.131,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "391"
+ },
+ "stone-agt-3032": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.52,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3032"
+ },
+ "wood-agt-397": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.285,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "397"
+ },
+ "agt-3111": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.37,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3111"
+ },
+ "wood-agt-3041": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.689,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3041"
+ },
+ "agt-395": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.431,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "395"
+ },
+ "agt-394": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.477,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "394"
+ },
+ "stone-agt-3080": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.04,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3080"
+ },
+ "wood-agt-737": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 3.461,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "737"
+ },
+ "agt-3033": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 3.401,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3033"
+ },
+ "wood-agt-3037": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 2.204,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3037"
+ },
+ "agt-3075": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.037,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3075"
+ },
+ "agt-3074": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 2.053,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3074"
+ },
+ "wood-agt-389": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.921,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "389"
+ },
+ "wood-agt-388": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.769,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "388"
+ },
+ "wood-agt-3038": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 3.656,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "3038"
+ },
+ "wood-agt-l159": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.384,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L159"
+ },
+ "wood-agt-l030": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.332,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L030"
+ },
+ "wood-agt-l051": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.604,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L051"
+ },
+ "wood-agt-l160": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.604,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L160"
+ },
+ "wood-agt-l032": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.535,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L032"
+ },
+ "wood-agt-l143": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.545,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L143"
+ },
+ "wood-agt-l034": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.451,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L034"
+ },
+ "wood-agt-l031": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.605,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L031"
+ },
+ "stone-agt-l139": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 5.397,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L139"
+ },
+ "stone-agt-l140": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.088,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L140"
+ },
+ "stone-agt-l138": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.654,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L138"
+ },
+ "stone-agt-l158": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.125,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L158"
+ },
+ "wood-agt-l053": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.395,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L053"
+ },
+ "wood-agt-l133": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.521,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L133"
+ },
+ "wood-agt-l153": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.36,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L153"
+ },
+ "wood-agt-l019": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.534,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L019"
+ },
+ "wood-agt-l161": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 2.119,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L161"
+ },
+ "wood-agt-l126": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.359,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L126"
+ },
+ "stone-agt-l171": {
+  "size": [
+   600,
+   600
+  ],
+  "gain": 1.333,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L171"
+ },
+ "wood-agt-l020": {
+  "size": [
+   400,
+   400
+  ],
+  "gain": 1.521,
+  "ext": "jpg",
+  "mirror": true,
+  "decor": "L020"
+ },
+ "relief-agt-lb-5014-acoustic": {
+  "size": [
+   402,
+   402
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "ЛБ-5014-Акустик"
+ },
+ "relief-agt-3771-y": {
+  "size": [
+   504,
+   504
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "ЛБ 3771-Y"
+ },
+ "relief-agt-lb-2003": {
+  "size": [
+   432,
+   432
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "ЛБ-2003"
+ },
+ "relief-agt-lb-2050": {
+  "size": [
+   432,
+   432
+  ],
+  "gain": 1.121,
+  "ext": "jpg",
+  "decor": "ЛБ-2050"
+ },
+ "relief-agt-lb-2200-m": {
+  "size": [
+   424,
+   424
+  ],
+  "gain": 1.198,
+  "ext": "jpg",
+  "decor": "ЛБ-2200-M"
+ },
+ "relief-agt-lb-2250": {
+  "size": [
+   460,
+   460
+  ],
+  "gain": 1.124,
+  "ext": "jpg",
+  "decor": "ЛБ-2250"
+ },
+ "relief-agt-lb-3771": {
+  "size": [
+   480,
+   480
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "ЛБ-3771"
+ },
+ "relief-agt-lb-3786": {
+  "size": [
+   585,
+   585
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "ЛБ-3786"
+ },
+ "relief-agt-lb-3821": {
+  "size": [
+   508,
+   508
+  ],
+  "gain": 1.121,
+  "ext": "jpg",
+  "decor": "ЛБ-3821"
+ },
+ "relief-agt-lb-6500": {
+  "size": [
+   510,
+   510
+  ],
+  "gain": 1.209,
+  "ext": "jpg",
+  "decor": "ЛБ 6500"
+ },
+ "relief-agt-mp-7057": {
+  "size": [
+   504,
+   504
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "МП-7057"
+ },
+ "decor-lines-black": {
+  "size": [
+   600,
+   1000
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "title": "Чёрные вставки",
+  "group": "Вставки"
+ },
+ "decor-lines-pair": {
+  "size": [
+   900,
+   1000
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "title": "Парные вставки",
+  "group": "Вставки"
+ },
+ "decor-reeds": {
+  "size": [
+   25,
+   1000
+  ],
+  "gain": 1.203,
+  "ext": "jpg",
+  "title": "Рейки",
+  "group": "Фрезеровка"
+ },
+ "decor-capsules": {
+  "size": [
+   840,
+   780
+  ],
+  "gain": 1.111,
+  "ext": "jpg",
+  "title": "Капсулы",
+  "group": "Накладные"
+ },
+ "decor-arches": {
+  "size": [
+   600,
+   1000
+  ],
+  "gain": 1.111,
+  "ext": "jpg",
+  "title": "Фрезеровка: арки",
+  "group": "Фрезеровка"
+ },
+ "decor-arches-fluted": {
+  "size": [
+   600,
+   1000
+  ],
+  "gain": 1.111,
+  "ext": "jpg",
+  "title": "Фрезеровка: арки и рейки",
+  "group": "Фрезеровка"
+ },
+ "tile-kerama-km6012b0410r": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 1.133,
+  "ext": "jpg",
+  "decor": "KM6012B0410R"
+ },
+ "tile-kerama-km2020b0010n": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.018,
+  "ext": "jpg",
+  "decor": "KM2020B0010N"
+ },
+ "tile-kerama-km6060g0471r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.131,
+  "ext": "jpg",
+  "decor": "KM6060G0471R"
+ },
+ "tile-kerama-km26373": {
+  "size": [
+   1425,
+   1200
+  ],
+  "gain": 1.015,
+  "ext": "jpg",
+  "decor": "KM26373"
+ },
+ "tile-kerama-km4080b0001r": {
+  "size": [
+   1200,
+   1600
+  ],
+  "gain": 1.144,
+  "ext": "jpg",
+  "decor": "KM4080B0001R"
+ },
+ "tile-kerama-km6012g1831r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.032,
+  "ext": "jpg",
+  "decor": "KM6012G1831R"
+ },
+ "tile-kerama-km6012b0021r": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 1.065,
+  "ext": "jpg",
+  "decor": "KM6012B0021R"
+ },
+ "tile-kerama-km3090b0160r": {
+  "size": [
+   1200,
+   1790
+  ],
+  "gain": 1.129,
+  "ext": "jpg",
+  "decor": "KM3090B0160R"
+ },
+ "tile-kerama-km3090b0291r": {
+  "size": [
+   1200,
+   1790
+  ],
+  "gain": 1.199,
+  "ext": "jpg",
+  "decor": "KM3090B0291R"
+ },
+ "tile-kerama-km6060g0711r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.127,
+  "ext": "jpg",
+  "decor": "KM6060G0711R"
+ },
+ "tile-kerama-km2020b0001n": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.044,
+  "ext": "jpg",
+  "decor": "KM2020B0001N"
+ },
+ "tile-kerama-km1380g0001r": {
+  "size": [
+   1600,
+   1300
+  ],
+  "gain": 1.118,
+  "ext": "jpg",
+  "decor": "KM1380G0001R"
+ },
+ "tile-kerama-km3090b0201r": {
+  "size": [
+   1200,
+   1790
+  ],
+  "gain": 1.206,
+  "ext": "jpg",
+  "decor": "KM3090B0201R"
+ },
+ "tile-kerama-km3060b0231r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.054,
+  "ext": "jpg",
+  "decor": "KM3060B0231R"
+ },
+ "tile-kerama-km3060b0251r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.212,
+  "ext": "jpg",
+  "decor": "KM3060B0251R"
+ },
+ "tile-kerama-km8016g0251r": {
+  "size": [
+   1600,
+   1600
+  ],
+  "gain": 1.243,
+  "ext": "jpg",
+  "decor": "KM8016G0251R"
+ },
+ "tile-kerama-km6060g0623r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.441,
+  "ext": "jpg",
+  "decor": "KM6060G0623R"
+ },
+ "tile-kerama-km6012g1361r8": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 1.284,
+  "ext": "jpg",
+  "decor": "KM6012G1361R8"
+ },
+ "tile-kerama-km1010g0081s": {
+  "size": [
+   1274,
+   1274
+  ],
+  "gain": 1.137,
+  "ext": "jpg",
+  "decor": "KM1010G0081S"
+ },
+ "tile-kerama-km26391": {
+  "size": [
+   1425,
+   1200
+  ],
+  "gain": 1.422,
+  "ext": "jpg",
+  "decor": "KM26391"
+ },
+ "tile-kerama-km6012g1401r8": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 1.16,
+  "ext": "jpg",
+  "decor": "KM6012G1401R8"
+ },
+ "tile-kerama-sl1232g0261r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 1.165,
+  "ext": "jpg",
+  "decor": "SL1232G0261R6"
+ },
+ "tile-kerama-sl1232g0351r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 1.734,
+  "ext": "jpg",
+  "decor": "SL1232G0351R6"
+ },
+ "tile-kerama-km3030m0191n": {
+  "size": [
+   1490,
+   1490
+  ],
+  "gain": 1.82,
+  "ext": "jpg",
+  "decor": "KM3030M0191N"
+ },
+ "tile-kerama-sl1232g0342r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 4.156,
+  "ext": "jpg",
+  "decor": "SL1232G0342R6"
+ },
+ "tile-kerama-km0715b0051n": {
+  "size": [
+   1200,
+   1332
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "KM0715B0051N"
+ },
+ "tile-kerama-20071": {
+  "size": [
+   1490,
+   1490
+  ],
+  "gain": 50.0,
+  "ext": "jpg",
+  "decor": "20071"
+ },
+ "tile-kerama-km2012g0011r": {
+  "size": [
+   2390,
+   1200
+  ],
+  "gain": 1.294,
+  "ext": "jpg",
+  "decor": "KM2012G0011R"
+ },
+ "tile-kerama-km8016g0131r": {
+  "size": [
+   1600,
+   1600
+  ],
+  "gain": 1.925,
+  "ext": "jpg",
+  "decor": "KM8016G0131R"
+ },
+ "tile-kerama-km1212g0051r": {
+  "size": [
+   2390,
+   2390
+  ],
+  "gain": 1.15,
+  "ext": "jpg",
+  "decor": "KM1212G0051R"
+ },
+ "tile-kerama-km6060g0021r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 7.091,
+  "ext": "jpg",
+  "decor": "KM6060G0021R"
+ },
+ "tile-kerama-dd071200r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 1.139,
+  "ext": "jpg",
+  "decor": "DD071200R6"
+ },
+ "tile-kerama-km8016g0162r": {
+  "size": [
+   1600,
+   1600
+  ],
+  "gain": 1.52,
+  "ext": "jpg",
+  "decor": "KM8016G0162R"
+ },
+ "tile-kerama-km1515b0040n": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.287,
+  "ext": "jpg",
+  "decor": "KM1515B0040N"
+ },
+ "tile-kerama-km4040g0031n": {
+  "size": [
+   1206,
+   1206
+  ],
+  "gain": 1.355,
+  "ext": "jpg",
+  "decor": "KM4040G0031N"
+ },
+ "tile-kerama-km2080g0021r": {
+  "size": [
+   1600,
+   1200
+  ],
+  "gain": 1.474,
+  "ext": "jpg",
+  "decor": "KM2080G0021R"
+ },
+ "tile-kerama-km6012g2161r8": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 1.316,
+  "ext": "jpg",
+  "decor": "KM6012G2161R8"
+ },
+ "tile-kerama-km1040g0031n": {
+  "size": [
+   1206,
+   1386
+  ],
+  "gain": 1.412,
+  "ext": "jpg",
+  "decor": "KM1040G0031N"
+ },
+ "tile-kerama-sg077002r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 4.128,
+  "ext": "jpg",
+  "decor": "SG077002R6"
+ },
+ "tile-kerama-sg075900r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 1.267,
+  "ext": "jpg",
+  "decor": "SG075900R6"
+ },
+ "tile-kerama-sg572892r": {
+  "size": [
+   1600,
+   1600
+  ],
+  "gain": 3.316,
+  "ext": "jpg",
+  "decor": "SG572892R"
+ },
+ "tile-kerama-9043": {
+  "size": [
+   1425,
+   1360
+  ],
+  "gain": 1.487,
+  "ext": "jpg",
+  "decor": "9043"
+ },
+ "tile-kerama-15152": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.21,
+  "ext": "jpg",
+  "decor": "15152"
+ },
+ "tile-kerama-16014": {
+  "size": [
+   1200,
+   1332
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "16014"
+ },
+ "tile-kerama-9023": {
+  "size": [
+   1425,
+   1360
+  ],
+  "gain": 2.28,
+  "ext": "jpg",
+  "decor": "9023"
+ },
+ "tile-kerama-2823": {
+  "size": [
+   1425,
+   1360
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "2823"
+ },
+ "tile-kerama-5107": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "5107"
+ },
+ "tile-kerama-sg623020r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "SG623020R"
+ },
+ "tile-kerama-km6012b0350r": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 1.089,
+  "ext": "jpg",
+  "decor": "KM6012B0350R"
+ },
+ "tile-kerama-14071r": {
+  "size": [
+   1200,
+   1600
+  ],
+  "gain": 1.042,
+  "ext": "jpg",
+  "decor": "14071R"
+ },
+ "tile-kerama-16088": {
+  "size": [
+   1200,
+   1332
+  ],
+  "gain": 1.353,
+  "ext": "jpg",
+  "decor": "16088"
+ },
+ "tile-kerama-11138r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.165,
+  "ext": "jpg",
+  "decor": "11138R"
+ },
+ "tile-kerama-sg50006022r": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 1.129,
+  "ext": "jpg",
+  "decor": "SG50006022R"
+ },
+ "tile-kerama-16077": {
+  "size": [
+   1200,
+   1332
+  ],
+  "gain": 1.325,
+  "ext": "jpg",
+  "decor": "16077"
+ },
+ "tile-kerama-14007r": {
+  "size": [
+   1200,
+   1600
+  ],
+  "gain": 1.452,
+  "ext": "jpg",
+  "decor": "14007R"
+ },
+ "tile-kerama-5186": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.015,
+  "ext": "jpg",
+  "decor": "5186"
+ },
+ "tile-kerama-7254": {
+  "size": [
+   1200,
+   1500
+  ],
+  "gain": 1.086,
+  "ext": "jpg",
+  "decor": "7254"
+ },
+ "tile-kerama-26361": {
+  "size": [
+   1425,
+   1200
+  ],
+  "gain": 1.215,
+  "ext": "jpg",
+  "decor": "26361"
+ },
+ "tile-kerama-5240": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.176,
+  "ext": "jpg",
+  "decor": "5240"
+ },
+ "tile-kerama-7104t": {
+  "size": [
+   1200,
+   1500
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "7104T"
+ },
+ "tile-kerama-5109": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "5109"
+ },
+ "tile-kerama-17066": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.053,
+  "ext": "jpg",
+  "decor": "17066"
+ },
+ "tile-kerama-16055": {
+  "size": [
+   1200,
+   1332
+  ],
+  "gain": 1.146,
+  "ext": "jpg",
+  "decor": "16055"
+ },
+ "tile-kerama-9021": {
+  "size": [
+   1425,
+   1360
+  ],
+  "gain": 1.063,
+  "ext": "jpg",
+  "decor": "9021"
+ },
+ "tile-kerama-km1060g0011r": {
+  "size": [
+   1200,
+   1344
+  ],
+  "gain": 1.072,
+  "ext": "jpg",
+  "decor": "KM1060G0011R"
+ },
+ "tile-kerama-5305": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.277,
+  "ext": "jpg",
+  "decor": "5305"
+ },
+ "tile-kerama-11275r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.164,
+  "ext": "jpg",
+  "decor": "11275R"
+ },
+ "tile-kerama-sg50000222r": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 2.748,
+  "ext": "jpg",
+  "decor": "SG50000222R"
+ },
+ "tile-kerama-11223r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 2.509,
+  "ext": "jpg",
+  "decor": "11223R"
+ },
+ "tile-kerama-19077": {
+  "size": [
+   1200,
+   1386
+  ],
+  "gain": 3.289,
+  "ext": "jpg",
+  "decor": "19077"
+ },
+ "tile-kerama-sg075200r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 1.506,
+  "ext": "jpg",
+  "decor": "SG075200R6"
+ },
+ "tile-kerama-6410": {
+  "size": [
+   1250,
+   1200
+  ],
+  "gain": 2.306,
+  "ext": "jpg",
+  "decor": "6410"
+ },
+ "tile-kerama-sl1232g0042r6": {
+  "size": [
+   2390,
+   3200
+  ],
+  "gain": 1.878,
+  "ext": "jpg",
+  "decor": "SL1232G0042R6"
+ },
+ "tile-kerama-sg640220r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.232,
+  "ext": "jpg",
+  "decor": "SG640220R"
+ },
+ "tile-kerama-km2020b0020n": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.016,
+  "ext": "jpg",
+  "decor": "KM2020B0020N"
+ },
+ "tile-kerama-km1060g0021r": {
+  "size": [
+   1200,
+   1344
+  ],
+  "gain": 1.07,
+  "ext": "jpg",
+  "decor": "KM1060G0021R"
+ },
+ "tile-kerama-km6012b0340r": {
+  "size": [
+   1200,
+   2390
+  ],
+  "gain": 2.264,
+  "ext": "jpg",
+  "decor": "KM6012B0340R"
+ },
+ "tile-kerama-km4080b0021r": {
+  "size": [
+   1200,
+   1600
+  ],
+  "gain": 1.048,
+  "ext": "jpg",
+  "decor": "KM4080B0021R"
+ },
+ "tile-kerama-km6012g1941r": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.227,
+  "ext": "jpg",
+  "decor": "KM6012G1941R"
+ },
+ "tile-kerama-km3030m0161n": {
+  "size": [
+   1490,
+   1490
+  ],
+  "gain": 5.262,
+  "ext": "jpg",
+  "decor": "KM3030M0161N"
+ },
+ "tile-kerama-9020": {
+  "size": [
+   1425,
+   1360
+  ],
+  "gain": 1.105,
+  "ext": "jpg",
+  "decor": "9020"
+ },
+ "tile-kerama-5114": {
+  "size": [
+   1200,
+   1200
+  ],
+  "gain": 1.0,
+  "ext": "jpg",
+  "decor": "5114"
+ },
+ "glass-jinghua-ledyanoy": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 4.238,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-jinghua-ledyanoy-tuman": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 4.414,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-883-aktis": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 2.769,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-alpha": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.376,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-arctic": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.427,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-deco": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.805,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-digona": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.782,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-clearview": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.5,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-clearview-sahara-2s": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.074,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-sponge": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.834,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-8x8x3-icy": {
+  "size": [
+   197,
+   197
+  ],
+  "gain": 2.092,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-6x8x3-dm": {
+  "size": [
+   146,
+   197
+  ],
+  "gain": 5.39,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-8x8x3-dm": {
+  "size": [
+   197,
+   197
+  ],
+  "gain": 3.165,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-inca": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.822,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-maya": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 2.592,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-midarc": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.626,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-cuneis": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 2.252,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-marina": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.84,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-paralline": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.623,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-pyramid": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.845,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19108-arctic": {
+  "size": [
+   90,
+   190
+  ],
+  "gain": 2.43,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19098-wave-sahara-2s": {
+  "size": [
+   90,
+   190
+  ],
+  "gain": 1.222,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19098-wave": {
+  "size": [
+   90,
+   190
+  ],
+  "gain": 1.607,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-lozenge": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.925,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-samba": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.796,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-savona": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.73,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-cross-small": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.775,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-cross-large": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.631,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-stella": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.508,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-linear-end-wave": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.286,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-198-linear-end-arctic": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.756,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-optical": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.52,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-wave": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.42,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-wave-sahara-2s": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.276,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-19198-double-end-wave": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.562,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-198-double-end-arctic": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.812,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-191910-clearview": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.428,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-191910-clearview-sahara-2s": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.155,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-191910-wave": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.656,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-191910-wave-sahara-2s": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.234,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-191910-cross-small": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.72,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ },
+ "glass-191910-cross-large": {
+  "size": [
+   190,
+   190
+  ],
+  "gain": 1.974,
+  "ext": "jpg",
+  "mirror": true,
+  "glass": true
+ }
+}

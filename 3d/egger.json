@@ -1,0 +1,3716 @@
+{
+ "source": "egger-russia.ru",
+ "date": "2026-12-02",
+ "tones": [
+  "Белый",
+  "Серый",
+  "Бежевый",
+  "Жёлтый",
+  "Оранжевый",
+  "Розовый",
+  "Красный",
+  "Фиолетовый",
+  "Синий",
+  "Зеленый",
+  "Коричневый",
+  "Чёрный"
+ ],
+ "decors": [
+  {
+   "code": "W960",
+   "id": "w960",
+   "name": "Белый классический",
+   "kind": "uni",
+   "group": "Белые декоры",
+   "tone": "Белый",
+   "color": "#f6f7f0",
+   "textures": [
+    "SM",
+    "ST7",
+    "ST9",
+    "STG1"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/W960_SM/",
+   "ncs": "S0601-Y",
+   "ral": "9016"
+  },
+  {
+   "code": "H1277",
+   "id": "h1277",
+   "name": "Акация Лэйклэнд светлая",
+   "kind": "wood",
+   "group": "Акация",
+   "tone": null,
+   "color": "#dcc4aa",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1277_9/",
+   "scan": true
+  },
+  {
+   "code": "H1732",
+   "id": "h1732",
+   "name": "Берёза песочная",
+   "kind": "wood",
+   "group": "Берёза",
+   "tone": null,
+   "color": "#e8d0b0",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1732_9/",
+   "scan": true
+  },
+  {
+   "code": "H1910",
+   "id": "h1910",
+   "name": "Бук луговой",
+   "kind": "wood",
+   "group": "Бук",
+   "tone": null,
+   "color": "#d5a975",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1910_9/",
+   "scan": true
+  },
+  {
+   "code": "H1636",
+   "id": "h1636",
+   "name": "Вишня Локарно",
+   "kind": "wood",
+   "group": "Вишня",
+   "tone": null,
+   "color": "#ab7243",
+   "textures": [
+    "ST12"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1636_12/",
+   "scan": true
+  },
+  {
+   "code": "H1242",
+   "id": "h1242",
+   "name": "Акация Шеффилд натуральный",
+   "kind": "wood",
+   "group": "Вяз",
+   "tone": null,
+   "color": "#cca984",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1242_10/",
+   "scan": true
+  },
+  {
+   "code": "F1009",
+   "id": "f1009",
+   "name": "Мозаика Бергамо серая",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#9c9086",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1009_ST9/"
+  },
+  {
+   "code": "F1010",
+   "id": "f1010",
+   "name": "Мозаика Бергамо коричневая",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#5f4735",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1010_ST9/"
+  },
+  {
+   "code": "H3003",
+   "id": "h3003",
+   "name": "Дуб Норидж",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#665a51",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3003_19/",
+   "scan": true
+  },
+  {
+   "code": "H3012",
+   "id": "h3012",
+   "name": "Кокоболо натуральный",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#ccab81",
+   "textures": [
+    "ST22",
+    "STG0"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3012_22/",
+   "scan": true
+  },
+  {
+   "code": "H3043",
+   "id": "h3043",
+   "name": "Эвкалипт тёмно-коричневый",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#251916",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3043_12/",
+   "scan": true
+  },
+  {
+   "code": "H3190",
+   "id": "h3190",
+   "name": "Металлик Файнлайн антрацит",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#413b38",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3190_19/",
+   "scan": true
+  },
+  {
+   "code": "H3195",
+   "id": "h3195",
+   "name": "Файнлайн белый",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#ebeae3",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3195_19/",
+   "scan": true
+  },
+  {
+   "code": "H3197",
+   "id": "h3197",
+   "name": "Файнлайн средне-серый",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#a19890",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3197_19/",
+   "scan": true
+  },
+  {
+   "code": "H3198",
+   "id": "h3198",
+   "name": "Файнлайн тёмно-серый",
+   "kind": "wood",
+   "group": "Другие древесные репродукции",
+   "tone": null,
+   "color": "#635951",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3198_19/",
+   "scan": true
+  },
+  {
+   "code": "AH/H197",
+   "id": "ah-h197",
+   "name": "Древесина винтаж натуральная",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#9f7d5a",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H197_10/",
+   "scan": true
+  },
+  {
+   "code": "H1113",
+   "id": "h1113",
+   "name": "Дуб Канзас коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#aa8864",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1113_10/",
+   "scan": true
+  },
+  {
+   "code": "H1142",
+   "id": "h1142",
+   "name": "Дуб Сакраменто коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#bd9c76",
+   "textures": [
+    "ST36",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1142_36/",
+   "scan": true
+  },
+  {
+   "code": "H1145",
+   "id": "h1145",
+   "name": "Дуб Бардолино натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c2a486",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1145_10/",
+   "scan": true
+  },
+  {
+   "code": "H1176",
+   "id": "h1176",
+   "name": "Дуб Галифакс белый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c6b49c",
+   "textures": [
+    "ST37",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1176"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1176_37/",
+   "scan": true
+  },
+  {
+   "code": "H1180",
+   "id": "h1180",
+   "name": "Дуб Галифакс натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#b69671",
+   "textures": [
+    "ST37",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1180"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1180_37/",
+   "scan": true
+  },
+  {
+   "code": "H1181",
+   "id": "h1181",
+   "name": "Дуб Галифакс табак",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#896e52",
+   "textures": [
+    "ST37",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1181"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1181_37/",
+   "scan": true
+  },
+  {
+   "code": "H1199",
+   "id": "h1199",
+   "name": "Дуб Термо чёрно-коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": "Коричневый",
+   "color": "#2f231b",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1199_12/",
+   "scan": true
+  },
+  {
+   "code": "H1303",
+   "id": "h1303",
+   "name": "Дуб Бельмонт коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#8a6f56",
+   "textures": [
+    "ST12",
+    "STG2"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1303_12/",
+   "scan": true
+  },
+  {
+   "code": "H1312",
+   "id": "h1312",
+   "name": "Дуб Уайт-Ривер песочно-бежевый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c9b8a4",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1312_10/",
+   "scan": true
+  },
+  {
+   "code": "H1313",
+   "id": "h1313",
+   "name": "Дуб Уайт-Ривер серо-коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#7f746e",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1313_10/",
+   "scan": true
+  },
+  {
+   "code": "H1316",
+   "id": "h1316",
+   "name": "Дуб текстурный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c39971",
+   "textures": [
+    "ST17",
+    "STG8"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1316_17/",
+   "scan": true
+  },
+  {
+   "code": "H1318",
+   "id": "h1318",
+   "name": "Дикий дуб натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c0986d",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1318_10/",
+   "scan": true
+  },
+  {
+   "code": "H1330",
+   "id": "h1330",
+   "name": "Дуб Санта-Фе винтаж",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#7c654e",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1330_10/",
+   "scan": true
+  },
+  {
+   "code": "H1344",
+   "id": "h1344",
+   "name": "Дуб Шерман коньяк коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#946e43",
+   "textures": [
+    "ST32",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1344"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1344_32/",
+   "scan": true
+  },
+  {
+   "code": "H1346",
+   "id": "h1346",
+   "name": "Дуб Шерман антрацит",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#5c4e48",
+   "textures": [
+    "ST32"
+   ],
+   "aliases": [
+    "Q1346"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1346_32/",
+   "scan": true
+  },
+  {
+   "code": "H1357",
+   "id": "h1357",
+   "name": "Дуб Шпрее серо-бежевый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#ac9882",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1357_10/",
+   "scan": true
+  },
+  {
+   "code": "H1362",
+   "id": "h1362",
+   "name": "Дуб Барония светлый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c4aa90",
+   "textures": [
+    "ST12"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1362_12/",
+   "scan": true
+  },
+  {
+   "code": "H1367",
+   "id": "h1367",
+   "name": "Дуб Каселла натуральный светлый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#cfb28d",
+   "textures": [
+    "ST40",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1367"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1367_40/",
+   "scan": true
+  },
+  {
+   "code": "H1369",
+   "id": "h1369",
+   "name": "Дуб Каселла каштановый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#4f3e34",
+   "textures": [
+    "ST40",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1369"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1369_40/",
+   "scan": true
+  },
+  {
+   "code": "H1377",
+   "id": "h1377",
+   "name": "Дуб Орлеанский песочно-бежевый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#b9a18a",
+   "textures": [
+    "ST36"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1377_36/",
+   "scan": true
+  },
+  {
+   "code": "H1379",
+   "id": "h1379",
+   "name": "Дуб Орлеанский коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#7c695b",
+   "textures": [
+    "ST36"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1379_36/",
+   "scan": true
+  },
+  {
+   "code": "H1385",
+   "id": "h1385",
+   "name": "Дуб Каселла натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#b78f68",
+   "textures": [
+    "ST40",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1385"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1385_40/",
+   "scan": true
+  },
+  {
+   "code": "H1386",
+   "id": "h1386",
+   "name": "Дуб Каселла коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#916d4e",
+   "textures": [
+    "ST40",
+    "STG3"
+   ],
+   "aliases": [
+    "Q1386"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1386_40/",
+   "scan": true
+  },
+  {
+   "code": "H1399",
+   "id": "h1399",
+   "name": "Дуб Денвер трюфель",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#9b8671",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1399_10/",
+   "scan": true
+  },
+  {
+   "code": "H193",
+   "id": "h193",
+   "name": "Дуб наборный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c1ac88",
+   "textures": [
+    "ST12",
+    "STG2"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H193_12/",
+   "scan": true
+  },
+  {
+   "code": "H2032",
+   "id": "h2032",
+   "name": "Дуб Хантон светлый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": "Коричневый",
+   "color": "#9d7a51",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H2032_10/",
+   "scan": true
+  },
+  {
+   "code": "H2033",
+   "id": "h2033",
+   "name": "Дуб Хантон тёмный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": "Коричневый",
+   "color": "#755436",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H2033_10/",
+   "scan": true
+  },
+  {
+   "code": "H2409",
+   "id": "h2409",
+   "name": "Дуб Кардифф коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": "Коричневый",
+   "color": "#49372a",
+   "textures": [
+    "STG8"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H2409_STG8/",
+   "scan": true
+  },
+  {
+   "code": "H305",
+   "id": "h305",
+   "name": "Дуб Тонсберг натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#bfa68d",
+   "textures": [
+    "ST12",
+    "STG2"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H305_12/",
+   "scan": true
+  },
+  {
+   "code": "H309",
+   "id": "h309",
+   "name": "Дуб Тонсберг коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#725440",
+   "textures": [
+    "ST12"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H309_12/",
+   "scan": true
+  },
+  {
+   "code": "H3131",
+   "id": "h3131",
+   "name": "Дуб Давос натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c6af8b",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3131_12/",
+   "scan": true
+  },
+  {
+   "code": "H3133",
+   "id": "h3133",
+   "name": "Дуб Давос трюфель",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#876d59",
+   "textures": [
+    "ST12",
+    "STG2"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3133_12/",
+   "scan": true
+  },
+  {
+   "code": "H3146",
+   "id": "h3146",
+   "name": "Дуб Лоренцо бежево-серый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#ab9c8a",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3146_19/",
+   "scan": true
+  },
+  {
+   "code": "H3152",
+   "id": "h3152",
+   "name": "Дуб Виченца белёный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#e2bd95",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3152_19/",
+   "scan": true
+  },
+  {
+   "code": "H3154",
+   "id": "h3154",
+   "name": "Дуб Чарльстон тёмно-коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#755940",
+   "textures": [
+    "ST36",
+    "STG8"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3154_36/",
+   "scan": true
+  },
+  {
+   "code": "H3156",
+   "id": "h3156",
+   "name": "Дуб Корбридж серый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#a08976",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3156_12/",
+   "scan": true
+  },
+  {
+   "code": "H3157",
+   "id": "h3157",
+   "name": "Дуб Виченца",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#d2b389",
+   "textures": [
+    "ST12",
+    "STG2",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3157_12/",
+   "scan": true
+  },
+  {
+   "code": "H3170",
+   "id": "h3170",
+   "name": "Дуб Кендал натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#bda181",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3170_12/",
+   "scan": true
+  },
+  {
+   "code": "H3176",
+   "id": "h3176",
+   "name": "Дуб Галифакс олово",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#84664c",
+   "textures": [
+    "ST37",
+    "STG3"
+   ],
+   "aliases": [
+    "Q3176"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3176_37/",
+   "scan": true
+  },
+  {
+   "code": "H3303",
+   "id": "h3303",
+   "name": "Дуб Гамильтон натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c09f72",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3303_10/",
+   "scan": true
+  },
+  {
+   "code": "H3309",
+   "id": "h3309",
+   "name": "Дуб Гладстоун песочный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c8ab8a",
+   "textures": [
+    "ST28",
+    "STR5"
+   ],
+   "aliases": [
+    "Q3309"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3309_28/",
+   "scan": true
+  },
+  {
+   "code": "H3315",
+   "id": "h3315",
+   "name": "Дуб Кунео натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#8e6c4f",
+   "textures": [
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3315_STR6/"
+  },
+  {
+   "code": "H3317",
+   "id": "h3317",
+   "name": "Дуб Кунео коричневый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#b08d6a",
+   "textures": [
+    "ST28"
+   ],
+   "aliases": [
+    "Q3317"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3317_28/",
+   "scan": true
+  },
+  {
+   "code": "H3322",
+   "id": "h3322",
+   "name": "Дуб Ровато натуральный светлый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c2a480",
+   "textures": [
+    "ST17",
+    "STG8"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3322_17/",
+   "scan": true
+  },
+  {
+   "code": "H3325",
+   "id": "h3325",
+   "name": "Дуб Гладстоун табак",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#635144",
+   "textures": [
+    "ST28",
+    "STR5"
+   ],
+   "aliases": [
+    "Q3325"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3325_28/",
+   "scan": true
+  },
+  {
+   "code": "H3326",
+   "id": "h3326",
+   "name": "Дуб Гладстоун серо-бежевый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#b39a7d",
+   "textures": [
+    "ST28"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3326_28/",
+   "scan": true
+  },
+  {
+   "code": "H3331",
+   "id": "h3331",
+   "name": "Дуб Небраска натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c3a47f",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3331_10/",
+   "scan": true
+  },
+  {
+   "code": "H3359",
+   "id": "h3359",
+   "name": "Дуб Давенпорт натуральный светлый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#c3a27f",
+   "textures": [
+    "ST32",
+    "STG3"
+   ],
+   "aliases": [
+    "Q3359"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3359_32/",
+   "scan": true
+  },
+  {
+   "code": "H3395",
+   "id": "h3395",
+   "name": "Дуб Корбридж натуральный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#bf9360",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3395_12/",
+   "scan": true
+  },
+  {
+   "code": "H3398",
+   "id": "h3398",
+   "name": "Дуб Кендал коньяк",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#926840",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3398_12/",
+   "scan": true
+  },
+  {
+   "code": "R1088",
+   "id": "r1088",
+   "name": "Дуб Оротава Песочный",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#dacbb6",
+   "textures": [
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R1088_STR6/"
+  },
+  {
+   "code": "R1500",
+   "id": "r1500",
+   "name": "Дуб наборный Брилон",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#7f7065",
+   "textures": [
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R1500_STR6/"
+  },
+  {
+   "code": "R1501",
+   "id": "r1501",
+   "name": "Дуб Баксан светлый",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#8e6444",
+   "textures": [
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R1501_STR6/"
+  },
+  {
+   "code": "R1502",
+   "id": "r1502",
+   "name": "Дуб Баксан золото",
+   "kind": "wood",
+   "group": "Дуб",
+   "tone": null,
+   "color": "#3b2b23",
+   "textures": [
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R1502_STR6/"
+  },
+  {
+   "code": "AH011",
+   "id": "ah011",
+   "name": "Пихта Неброди рустикальная",
+   "kind": "wood",
+   "group": "Ель",
+   "tone": null,
+   "color": "#b09370",
+   "textures": [
+    "STG8",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H011_STG8/",
+   "scan": true
+  },
+  {
+   "code": "H1487",
+   "id": "h1487",
+   "name": "Пихта Брамберг",
+   "kind": "wood",
+   "group": "Ель",
+   "tone": null,
+   "color": "#b3906d",
+   "textures": [
+    "ST22"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1487_22/",
+   "scan": true
+  },
+  {
+   "code": "H1708",
+   "id": "h1708",
+   "name": "Каштан Брайтон",
+   "kind": "wood",
+   "group": "Каштан",
+   "tone": null,
+   "color": "#b29074",
+   "textures": [
+    "ST17",
+    "STG8"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1708_17/",
+   "scan": true
+  },
+  {
+   "code": "H1710",
+   "id": "h1710",
+   "name": "Каштан Кентукки песочный",
+   "kind": "wood",
+   "group": "Каштан",
+   "tone": null,
+   "color": "#cab49a",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1710_10/",
+   "scan": true
+  },
+  {
+   "code": "H3840",
+   "id": "h3840",
+   "name": "Клён Мандаль натуральный",
+   "kind": "wood",
+   "group": "Клён",
+   "tone": null,
+   "color": "#dfc199",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3840_9/",
+   "scan": true
+  },
+  {
+   "code": "H3860",
+   "id": "h3860",
+   "name": "Клён сахарный шампань",
+   "kind": "wood",
+   "group": "Клён",
+   "tone": null,
+   "color": "#e2d0bc",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3860_9/",
+   "scan": true
+  },
+  {
+   "code": "H7586",
+   "id": "h7586",
+   "name": "Ноче Альба табак",
+   "kind": "wood",
+   "group": "Клён",
+   "tone": null,
+   "color": "#674530",
+   "textures": [
+    "ST17",
+    "STG8"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H7586_17/",
+   "scan": true
+  },
+  {
+   "code": "H1307",
+   "id": "h1307",
+   "name": "Орех Вармия коричневый",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#63422e",
+   "textures": [
+    "ST19",
+    "STG3"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1307_19/",
+   "scan": true
+  },
+  {
+   "code": "H1714",
+   "id": "h1714",
+   "name": "Орех Линкольн",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#745035",
+   "textures": [
+    "ST19",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1714_19/",
+   "scan": true
+  },
+  {
+   "code": "H1715",
+   "id": "h1715",
+   "name": "Орех Парона",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#c59976",
+   "textures": [
+    "ST12"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1715_12/",
+   "scan": true
+  },
+  {
+   "code": "H3700",
+   "id": "h3700",
+   "name": "Орех Пацифик натуральный",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#b49470",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3700_10/",
+   "scan": true
+  },
+  {
+   "code": "H3702",
+   "id": "h3702",
+   "name": "Орех Пацифик табак",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#634c39",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3702_10/",
+   "scan": true
+  },
+  {
+   "code": "H3710",
+   "id": "h3710",
+   "name": "Орех Карини натуральный",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#7a6049",
+   "textures": [
+    "ST12",
+    "STR5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3710_12/",
+   "scan": true
+  },
+  {
+   "code": "H3730",
+   "id": "h3730",
+   "name": "Гикори натуральный",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#c5a170",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3730_10/",
+   "scan": true
+  },
+  {
+   "code": "H3734",
+   "id": "h3734",
+   "name": "Орех Дижон натуральный",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#8d623b",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3734_9/",
+   "scan": true
+  },
+  {
+   "code": "H3786",
+   "id": "h3786",
+   "name": "Древесина Боливар натуральная",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#a07d68",
+   "textures": [
+    "ST19",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3786_19/",
+   "scan": true
+  },
+  {
+   "code": "H3787",
+   "id": "h3787",
+   "name": "Древесина Боливар коричневая",
+   "kind": "wood",
+   "group": "Орех",
+   "tone": null,
+   "color": "#71503c",
+   "textures": [
+    "ST19",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3787_19/",
+   "scan": true
+  },
+  {
+   "code": "H1401",
+   "id": "h1401",
+   "name": "Сосна Касцина",
+   "kind": "wood",
+   "group": "Сосна",
+   "tone": "Белый",
+   "color": "#d6d1c5",
+   "textures": [
+    "ST22",
+    "STG0"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1401_22/",
+   "scan": true
+  },
+  {
+   "code": "H3430",
+   "id": "h3430",
+   "name": "Сосна Аланд белая",
+   "kind": "wood",
+   "group": "Сосна",
+   "tone": null,
+   "color": "#d3c4b3",
+   "textures": [
+    "ST22",
+    "STG8"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3430_22/",
+   "scan": true
+  },
+  {
+   "code": "H3433",
+   "id": "h3433",
+   "name": "Сосна Аланд полярная",
+   "kind": "wood",
+   "group": "Сосна",
+   "tone": null,
+   "color": "#e7ddcc",
+   "textures": [
+    "ST22"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3433_22/",
+   "scan": true
+  },
+  {
+   "code": "H3450",
+   "id": "h3450",
+   "name": "Флитвуд белый",
+   "kind": "wood",
+   "group": "Сосна",
+   "tone": "Коричневый",
+   "color": "#e3d4be",
+   "textures": [
+    "ST22"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H3450_22/",
+   "scan": true
+  },
+  {
+   "code": "H1205",
+   "id": "h1205",
+   "name": "Ясень Лугано натуральный",
+   "kind": "wood",
+   "group": "Ясень",
+   "tone": null,
+   "color": "#7d573b",
+   "textures": [
+    "STR7"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1205_STR7/"
+  },
+  {
+   "code": "H1223",
+   "id": "h1223",
+   "name": "Ясень Севилья",
+   "kind": "wood",
+   "group": "Ясень",
+   "tone": null,
+   "color": "#e9dccb",
+   "textures": [
+    "ST19"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1223_19/",
+   "scan": true
+  },
+  {
+   "code": "H1225",
+   "id": "h1225",
+   "name": "Ясень Тронхейм",
+   "kind": "wood",
+   "group": "Ясень",
+   "tone": null,
+   "color": "#f0ece8",
+   "textures": [
+    "ST12",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1225_12/",
+   "scan": true
+  },
+  {
+   "code": "H1228",
+   "id": "h1228",
+   "name": "Ясень Абано антрацит",
+   "kind": "wood",
+   "group": "Ясень",
+   "tone": null,
+   "color": "#151515",
+   "textures": [
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1228_STR6/"
+  },
+  {
+   "code": "H1250",
+   "id": "h1250",
+   "name": "Ясень Наварра",
+   "kind": "wood",
+   "group": "Ясень",
+   "tone": null,
+   "color": "#d3bea6",
+   "textures": [
+    "ST36",
+    "STR4"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/H1250_36/",
+   "scan": true
+  },
+  {
+   "code": "F186",
+   "id": "f186",
+   "name": "Бетон Чикаго светло-серый",
+   "kind": "material",
+   "group": "Бетон",
+   "tone": "Серый",
+   "color": "#9b9794",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F186_9/",
+   "scan": true
+  },
+  {
+   "code": "F187",
+   "id": "f187",
+   "name": "Бетон Чикаго тёмно-серый",
+   "kind": "material",
+   "group": "Бетон",
+   "tone": "Серый",
+   "color": "#615649",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F187_9/",
+   "scan": true
+  },
+  {
+   "code": "F486",
+   "id": "f486",
+   "name": "Спаркл Грэйн белый",
+   "kind": "material",
+   "group": "Бетон",
+   "tone": "Белый",
+   "color": "#d5cec3",
+   "textures": [
+    "ST76",
+    "STG6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F486_76/",
+   "scan": true
+  },
+  {
+   "code": "F637",
+   "id": "f637",
+   "name": "Хромикс белый",
+   "kind": "material",
+   "group": "Бетон",
+   "tone": "Белый",
+   "color": "#e1d9c7",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F637_10/",
+   "scan": true
+  },
+  {
+   "code": "F638",
+   "id": "f638",
+   "name": "Хромикс серебро",
+   "kind": "material",
+   "group": "Бетон",
+   "tone": "Серый",
+   "color": "#a29b93",
+   "textures": [
+    "ST10",
+    "STR6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F638_10/",
+   "scan": true
+  },
+  {
+   "code": "F031",
+   "id": "f031",
+   "name": "Гранит Кашиа светло-серый",
+   "kind": "material",
+   "group": "Гранит",
+   "tone": "Серый",
+   "color": "#c4bebc",
+   "textures": [
+    "ST78",
+    "STG1"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F031_78/",
+   "error": "Truncated File Read"
+  },
+  {
+   "code": "F032",
+   "id": "f032",
+   "name": "Гранит Кашиа серый",
+   "kind": "material",
+   "group": "Гранит",
+   "tone": "Серый",
+   "color": "#686560",
+   "textures": [
+    "ST78",
+    "STG1"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F032_78/",
+   "error": "Truncated File Read"
+  },
+  {
+   "code": "AF030",
+   "id": "af030",
+   "name": "Травертин Маргарита",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": null,
+   "color": "#e5d1b8",
+   "textures": [
+    "STG5"
+   ],
+   "aliases": [
+    "F030"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F030_STG5/",
+   "scan": true
+  },
+  {
+   "code": "AF052",
+   "id": "af052",
+   "name": "Травертин Кале",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Бежевый",
+   "color": "#c3bab2",
+   "textures": [
+    "STG5"
+   ],
+   "aliases": [
+    "F052"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F052_STG5/",
+   "scan": true
+  },
+  {
+   "code": "F1003",
+   "id": "f1003",
+   "name": "Kамень Бургас коричневый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Коричневый",
+   "color": "#8c7669",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1003_STRA/"
+  },
+  {
+   "code": "F1013",
+   "id": "f1013",
+   "name": "Камень Бургас антрацит",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Чёрный",
+   "color": "#323130",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1013_STRA/"
+  },
+  {
+   "code": "F1014",
+   "id": "f1014",
+   "name": "Камень Бургас серый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Серый",
+   "color": "#736f6c",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1014_STRA/"
+  },
+  {
+   "code": "F1015",
+   "id": "f1015",
+   "name": "Камень Бургас терракот",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Серый",
+   "color": "#403934",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1015_STRA/"
+  },
+  {
+   "code": "F1016",
+   "id": "f1016",
+   "name": "Камень Хэмптон светло-серый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": null,
+   "color": "#8a847e",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1016_STRA/"
+  },
+  {
+   "code": "F1017",
+   "id": "f1017",
+   "name": "Камень Хэмптон песочный",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": null,
+   "color": "#817166",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1017_STRA/"
+  },
+  {
+   "code": "F1018",
+   "id": "f1018",
+   "name": "Камень Хэмптон индиго",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": null,
+   "color": "#6a6560",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1018_STRA/"
+  },
+  {
+   "code": "F1019",
+   "id": "f1019",
+   "name": "Базальт Марс серый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": null,
+   "color": "#393837",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1019_STRA/"
+  },
+  {
+   "code": "F1022",
+   "id": "f1022",
+   "name": "Камень Пьемонт чёрный",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": null,
+   "color": "#564f49",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1022_STRA/"
+  },
+  {
+   "code": "F1023",
+   "id": "f1023",
+   "name": "Камень Пьемонт серый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": null,
+   "color": "#b4ac9c",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1023_STRA/"
+  },
+  {
+   "code": "F1036",
+   "id": "f1036",
+   "name": "Камень Брук серый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Серый",
+   "color": "#98918a",
+   "textures": [
+    "STGA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1036_STGA/"
+  },
+  {
+   "code": "F121",
+   "id": "f121",
+   "name": "Камень Металл антрацит",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Серый",
+   "color": "#5d5953",
+   "textures": [
+    "ST87"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F121_87/",
+   "scan": true
+  },
+  {
+   "code": "F251",
+   "id": "f251",
+   "name": "Камень Гави серо-коричневый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Зеленый",
+   "color": "#7f776b",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F251_9/",
+   "scan": true
+  },
+  {
+   "code": "F352",
+   "id": "f352",
+   "name": "Базальтино терра",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Коричневый",
+   "color": "#6c6458",
+   "textures": [
+    "ST76"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F352_76/",
+   "scan": true
+  },
+  {
+   "code": "F620",
+   "id": "f620",
+   "name": "Сталь Серебро антрацит",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Серый",
+   "color": "#6b6663",
+   "textures": [
+    "ST87"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F620_87/",
+   "scan": true
+  },
+  {
+   "code": "F675",
+   "id": "f675",
+   "name": "Камень Кальвия светло-серый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Серый",
+   "color": "#dad3cc",
+   "textures": [
+    "ST75"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F675_75/",
+   "scan": true
+  },
+  {
+   "code": "F676",
+   "id": "f676",
+   "name": "Камень Кальвия песочно-серый",
+   "kind": "material",
+   "group": "Другие репродукции камня",
+   "tone": "Бежевый",
+   "color": "#d6cbc0",
+   "textures": [
+    "ST75"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F676_75/",
+   "scan": true
+  },
+  {
+   "code": "F1011",
+   "id": "f1011",
+   "name": "Металл винтаж Манхеттен",
+   "kind": "material",
+   "group": "Металл",
+   "tone": null,
+   "color": "#1b1b1d",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1011_STRA/"
+  },
+  {
+   "code": "F1027",
+   "id": "f1027",
+   "name": "Металл Бруклин асфальт",
+   "kind": "material",
+   "group": "Металл",
+   "tone": null,
+   "color": "#6d635c",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1027_STRA/"
+  },
+  {
+   "code": "F1028",
+   "id": "f1028",
+   "name": "Металл Бруклин шампань",
+   "kind": "material",
+   "group": "Металл",
+   "tone": null,
+   "color": "#705e4d",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1028_STRA/"
+  },
+  {
+   "code": "F1029",
+   "id": "f1029",
+   "name": "Металл Бруклин бронза",
+   "kind": "material",
+   "group": "Металл",
+   "tone": null,
+   "color": "#382d22",
+   "textures": [
+    "STRA"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1029_STRA/"
+  },
+  {
+   "code": "F1032",
+   "id": "f1032",
+   "name": "Металл окси Тасмания",
+   "kind": "material",
+   "group": "Металл",
+   "tone": null,
+   "color": "#3a271c",
+   "textures": [
+    "STRB"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1032_STRB/"
+  },
+  {
+   "code": "F302",
+   "id": "f302",
+   "name": "Ферро бронза",
+   "kind": "material",
+   "group": "Металл",
+   "tone": "Коричневый",
+   "color": "#705949",
+   "textures": [
+    "ST87"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F302_87/",
+   "scan": true
+  },
+  {
+   "code": "F323",
+   "id": "f323",
+   "name": "Кобра бронза",
+   "kind": "material",
+   "group": "Металл",
+   "tone": "Коричневый",
+   "color": "#896d55",
+   "textures": [
+    "ST20"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F323_20/",
+   "scan": true
+  },
+  {
+   "code": "F502",
+   "id": "f502",
+   "name": "Алюминий мелкоматированный",
+   "kind": "material",
+   "group": "Металл",
+   "tone": "Серый",
+   "color": "#939089",
+   "textures": [
+    "ST7"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F502_7/",
+   "scan": true
+  },
+  {
+   "code": "F528",
+   "id": "f528",
+   "name": "Металл брашированный бронзовый",
+   "kind": "material",
+   "group": "Металл",
+   "tone": "Коричневый",
+   "color": "#6c513d",
+   "textures": [
+    "ST20"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F528_20/",
+   "scan": true
+  },
+  {
+   "code": "F765",
+   "id": "f765",
+   "name": "Серебристый матовый",
+   "kind": "material",
+   "group": "Металл",
+   "tone": "Серый",
+   "color": "#a8a7a0",
+   "textures": [
+    "ST20"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F765_20/",
+   "scan": true
+  },
+  {
+   "code": "AF228",
+   "id": "af228",
+   "name": "Титанит антрацит",
+   "kind": "material",
+   "group": "Минерал",
+   "tone": "Серый",
+   "color": "#3d3430",
+   "textures": [
+    "STG1"
+   ],
+   "aliases": [
+    "F228"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F228_STG1/",
+   "scan": true
+  },
+  {
+   "code": "F208",
+   "id": "f208",
+   "name": "Камень Пьетра Фанано серый",
+   "kind": "material",
+   "group": "Минерал",
+   "tone": "Серый",
+   "color": "#807b78",
+   "textures": [
+    "ST75",
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F208_75/",
+   "scan": true
+  },
+  {
+   "code": "F226",
+   "id": "f226",
+   "name": "Титанит песочно-бежевый",
+   "kind": "material",
+   "group": "Минерал",
+   "tone": "Серый",
+   "color": "#8c755f",
+   "textures": [
+    "ST78",
+    "STG1"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F226_78/",
+   "scan": true
+  },
+  {
+   "code": "F227",
+   "id": "f227",
+   "name": "Титанит серый",
+   "kind": "material",
+   "group": "Минерал",
+   "tone": "Серый",
+   "color": "#63584f",
+   "textures": [
+    "ST78",
+    "STG1"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F227_78/",
+   "scan": true
+  },
+  {
+   "code": "F230",
+   "id": "f230",
+   "name": "Камень Пьетра Фанано светло-серый",
+   "kind": "material",
+   "group": "Минерал",
+   "tone": "Серый",
+   "color": "#beb3a9",
+   "textures": [
+    "ST75",
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F230_75/",
+   "error": "Truncated File Read"
+  },
+  {
+   "code": "AF/F800",
+   "id": "af-f800",
+   "name": "Мрамор Кристалл",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Белый",
+   "color": "#efebe6",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F800_9/",
+   "scan": true
+  },
+  {
+   "code": "F093",
+   "id": "f093",
+   "name": "Мрамор Чиполлино серый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Серый",
+   "color": "#98918a",
+   "textures": [
+    "ST7",
+    "STG7"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F093_7/",
+   "scan": true
+  },
+  {
+   "code": "F095",
+   "id": "f095",
+   "name": "Мрамор Сиена серый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Серый",
+   "color": "#978e85",
+   "textures": [
+    "ST87",
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F095_87/",
+   "scan": true
+  },
+  {
+   "code": "F1000",
+   "id": "f1000",
+   "name": "Мрамор светлый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#e5dfd4",
+   "textures": [
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1000_STG5/"
+  },
+  {
+   "code": "F1002",
+   "id": "f1002",
+   "name": "Мрамор серый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#b9b8b6",
+   "textures": [
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1002_STG5/"
+  },
+  {
+   "code": "F1004",
+   "id": "f1004",
+   "name": "Мрамор Воклюз",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#e4e0d4",
+   "textures": [
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1004_STG5/"
+  },
+  {
+   "code": "F1005",
+   "id": "f1005",
+   "name": "Мрамор Юрский песочный",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#9c8777",
+   "textures": [
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1005_STG5/"
+  },
+  {
+   "code": "F1006",
+   "id": "f1006",
+   "name": "Мрамор Юрский серый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#9f958b",
+   "textures": [
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1006_STG5/"
+  },
+  {
+   "code": "F1021",
+   "id": "f1021",
+   "name": "Мрамор Гуанси жемчужный",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#cbcac6",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1021_ST9/"
+  },
+  {
+   "code": "F1024",
+   "id": "f1024",
+   "name": "Мрамор Пуштулим бежевый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Бежевый",
+   "color": "#8d7767",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1024_ST9/"
+  },
+  {
+   "code": "F1025",
+   "id": "f1025",
+   "name": "Мрамор Пуштулим серый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Серый",
+   "color": "#4e4a45",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1025_ST9/"
+  },
+  {
+   "code": "F1026",
+   "id": "f1026",
+   "name": "Мрамор Газнан серо-коричневый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#686361",
+   "textures": [
+    "STRD"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1026_STRD/"
+  },
+  {
+   "code": "F1030",
+   "id": "f1030",
+   "name": "Мрамор Сан-Матео бордо",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#2a2727",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1030_ST9/"
+  },
+  {
+   "code": "F1031",
+   "id": "f1031",
+   "name": "Мрамор Дуковский янтарный",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#9a8578",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1031_ST9/"
+  },
+  {
+   "code": "F1033",
+   "id": "f1033",
+   "name": "Мрамор Чиполлино серо-бежевый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#cbc9bd",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1033_ST9/"
+  },
+  {
+   "code": "F1034",
+   "id": "f1034",
+   "name": "Мрамор Сан-Матео золото",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#544940",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1034_ST9/"
+  },
+  {
+   "code": "F1035",
+   "id": "f1035",
+   "name": "Мрамор Шанси песочный",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Жёлтый",
+   "color": "#b9b8b2",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1035_ST9/"
+  },
+  {
+   "code": "F1037",
+   "id": "f1037",
+   "name": "Мрамор Гуанси песочный",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": null,
+   "color": "#e4d7c4",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F1037_ST9/"
+  },
+  {
+   "code": "F108",
+   "id": "f108",
+   "name": "Мрамор Сан-Лука",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Бежевый",
+   "color": "#e1d7c4",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F108_9/",
+   "scan": true
+  },
+  {
+   "code": "F205",
+   "id": "f205",
+   "name": "Камень Пьетра Гриджиа антрацит",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Серый",
+   "color": "#685f56",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F205_9/",
+   "scan": true
+  },
+  {
+   "code": "F206",
+   "id": "f206",
+   "name": "Камень Пьетра Гриджиа чёрный",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Чёрный",
+   "color": "#343030",
+   "textures": [
+    "PM",
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F206_PM/",
+   "scan": true
+  },
+  {
+   "code": "F229",
+   "id": "f229",
+   "name": "Мрамор Кремона",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Бежевый",
+   "color": "#ede6dd",
+   "textures": [
+    "ST75",
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F229_75/",
+   "scan": true
+  },
+  {
+   "code": "F243",
+   "id": "f243",
+   "name": "Мрамор Кандела cветло-серый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Серый",
+   "color": "#aaa5a1",
+   "textures": [
+    "ST10",
+    "ST76",
+    "STG6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F243_10/",
+   "scan": true
+  },
+  {
+   "code": "F812",
+   "id": "f812",
+   "name": "Мрамор Леванто белый",
+   "kind": "material",
+   "group": "Мрамор",
+   "tone": "Белый",
+   "color": "#edebe6",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F812_9/",
+   "scan": true
+  },
+  {
+   "code": "F021",
+   "id": "f021",
+   "name": "Терраццо Триест серый",
+   "kind": "material",
+   "group": "Терраццо",
+   "tone": "Серый",
+   "color": "#9c9891",
+   "textures": [
+    "ST75",
+    "STG5"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F021_75/",
+   "scan": true
+  },
+  {
+   "code": "AF/F416",
+   "id": "af-f416",
+   "name": "Текстиль бежевый",
+   "kind": "material",
+   "group": "Фантазийные декоры",
+   "tone": "Бежевый",
+   "color": "#d2c3aa",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F416_10/",
+   "scan": true
+  },
+  {
+   "code": "F433",
+   "id": "f433",
+   "name": "Лён антрацит",
+   "kind": "material",
+   "group": "Фантазийные декоры",
+   "tone": "Серый",
+   "color": "#827b76",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F433_10/",
+   "scan": true
+  },
+  {
+   "code": "F685",
+   "id": "f685",
+   "name": "Акапулько",
+   "kind": "material",
+   "group": "Фантазийные декоры",
+   "tone": "Коричневый",
+   "color": "#bca587",
+   "textures": [
+    "ST10"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F685_10/",
+   "scan": true
+  },
+  {
+   "code": "F234",
+   "id": "f234",
+   "name": "Сланец Скиваро светло-серый",
+   "kind": "material",
+   "group": "Шифер",
+   "tone": "Серый",
+   "color": "#b3aeab",
+   "textures": [
+    "ST76",
+    "STG6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F234_76/",
+   "scan": true
+  },
+  {
+   "code": "F235",
+   "id": "f235",
+   "name": "Сланец Скиваро",
+   "kind": "material",
+   "group": "Шифер",
+   "tone": "Серый",
+   "color": "#464445",
+   "textures": [
+    "ST10",
+    "STG6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F235_10/",
+   "scan": true
+  },
+  {
+   "code": "F237",
+   "id": "f237",
+   "name": "Сланец Чуприя",
+   "kind": "material",
+   "group": "Шифер",
+   "tone": "Чёрный",
+   "color": "#322c29",
+   "textures": [
+    "ST76"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/F237_76/",
+   "scan": true
+  },
+  {
+   "code": "AU/U163",
+   "id": "au-u163",
+   "name": "Карри жёлтый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Жёлтый",
+   "color": "#e0b043",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U163_9/",
+   "ncs": "S2060-Y10R",
+   "ral": "1032"
+  },
+  {
+   "code": "AU/U311",
+   "id": "au-u311",
+   "name": "Бургундский красный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Красный",
+   "color": "#6b0f15",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U311_9/",
+   "ncs": "S5040-R"
+  },
+  {
+   "code": "AU/U325",
+   "id": "au-u325",
+   "name": "Розовый антик",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Розовый",
+   "color": "#c39b96",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U325_9/",
+   "ncs": "S3010-Y80R"
+  },
+  {
+   "code": "AU/U350",
+   "id": "au-u350",
+   "name": "Сиена оранж",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Оранжевый",
+   "color": "#d46d00",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U350_9/",
+   "ncs": "S3060-Y40R"
+  },
+  {
+   "code": "AU/U504",
+   "id": "au-u504",
+   "name": "Альпийское озеро",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#365067",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U504_9/",
+   "ncs": "S6020-R90B",
+   "ral": "5000"
+  },
+  {
+   "code": "AU/U525",
+   "id": "au-u525",
+   "name": "Делфт голубой",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#0064ab",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U525_9/",
+   "ncs": "S3060-R90B"
+  },
+  {
+   "code": "AU/U599",
+   "id": "au-u599",
+   "name": "Индиго синий",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#23262e",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U599_9/",
+   "ral": "5004"
+  },
+  {
+   "code": "AU/U630",
+   "id": "au-u630",
+   "name": "Зелёный лимон",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#badd4d",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U630_9/",
+   "ncs": "S1060-G40Y"
+  },
+  {
+   "code": "AU/U699",
+   "id": "au-u699",
+   "name": "Зелёный еловый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#182e26",
+   "textures": [
+    "ST9"
+   ],
+   "aliases": [
+    "U699"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U699_9/",
+   "ncs": "S8005-G",
+   "ral": "6012"
+  },
+  {
+   "code": "AU/U818",
+   "id": "au-u818",
+   "name": "Тёмно-коричневый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Коричневый",
+   "color": "#4b3226",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U818_9/",
+   "ncs": "S7010-Y70R"
+  },
+  {
+   "code": "R001",
+   "id": "r001",
+   "name": "Белый кремовый глянец",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Белый",
+   "color": "#fffdfc",
+   "textures": [
+    "GS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R001_GS/",
+   "ncs": "S0502-Y20R"
+  },
+  {
+   "code": "R002",
+   "id": "r002",
+   "name": "Белый натуральный глянец",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Белый",
+   "color": "#ffffff",
+   "textures": [
+    "GS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R002_GS/",
+   "ncs": "S0601-G"
+  },
+  {
+   "code": "R003",
+   "id": "r003",
+   "name": "Молочно-серый глянец",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#fffcf8",
+   "textures": [
+    "GS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R003_GS/",
+   "ncs": "S1002-Y20R"
+  },
+  {
+   "code": "R004",
+   "id": "r004",
+   "name": "Тёплый серый глянец",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#babdbb",
+   "textures": [
+    "GS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R004_GS/",
+   "ncs": "S4502-Y"
+  },
+  {
+   "code": "R005",
+   "id": "r005",
+   "name": "Серый графитовый глянец",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#3a3d39",
+   "textures": [
+    "GS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R005_GS/",
+   "ncs": "S7500-N"
+  },
+  {
+   "code": "R006",
+   "id": "r006",
+   "name": "Белый кремовый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Белый",
+   "color": "#fffdfc",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R006_MS/",
+   "ncs": "S0502-Y20R"
+  },
+  {
+   "code": "R007",
+   "id": "r007",
+   "name": "Белый натуральный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Белый",
+   "color": "#ffffff",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R007_MS/",
+   "ncs": "S0601-G"
+  },
+  {
+   "code": "R008",
+   "id": "r008",
+   "name": "Молочно-серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#fffcf8",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R008_MS/",
+   "ncs": "S1002-Y20R"
+  },
+  {
+   "code": "R009",
+   "id": "r009",
+   "name": "Тёплый серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#babdbb",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R009_MS/",
+   "ncs": "S4502-Y"
+  },
+  {
+   "code": "R010",
+   "id": "r010",
+   "name": "Серый графитовый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#3a3d39",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R010_MS/",
+   "ncs": "S7500-N"
+  },
+  {
+   "code": "R011",
+   "id": "r011",
+   "name": "Мягкий фисташковый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#d4d3bb",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R011_MS/",
+   "ncs": "S2010-G80Y"
+  },
+  {
+   "code": "R012",
+   "id": "r012",
+   "name": "Серо-голубой",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#889e9a",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R012_MS/",
+   "ncs": "S3010-B30G"
+  },
+  {
+   "code": "R013",
+   "id": "r013",
+   "name": "Розовый классический",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Розовый",
+   "color": "#a68b8a",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R013_MS/",
+   "ncs": "S3020-Y80R"
+  },
+  {
+   "code": "R014",
+   "id": "r014",
+   "name": "Светлый кофе",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#9e968c",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R014_MS/",
+   "ncs": "S3005-Y20R"
+  },
+  {
+   "code": "R015",
+   "id": "r015",
+   "name": "Фанго коричневый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Коричневый",
+   "color": "#4d4a47",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R015_MS/",
+   "ncs": "S7005-Y20R"
+  },
+  {
+   "code": "R016",
+   "id": "r016",
+   "name": "Зелёный кипарис",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#4e5c56",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R016_MS/",
+   "ncs": "S7020-B90G"
+  },
+  {
+   "code": "R017",
+   "id": "r017",
+   "name": "Серо-синий корунд",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#6d8183",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R017_MS/",
+   "ncs": "S5020-B"
+  },
+  {
+   "code": "R018",
+   "id": "r018",
+   "name": "Кирпичный красный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Красный",
+   "color": "#894d31",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R018_MS/",
+   "ncs": "S4040-Y70R"
+  },
+  {
+   "code": "R019",
+   "id": "r019",
+   "name": "Жёлтый янтарный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Жёлтый",
+   "color": "#dbbc7e",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R019_MS/",
+   "ncs": "S2030-Y10R"
+  },
+  {
+   "code": "R020",
+   "id": "r020",
+   "name": "Светлый циан",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#cfdadc",
+   "textures": [
+    "MS"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/R020_MS/",
+   "ncs": "S1010-B10G"
+  },
+  {
+   "code": "U104",
+   "id": "u104",
+   "name": "Алебастр белый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#fcf8e5",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U104_9/",
+   "ncs": "S0603-Y20R",
+   "ral": "1013"
+  },
+  {
+   "code": "U113",
+   "id": "u113",
+   "name": "Коттон бежевый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#feeed6",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U113_9/",
+   "ncs": "S1005-Y20R",
+   "ral": "1015"
+  },
+  {
+   "code": "U115",
+   "id": "u115",
+   "name": "Карат бежевый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#ede3c9",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U115_9/",
+   "ncs": "S1505-Y40R"
+  },
+  {
+   "code": "U125",
+   "id": "u125",
+   "name": "Жёлтый песок",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Жёлтый",
+   "color": "#e7c193",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U125_9/",
+   "ncs": "S2020-Y20R",
+   "ral": "1001"
+  },
+  {
+   "code": "U156",
+   "id": "u156",
+   "name": "Бежевый песок",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#e7d6c2",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U156_9/",
+   "ncs": "S2005-Y40R"
+  },
+  {
+   "code": "U201",
+   "id": "u201",
+   "name": "Серая галька",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#b0ab9f",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U201_9/",
+   "ncs": "S3502-Y20R",
+   "ral": "7044"
+  },
+  {
+   "code": "U211",
+   "id": "u211",
+   "name": "Миндаль бежевый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#b09e90",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U211_9/",
+   "ncs": "S4010-Y50R"
+  },
+  {
+   "code": "U216",
+   "id": "u216",
+   "name": "Камель бежевый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#fbf2e5",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U216_9/",
+   "ncs": "S1002-Y20R",
+   "ral": "9001"
+  },
+  {
+   "code": "U220",
+   "id": "u220",
+   "name": "Бежевый нежный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#ede3d9",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U220_9/",
+   "ncs": "S1002-Y20R",
+   "ral": "9001"
+  },
+  {
+   "code": "U222",
+   "id": "u222",
+   "name": "Крем бежевый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#fef4de",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U222_9/",
+   "ncs": "S0804-Y30R",
+   "ral": "9001"
+  },
+  {
+   "code": "U232",
+   "id": "u232",
+   "name": "Абрикос нюд",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#c49b89",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U232_TM/",
+   "ncs": "S2020-Y70R"
+  },
+  {
+   "code": "U250",
+   "id": "u250",
+   "name": "Карамель беж",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Бежевый",
+   "color": "#a88a6e",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U250_9/",
+   "ncs": "S5010-Y10R"
+  },
+  {
+   "code": "U321",
+   "id": "u321",
+   "name": "Красный китайский",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Красный",
+   "color": "#c82a24",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U321_9/",
+   "ncs": "S2070-Y90R",
+   "ral": "3033"
+  },
+  {
+   "code": "U335",
+   "id": "u335",
+   "name": "Красно-коричневый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Красный",
+   "color": "#85544e",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U335_9/",
+   "ncs": "S5020-Y90R"
+  },
+  {
+   "code": "U420",
+   "id": "u420",
+   "name": "Лиловый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Фиолетовый",
+   "color": "#927f95",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U420_TM/",
+   "ncs": "S4020-R50B"
+  },
+  {
+   "code": "U502",
+   "id": "u502",
+   "name": "Синий дымчатый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#556b7f",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U502_9/",
+   "ncs": "S5020-R90B",
+   "ral": "5014"
+  },
+  {
+   "code": "U540",
+   "id": "u540",
+   "name": "Деним голубой",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#93a1ae",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U540_9/",
+   "ncs": "S3010-R90B"
+  },
+  {
+   "code": "U545",
+   "id": "u545",
+   "name": "Синий балтийский",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#435564",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U545_TM/",
+   "ncs": "S6010-R90B"
+  },
+  {
+   "code": "U565",
+   "id": "u565",
+   "name": "Синий океан",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#274b5b",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U565_TM/",
+   "ncs": "S6020-B"
+  },
+  {
+   "code": "U575",
+   "id": "u575",
+   "name": "Синий космос",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Синий",
+   "color": "#162640",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U575_TM/",
+   "ncs": "S7020-R80B"
+  },
+  {
+   "code": "U604",
+   "id": "u604",
+   "name": "Зелёный эвкалипт",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#717970",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U604_9/",
+   "ncs": "S5010-G30Y",
+   "ral": "7033"
+  },
+  {
+   "code": "U608",
+   "id": "u608",
+   "name": "Зелёный фисташковый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#c9d3c2",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U608_TM/",
+   "ncs": "S2005-G20Y"
+  },
+  {
+   "code": "U636",
+   "id": "u636",
+   "name": "Фьёрд зелёный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#8e9c97",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U636_9/",
+   "ncs": "S4005-B80G"
+  },
+  {
+   "code": "U638",
+   "id": "u638",
+   "name": "Зелёный шалфей",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#bebba3",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U638_9/",
+   "ncs": "S3005-Y",
+   "ral": "7032"
+  },
+  {
+   "code": "U640",
+   "id": "u640",
+   "name": "Зелёный оливковый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#94936d",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U640_TM/",
+   "ncs": "S4020-G70Y"
+  },
+  {
+   "code": "U665",
+   "id": "u665",
+   "name": "Зелёный камень",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#4e5d55",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U665_9/",
+   "ncs": "S7005-B50G"
+  },
+  {
+   "code": "U669",
+   "id": "u669",
+   "name": "Серо-зеленый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Зеленый",
+   "color": "#7a7a70",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U669_9/",
+   "ncs": "S5502-G50Y",
+   "ral": "7003"
+  },
+  {
+   "code": "U702",
+   "id": "u702",
+   "name": "Кашемир серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#d7ccbb",
+   "textures": [
+    "ST78",
+    "ST9",
+    "STG1"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U702_78/",
+   "ncs": "S2502-Y50R"
+  },
+  {
+   "code": "U705",
+   "id": "u705",
+   "name": "Ангора серая",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#e1dcd0",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U705_9/",
+   "ncs": "S1502-Y20R"
+  },
+  {
+   "code": "U707",
+   "id": "u707",
+   "name": "Шёлк серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#e5e1de",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U707_9/",
+   "ncs": "S1500-N"
+  },
+  {
+   "code": "U708",
+   "id": "u708",
+   "name": "Светло-серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#d3cdc8",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U708_9/",
+   "ncs": "S2002-G50Y",
+   "ral": "7047"
+  },
+  {
+   "code": "U717",
+   "id": "u717",
+   "name": "Дакар серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#b7ab98",
+   "textures": [
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U717_TM/",
+   "ncs": "S3005-Y20R"
+  },
+  {
+   "code": "U727",
+   "id": "u727",
+   "name": "Серый камень",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#a19685",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U727_9/",
+   "ncs": "S4005-Y50R"
+  },
+  {
+   "code": "U732",
+   "id": "u732",
+   "name": "Серый асфальт",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#7f7f7f",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U732_9/",
+   "ncs": "S5000-N",
+   "ral": "7037"
+  },
+  {
+   "code": "U740",
+   "id": "u740",
+   "name": "Cеро-коричневый тёмный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#887f70",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U740_9/",
+   "ncs": "S5005-Y20R"
+  },
+  {
+   "code": "U741",
+   "id": "u741",
+   "name": "Лава серая",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#544e49",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U741_9/",
+   "ncs": "S7005-Y20R",
+   "ral": "7013"
+  },
+  {
+   "code": "U748",
+   "id": "u748",
+   "name": "Трюфель коричневый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#60544a",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U748_9/",
+   "ncs": "S7005-Y50R"
+  },
+  {
+   "code": "U750",
+   "id": "u750",
+   "name": "Ярко-серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#d0c9b9",
+   "textures": [
+    "ST9",
+    "STG1",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U750_9/",
+   "ncs": "S2502-Y20R",
+   "ral": "7044"
+  },
+  {
+   "code": "U755",
+   "id": "u755",
+   "name": "Серый Гавана",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#463d3e",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U755_9/",
+   "ncs": "S7502-R"
+  },
+  {
+   "code": "U763",
+   "id": "u763",
+   "name": "Серый перламутровый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#bfbeba",
+   "textures": [
+    "ST76",
+    "ST9",
+    "STG6"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U763_76/",
+   "ncs": "S2500-N",
+   "ral": "7038"
+  },
+  {
+   "code": "U767",
+   "id": "u767",
+   "name": "Кубанит серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#817970",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U767_9/",
+   "ncs": "S5502-Y50R",
+   "ral": "7048"
+  },
+  {
+   "code": "U775",
+   "id": "u775",
+   "name": "Серый дымчатый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#e6e3db",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U775_9/",
+   "ncs": "S1002-Y",
+   "ral": "9002"
+  },
+  {
+   "code": "U780",
+   "id": "u780",
+   "name": "Серый монументальный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#72787d",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U780_9/",
+   "ncs": "S5005-B20G",
+   "ral": "7046"
+  },
+  {
+   "code": "U788",
+   "id": "u788",
+   "name": "Арктика серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#958e90",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U788_9/",
+   "ncs": "S4500-N",
+   "ral": "7004"
+  },
+  {
+   "code": "U830",
+   "id": "u830",
+   "name": "Карамель нюд",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Коричневый",
+   "color": "#c08358",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U830_9/",
+   "ncs": "S3030-Y60R"
+  },
+  {
+   "code": "U899",
+   "id": "u899",
+   "name": "Нежный чёрный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Чёрный",
+   "color": "#2f2f2f",
+   "textures": [
+    "ST9",
+    "STG1"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U899_9/",
+   "ncs": "S8500-N",
+   "ral": "7021"
+  },
+  {
+   "code": "U960",
+   "id": "u960",
+   "name": "Оникс серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#626262",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U960_9/",
+   "ncs": "S6500-N"
+  },
+  {
+   "code": "U961",
+   "id": "u961",
+   "name": "Чёрный графит",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Чёрный",
+   "color": "#383133",
+   "textures": [
+    "ST7",
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U961_7/",
+   "ncs": "S8000-N",
+   "ral": "7021"
+  },
+  {
+   "code": "U963",
+   "id": "u963",
+   "name": "Диамант серый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#404040",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U963_9/",
+   "ncs": "S7500-N",
+   "ral": "7043"
+  },
+  {
+   "code": "U968",
+   "id": "u968",
+   "name": "Серый уголь",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Серый",
+   "color": "#302f35",
+   "textures": [
+    "ST9",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U968_9/",
+   "ncs": "S7502-B",
+   "ral": "7024"
+  },
+  {
+   "code": "U998",
+   "id": "u998",
+   "name": "Лес чёрный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Чёрный",
+   "color": "#020108",
+   "textures": [
+    "ST38"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U998_38/",
+   "ncs": "S8500-N",
+   "ral": "7021"
+  },
+  {
+   "code": "U999",
+   "id": "u999",
+   "name": "Чёрный",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Чёрный",
+   "color": "#020108",
+   "textures": [
+    "PM",
+    "ST12",
+    "ST19",
+    "ST20",
+    "ST7",
+    "ST78",
+    "ST9",
+    "STG1",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/U999_PM/",
+   "ncs": "S9000-N",
+   "ral": "9011"
+  },
+  {
+   "code": "W1000",
+   "id": "w1000",
+   "name": "Белый Премиум",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Белый",
+   "color": "#fdfcf3",
+   "textures": [
+    "ST19",
+    "ST38",
+    "ST76",
+    "ST9",
+    "STG6",
+    "TM"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/W1000_19/",
+   "ncs": "S0502-G",
+   "ral": "9003"
+  },
+  {
+   "code": "W1100",
+   "id": "w1100",
+   "name": "Белый Альпийский",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Белый",
+   "color": "#fefff8",
+   "textures": [
+    "PM",
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/W1100_PM/",
+   "ncs": "S0601-B",
+   "ral": "9003"
+  },
+  {
+   "code": "W1200",
+   "id": "w1200",
+   "name": "Фарфор белый",
+   "kind": "uni",
+   "group": "Однотонные декоры",
+   "tone": "Белый",
+   "color": "#f9f1e6",
+   "textures": [
+    "ST9"
+   ],
+   "url": "https://egger-russia.ru/furniture-interior-design/decors/W1200_9/",
+   "ncs": "S1002-Y",
+   "ral": "9002"
+  }
+ ]
+}
