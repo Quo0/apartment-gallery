@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Квартира в 3D</title>
+<script src="../theme.js"></script>
+<script src="../rail.js"></script>
+<script src="../object.js"></script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../themes.css">
+<link rel="stylesheet" href="../site.css">
+<style>
+  body { overflow: hidden; }
+  /* слева — полоса (.app.shell, стили в site.css) и панель открытого раздела; панель скрыта — её колонка схлопывается, сцена шире */
+  main { grid-column: 3; position: relative; min-width: 0; height: 100vh; display: flex; flex-direction: column; }
+  #stage { position: relative; flex: 1; min-height: 0; min-width: 0; } /* min-width: лента сбоку — сцена сжимается по ширине */
+  #view { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+
+  #side { grid-column: 2; display: block; width: 280px; overflow-y: auto; padding: var(--sp-4) var(--sp-3); }
+  #side h2 { margin: 0 8px var(--sp-3); font-size: var(--fs-xl); font-weight: 600; line-height: 1.35; }
+  .side-head { display: flex; align-items: center; gap: var(--sp-2); margin-bottom: var(--sp-3); }
+  #side .side-head h2 { margin-bottom: 0; }
+  .side-head .btn { margin-left: auto; padding: 3px 8px; }
+  #build { margin: var(--sp-3) 8px 0; font-size: var(--fs-sm); }
+  #keyList { margin: 0 8px; font-size: var(--fs-md); }
+  #keyList dt { margin-top: var(--sp-3); font-weight: 600; }
+  #keyList dd { margin: 2px 0 0; color: var(--text-secondary); }
+  /* «Настройки» рисует theme.menu со своим заголовком — у раздела он уже есть */
+  #settings > h2 { display: none; }
+  #settings .swatches, #settings .pairs { margin: 0 4px; grid-template-columns: 1fr; } /* в 280 px два столбца режут имена палитр */
+  #settings .pair span:last-child { white-space: normal; }
+  #settings .btn { margin: var(--sp-3) 4px 0; }
+  .gfx-note { margin: var(--sp-2) 8px 0; font-size: var(--fs-sm); color: var(--text-secondary); }
+  @media (max-width: 900px) {
+    /* телефон: сцена сверху, нижняя панель разделов на всю ширину; раздел — лист над панелью (в той же ячейке сетки, прижат книзу) */
+    .app.shell { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; height: 100vh; height: 100dvh; min-height: 0; }
+    main { grid-column: 1; grid-row: 1; height: auto; min-height: 0; }
+    #rail { grid-column: 1; grid-row: 2; position: static; }
+    #rail [data-section=keys] { display: none; } /* клавиш на телефоне нет */
+    #side { grid-column: 1; grid-row: 1; align-self: end; position: relative; z-index: 20; width: auto; max-height: 70vh; max-height: 70dvh; overflow-y: auto; overscroll-behavior: contain; transform: none; transition: none; height: auto;
+            border-radius: var(--r-md) var(--r-md) 0 0; border-top: 1px solid var(--border); box-shadow: var(--shadow-2); }
+  }
+
+  .opt.sub { margin: 4px 4px 0; font-size: var(--fs-lg); }
+  details.cams .go { padding-left: 26px; font-size: var(--fs-lg); }
+  details.looks summary .n { max-width: 55%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  details.looks .card { margin-left: 14px; }
+  /* «Вид» → «Скрыто»: строка — глаз, подпись, число поверхностей, ✕; показанная — тусклая */
+  #hiddenBox { margin-top: var(--sp-4); }
+  #hiddenList .g-row { gap: 2px; padding: 0 4px; font-size: var(--fs-lg); }
+  #hiddenList .g-row > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #hiddenList .g-row.off > span { color: var(--text-muted); }
+  #hiddenList small { flex: none; padding: 0 4px; color: var(--text-muted); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+  #hiddenBox .acts { display: flex; gap: 6px; margin: 6px 4px 0; }
+  #hiddenBox .acts .btn { flex: 1; padding: 4px 8px; }
+
+  /* поверх сцены: белый текст, подложка --scrim — сцена от темы не зависит */
+  .hud { position: absolute; z-index: 5; pointer-events: none; color: #fff; font-size: var(--fs-md); text-shadow: 0 1px 2px var(--scrim); }
+  #hint { left: 16px; bottom: 12px; max-width: calc(100% - 32px); padding: 3px 10px; border-radius: var(--r-sm); background: var(--scrim); }
+  #hint:empty { display: none; }
+  @media (max-width: 900px) { #hint { max-width: calc(100% - 120px); } } /* телефон: подсказка не заходит под кнопку фото-точки справа */
+  #toast { left: 50%; top: 64px; transform: translateX(-50%); padding: 4px 12px; border-radius: var(--r-full); background: var(--scrim); transition: opacity .3s; }
+  #cross { left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: #fffc; box-shadow: 0 0 0 1px var(--ink-halo); }
+  /* пока модель грузится, холст пуст — под ним фон страницы */
+  #status { inset: 0; display: grid; place-items: center; font-size: var(--fs-xl); color: var(--text-muted); text-shadow: none; text-align: center; padding: 24px; }
+
+  /* плашка инструментов — по центру сверху над сценой: режим камеры, инструменты (ровно один включён), отмена, лента «Материалы».
+     По центру — полями auto, а не left: 50%: иначе ширина плашки упирается в половину сцены и она ломается в столбик */
+  #tools { position: absolute; top: 12px; left: 0; right: 0; z-index: 4; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto; display: flex; align-items: center; gap: var(--sp-1);
+           padding: var(--sp-1); border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface-elevated); box-shadow: var(--shadow-1); white-space: nowrap; }
+  #tools .seg { margin: 0; padding: 2px; }
+  #tools .seg label { display: flex; align-items: center; gap: 6px; padding: 5px 10px; font-size: var(--fs-md); }
+  #tools .sep { flex: none; width: 1px; height: 20px; margin: 0 var(--sp-1); background: var(--divider); }
+  #tools .btn-icon { position: relative; }
+  #tools [data-tool][aria-pressed=true] { background: var(--primary); color: var(--text-on-primary); }
+  #tools [data-tool][aria-pressed=true]:hover { background: var(--primary-hover); color: var(--text-on-primary); }
+  #tools [data-act=library][aria-pressed=true] { background: var(--selection); color: var(--text-primary); }
+  /* счётчик правок — точкой-числом на иконке инструмента; кольцо цвета плашки отделяет его от нажатой кнопки */
+  #tools .badge { position: absolute; top: -6px; right: -7px; min-width: 16px; padding: 0 4px; line-height: 16px; background: var(--primary); color: var(--text-on-primary);
+                  font-weight: 600; box-shadow: 0 0 0 2px var(--surface-elevated); }
+  @media (max-width: 900px) { #tools [data-tool], #tools [data-act], #tools .sep { display: none; } } /* телефон: только «Макет | Ходьба» */
+
+  /* карточка справа — свойства включённого инструмента; ниже плашки, чтобы не накрывать её; не влезла в сцену — прокрутка внутри */
+  #inspector { position: absolute; top: 64px; right: 12px; z-index: 4; width: 300px; max-width: calc(100% - 24px); max-height: calc(100% - 76px); overflow-y: auto;
+               padding: 10px 8px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface-elevated); box-shadow: var(--shadow-1); }
+  .card-title { margin: 0 4px 10px; color: var(--text-muted); font-size: var(--fs-xs); font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
+  .find-row { display: flex; align-items: center; gap: var(--sp-1); padding-left: 4px; color: var(--text-muted); }
+  .more .i { transition: transform .15s; }
+  .more[aria-expanded=true] .i { transform: rotate(180deg); }
+  #paintMore { margin-top: var(--sp-2); }
+  /* опасные и итоговые действия — внизу карточки и всегда на виду: карточка прокручивается, футер прилипает к её низу.
+     Нижнее поле карточки (10 px) футер берёт себе — фоном закрывает то, что прокручивается под ним */
+  .card-foot { position: sticky; bottom: -10px; z-index: 1; display: flex; gap: 6px; margin: var(--sp-2) 4px -10px; padding: var(--sp-2) 0 10px; background: var(--surface-elevated); border-top: 1px solid var(--divider); }
+  .card-foot .btn { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 5px 8px; }
+  @media (max-width: 900px) { #inspector { display: none; } } /* телефон: красить и ставить мебель нельзя */
+
+  /* линейки: слой SVG поверх сцены; мышь ловят только ручки выбранной линейки и только в режиме «Линейка» (.on) */
+  #rulers { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: hidden; pointer-events: none; user-select: none;
+            font-size: var(--fs-md); font-weight: 600; font-variant-numeric: tabular-nums; }
+  #rulers.off, body.bare #rulers:not(.on) { display: none; }
+  #rulers line { stroke-linecap: round; }
+  #rulers .halo { stroke: var(--ink-halo); stroke-width: 4.5; }
+  #rulers .ln { stroke: var(--ink-measure); stroke-width: 2; }
+  #rulers circle { fill: var(--ink-measure); stroke: var(--ink-halo); stroke-width: 1.5; }
+  #rulers text { fill: #fff; stroke: var(--ink-halo); stroke-width: 3.5px; paint-order: stroke; text-anchor: middle; dominant-baseline: central; }
+  #rulers .picked .ln, #rulers .hot .ln { stroke: var(--ink-selected); }
+  #rulers .picked circle { fill: var(--ink-selected); }
+  #rulers .draft .ln { stroke-dasharray: 6 5; }
+  #rulers .mark { fill: none; stroke: #fff; stroke-width: 1.5; filter: drop-shadow(0 0 1px #000); }
+  #rulers.on .picked circle { pointer-events: all; cursor: grab; touch-action: none; }
+  [data-card=rule] .seg, [data-card=rule] .opt.sub { margin: 0 4px 8px; }
+  [data-card=rule] .seg label { font-size: var(--fs-md); }
+  #ruHint { margin: 0 4px 10px; min-height: 2.7em; }
+  #ruList .go { font-size: var(--fs-lg); font-variant-numeric: tabular-nums; }
+  #ruList .go[aria-pressed=true] { background: var(--selection); font-weight: 600; box-shadow: inset 3px 0 var(--ink-selected); } /* метка — цвет выбранной линейки в сцене */
+  #edSize:empty { display: none; }
+
+  /* «Выбор»: сверху — карточка выбранной поверхности или режим «Разделить», под ней строка поиска, внизу — футер */
+  #editor { display: flex; flex-direction: column; gap: 10px; margin: 0 4px; }
+  #editor, #cutter { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--divider); }
+  #editor .seg { margin: 0; }
+  #editor .seg label { font-size: var(--fs-md); }
+  /* ряд действий с выделенным: переместить, скрыть, замок; неприменимое — бледным, ряд не прыгает */
+  .ed-tools { display: flex; gap: 6px; }
+  .ed-head { display: flex; align-items: flex-start; gap: 8px; font-size: var(--fs-lg); line-height: 1.3; }
+  .ed-head button { margin-left: auto; flex: none; background: none; border: 0; color: var(--text-muted); }
+  .ed-head button:hover { color: var(--text-primary); }
+  .ed-row { display: flex; align-items: center; gap: 8px; font-size: var(--fs-md); color: var(--text-muted); }
+  .ed-row input[type=range], .ed-row select { flex: 1; min-width: 0; }
+  #edColor { flex: none; width: 40px; height: 32px; padding: 0; border: 1px solid var(--border); border-radius: var(--r-sm); background: none; }
+  #edHex, #find, .ed-row select { min-width: 0; padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary); font: inherit; }
+  #edHex { flex: 1; font-variant-numeric: tabular-nums; }
+  #editor .btn.on { background: var(--primary); border-color: var(--primary); color: var(--text-on-primary); }
+  #edPalette { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; }
+  #edPalette button { aspect-ratio: 1; padding: 0; border: 1px solid var(--border); border-radius: 4px; }
+  #edChanged, #edGroups, #mvMoved, #mvGone { margin: 0 4px 6px; }
+  #mvMoved > .btn, #mvGone > .btn { margin: 4px 0 0; padding: 4px 10px; }
+  #edChanged summary, #edGroups summary, #edParts summary, #mvMoved summary, #mvGone summary { padding: 4px 0; color: var(--text-secondary); font-size: var(--fs-md); cursor: pointer; }
+  #edChanged .go, #edGroups .go, #edPartList .go, #mvMoved .go, #mvGone .go { font-size: var(--fs-lg); }
+  .g-row .go small { flex: none; padding-left: 8px; white-space: nowrap; }
+
+  /* гизмо «Переместить» на предмете: режим и поля сдвига — в карточке поверхности */
+  #mvTools { display: flex; flex-direction: column; gap: 10px; }
+  /* режим «Разделить»: панель вместо карточки поверхности */
+  #cutter { display: flex; flex-direction: column; gap: 10px; margin-left: 4px; margin-right: 4px; }
+  #cutter[hidden], [data-card=paint].cutting #editor { display: none; }
+  #cutter .seg { margin: 0; }
+  #cutter .seg label { font-size: var(--fs-md); }
+  #cutHint:empty { display: none; }
+  #cutLean { display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-sm); color: var(--text-muted); } /* наклон линий пола: подпись, под ней кнопки — по одной на стену со своим наклоном */
+  .cut-leans, .tl-lean { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .cut-leans .chip, .tl-lean .chip { cursor: pointer; font-size: var(--fs-md); padding: 3px 10px; }
+  .cut-own { font-size: var(--fs-md); padding: 2px 4px; } /* «свой угол»: галочка и поле градусов */
+  .cut-deg { white-space: nowrap; font-size: var(--fs-md); }
+  .cut-deg input { width: 64px; padding: 4px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary); font: inherit; }
+  .cut-row label { flex: 1; display: flex; align-items: center; gap: 6px; min-width: 0; padding: 2px 8px; font-size: var(--fs-sm); color: var(--text-muted); }
+  #cutter .cut-row input { width: 76px; flex: none; }
+  #edPlace { display: flex; flex-direction: column; gap: 6px; }
+  #edPlace[hidden], #edPlace [hidden] { display: none; }
+  #edPlace .seg { margin: 0; }
+  #edPlace .seg label { font-size: var(--fs-sm); }
+  .ed-shift label { flex: 1; display: flex; align-items: center; gap: 4px; min-width: 0; color: var(--text-muted); }
+  .cut-row.on { border-radius: var(--r-sm); background: var(--surface-hover); } /* этот разрез под курсором в сцене: его можно тянуть */
+  .cut-row.on label { color: var(--text-primary); }
+  #mvTools .opt.sub { margin: 0; }
+  .mv-fields { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .mv-fields label { display: flex; flex-direction: column; gap: 2px; min-width: 0; font-size: var(--fs-sm); color: var(--text-muted); }
+  .mv-fields input, .cut-row input, .ed-shift input { width: 100%; box-sizing: border-box; padding: 5px 4px; border: 1px solid var(--border); border-radius: var(--r-sm);
+                     background: var(--input-background); color: var(--text-primary); font: inherit; font-size: var(--fs-md); font-variant-numeric: tabular-nums; }
+  .ctx .go:disabled { color: var(--text-muted); cursor: default; background: none; }
+  #edChanged .go small, .g-row .go small, .ctx-row .go small { margin-left: auto; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+  #edGroups > .btn { margin: 4px 0 0; padding: 4px 10px; }
+  #edParts summary { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #edPartList { max-height: 180px; overflow-y: auto; }
+  .g-row, .ctx-row { display: flex; align-items: center; }
+  .g-row > button:not(.go), .ctx-add { flex: none; padding: 3px 6px; border: 0; border-radius: var(--r-sm); background: none; color: var(--text-muted); font-size: var(--fs-md); }
+  .g-row > button:not(.go):hover, .ctx-add:hover { color: var(--text-primary); background: var(--surface); }
+  .g-name { flex: 1; min-width: 0; padding: 5px 8px; border: 1px solid var(--primary); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary);
+            font: inherit; font-size: var(--fs-lg); }
+  .seg .n { font-size: var(--fs-xs); opacity: .65; font-variant-numeric: tabular-nums; }
+
+  /* меню правой кнопки: действия строками с иконками; «Выделить» и «В группу» — подменю сбоку (.ctx-fly, ставит menu.js).
+     Само меню не прокручивается: overflow обрезал бы подменю; строк в нём десяток. */
+  .ctx { position: absolute; z-index: 6; width: 220px; max-width: calc(100% - 8px); font-size: var(--fs-md); }
+  .ctx, .ctx-fly { padding: 6px; border: 1px solid var(--border); border-radius: var(--r-md); background: color-mix(in srgb, var(--sidebar) 97%, transparent); box-shadow: var(--shadow-2); }
+  .ctx-fly { position: absolute; width: 260px; overflow-y: auto; }
+  .ctx-head { padding: 4px 6px 6px; font-weight: 600; line-height: 1.3; }
+  .ctx-note { padding: 2px 6px 4px; color: var(--text-muted); font-size: var(--fs-sm); }
+  .ctx .go { gap: 8px; padding: 5px 6px; font-size: var(--fs-md); }
+  .ctx .go > span { flex: 1; min-width: 0; }
+  .ctx .go .i { width: 16px; height: 16px; color: var(--text-muted); }
+  .ctx .go[aria-expanded=true] { background: var(--surface); }
+  .ctx [aria-pressed=false] .i { visibility: hidden; } /* галочка — у группы, где поверхность уже лежит */
+  .ctx-add .i { display: block; width: 14px; height: 14px; }
+  .ctx kbd { color: var(--text-muted); font: inherit; font-size: var(--fs-sm); }
+  .ctx [data-ctx=remove]:not(:disabled), .ctx [data-ctx=remove]:not(:disabled) .i { color: var(--error); }
+  .ctx hr { margin: 6px 0; border: 0; border-top: 1px solid var(--divider); }
+  .dot { flex: none; width: 14px; height: 14px; border: 1px solid var(--border); border-radius: 50%; }
+  #find { flex: 1; }
+  #findList .go { font-size: var(--fs-lg); }
+
+  /* сохранения: дерево чекпоинтов, ветка — вложенный список */
+  .save-new { display: flex; gap: 6px; margin: 0 4px 8px; }
+  [data-panel=saves] .ghead ~ .ghead { margin-top: var(--sp-4); }
+  .sync { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 4px 6px; }
+  .sync-note { margin: 0 8px; color: var(--text-muted); font-size: var(--fs-sm); line-height: 1.35; }
+  .save-new input { flex: 1; min-width: 0; padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary); font: inherit; }
+  #saveList ul { list-style: none; margin: 0; padding: 0; }
+  #saveList ul ul { margin-left: 10px; padding-left: 8px; border-left: 1px solid var(--border); }
+  .save { display: flex; align-items: center; border: 1px solid transparent; border-radius: var(--r-md); }
+  .save:hover { background: var(--surface); }
+  .save.head { background: var(--surface); border-color: var(--border); }
+  .save.auto { opacity: .6; }
+  .save-go { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; padding: 5px 6px; border: 0; background: none; text-align: left; }
+  .save-go img, .save-go .noimg { flex: none; width: 56px; height: 32px; border-radius: 4px; object-fit: cover; background: var(--surface-hover); }
+  .save-go span { min-width: 0; }
+  .save-go b { display: block; font-size: var(--fs-lg); font-weight: 600; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .save-go small { color: var(--text-muted); font-size: var(--fs-sm); }
+  .save-acts { flex: none; display: flex; opacity: 0; }
+  .save:hover .save-acts, .save-acts:focus-within { opacity: 1; }
+  @media (hover: none) { .save-acts { opacity: 1; } }
+  .save-acts button { padding: 2px 5px; border: 0; border-radius: var(--r-sm); background: none; color: var(--text-muted); font-size: var(--fs-sm); }
+  .save-acts button:hover { color: var(--text-primary); background: var(--surface-hover); }
+  .save-head { margin: 8px 8px 4px; color: var(--text-muted); font-size: var(--fs-sm); }
+
+  /* фото-точки: кадр галереи поверх сцены и выбор набора — на --scrim, как подсказки */
+  #photo { position: absolute; max-width: none; opacity: 0; transition: opacity .45s; pointer-events: none; }
+  #photo.on { opacity: 1; }
+  /* кнопка — над карточкой (список наборов раскрывается поверх неё), а карточка, пока кнопка видна, кончается над кнопкой: 12 + 32 + 8 px */
+  #stage:has(> #photos:not([hidden])) #inspector { max-height: calc(100% - 64px - 52px); }
+  #photos { position: absolute; right: 12px; bottom: 12px; z-index: 5; display: flex; flex-direction: column-reverse; align-items: flex-end; gap: var(--sp-2); color: #fff; font-size: var(--fs-md); }
+  #photos .photo-btn { position: relative; display: inline-flex; align-items: center; width: auto; min-width: 32px; gap: var(--sp-1); padding: 0 var(--sp-2); border-radius: var(--r-md); background: var(--scrim); color: #fff; border: 1px solid transparent; }
+  #photos .photo-btn:hover { border-color: currentColor; }
+  #photos .photo-note { padding: 2px var(--sp-2); border-radius: var(--r-sm); background: var(--scrim); font-size: var(--fs-sm); }
+  #photos .photo-note.old, #photos [data-photo].old { text-decoration: underline dotted; text-underline-offset: 3px; }
+  #photos .photo-btn[aria-pressed="true"] { background: var(--primary); color: var(--text-on-primary); }
+  #photos .photo-btn .badge { position: static; background: none; color: inherit; padding: 0; min-width: 0; }
+  #photos .photo-list { max-width: min(360px, calc(100vw - 32px)); display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px; padding: 6px 10px;
+                        border-radius: var(--r-md); background: var(--scrim); box-shadow: var(--shadow-1); }
+  #photos .photo-list[hidden] { display: none; }
+  #photos .photo-list span, #photos .photo-list a { color: inherit; opacity: .75; padding: 0 4px; }
+  #photos .photo-list a:hover { opacity: 1; }
+  #photos .photo-list button { max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 3px 10px; color: inherit;
+                               border: 1px solid color-mix(in srgb, currentColor 40%, transparent); border-radius: var(--r-full); background: none; }
+  #photos .photo-list button:hover { border-color: currentColor; }
+  #photos .photo-list button.on { background: var(--primary); border-color: var(--primary); color: var(--text-on-primary); }
+  #photos .photo-list button.mine:not(.on) { border-style: dashed; }
+
+  /* ?ui=0 — одна сцена на всё окно: для снимков и сверки с кадрами Blender */
+
+  /* лента «Материалы» под сценой: сцена сжимается, а не закрывается — пол обычно внизу кадра */
+  #drawer { flex: none; height: min(42vh, 380px); display: flex; flex-direction: column; gap: 6px; padding: 8px 12px 6px;
+            border-top: 1px solid var(--border); background: var(--sidebar); }
+  .lib-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .lib-tabs { display: flex; gap: 2px; }
+  .lib-tabs button { padding: 5px 10px; border: 0; border-radius: var(--r-sm); background: none; color: var(--text-secondary); font-size: var(--fs-lg); }
+  .lib-tabs button:hover { color: var(--text-primary); }
+  .lib-tabs button[aria-selected=true] { background: var(--selection); color: var(--text-primary); }
+  #libFind { flex: 1; min-width: 160px; max-width: 320px; margin-left: auto; padding: 5px 8px; border: 1px solid var(--border); border-radius: var(--r-sm);
+             background: var(--input-background); color: var(--text-primary); font: inherit; font-size: var(--fs-lg); }
+  .lib-dock { display: flex; gap: 2px; }
+  .lib-dock .btn[aria-pressed=true] { background: var(--selection); color: var(--text-primary); }
+  .lib-close { border: 0; background: none; color: var(--text-muted); font-size: var(--fs-xl); }
+  .lib-close:hover { color: var(--text-primary); }
+  .lib-chips { display: flex; gap: 4px; flex-wrap: wrap; }
+  #libLayouts { flex: none; }
+  #libLayouts:empty { display: none; }
+  /* выпадашки «Источник», «Группа» (и «Вкладка» сбоку): значение, число образцов, стрелка; поповер — #libPop */
+  .lib-drop { display: inline-flex; align-items: center; gap: 6px; max-width: 220px; min-width: 0; padding: 4px 6px 4px 10px; border: 1px solid var(--border);
+              border-radius: var(--r-sm); background: var(--surface); color: var(--text-primary); font-size: var(--fs-md); }
+  .lib-drop:hover { border-color: var(--border-hover); }
+  .lib-drop[aria-expanded=true], .lib-drop.set { border-color: var(--primary); }
+  .lib-drop [data-drop-label] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lib-drop small { color: var(--text-muted); font-size: var(--fs-sm); }
+  .lib-drop small:empty { display: none; }
+  .lib-drop .i { flex: none; width: 14px; height: 14px; color: var(--text-muted); }
+  .lib-drop[data-drop=tab] { display: none; }
+  .lib-pop { position: fixed; z-index: 30; display: flex; flex-direction: column; gap: 4px; max-width: min(360px, 90vw); padding: 4px; overflow: hidden;
+             border: 1px solid var(--border); border-radius: var(--r-md); background: var(--sidebar); box-shadow: var(--shadow-2); }
+  .lib-pop[hidden] { display: none; }
+  .lib-pop-find { flex: none; padding: 5px 8px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background);
+                  color: var(--text-primary); font: inherit; font-size: var(--fs-md); }
+  .lib-pop-list { overflow-y: auto; min-height: 0; }
+  .lib-pop .go { padding: 5px 8px; gap: 12px; font-size: var(--fs-md); }
+  .lib-pop .go span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lib-pop .go small { color: var(--text-muted); }
+  .lib-pop .go[aria-selected=true] { background: var(--selection); font-weight: 600; }
+  .lib-pop .go:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: -2px; }
+  .lib-body { flex: 1; min-height: 0; display: flex; gap: 12px; }
+  .lib-grid { flex: 1; min-width: 0; min-height: 0; overflow-y: auto; }
+  .lib-grid section { content-visibility: auto; contain-intrinsic-size: auto 160px; margin-bottom: 8px; }
+  .lib-grid h4 { position: sticky; top: 0; z-index: 1; margin: 0 0 4px; padding: 6px 2px 4px; background: var(--sidebar);
+                 font-size: var(--fs-sm); font-weight: 600; color: var(--text-muted); }
+  .lib-grid h4 small { font-weight: 400; }
+  .lib-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; margin-bottom: 6px; }
+  .lib-card { display: flex; flex-direction: column; gap: 3px; padding: 3px; border: 1px solid transparent; border-radius: var(--r-sm); background: none; text-align: left; }
+  .lib-card:hover { background: var(--surface); }
+  .lib-thumb { display: block; aspect-ratio: 1; border-radius: 5px; background-size: cover; }
+  .lib-name { font-size: var(--fs-sm); line-height: 1.2; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lib-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(22px, 1fr)); gap: 3px; }
+  .lib-chip { aspect-ratio: 1; padding: 0; border: 1px solid var(--border); border-radius: 4px; }
+  .lib-card.on, .lib-chip.on { outline: 2px solid var(--primary); outline-offset: 1px; }
+  .lib-card.trying, .lib-chip.trying { outline: 2px dashed var(--primary); outline-offset: 1px; background: var(--surface); }
+  /* карточка образца: снизу — колонка справа от сетки, сбоку — под сеткой, сворачивается до шапки и кнопок */
+  .lib-card-pane { flex: none; width: 300px; display: flex; flex-direction: column; gap: 8px; min-height: 0; overflow: hidden; padding: 8px 10px;
+                   border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); font-size: var(--fs-md); }
+  .lc-head { flex: none; display: flex; gap: 10px; align-items: flex-start; }
+  .lc-thumb { flex: none; width: 72px; height: 72px; border-radius: var(--r-sm); border: 1px solid var(--border); background-size: cover; }
+  button.lc-thumb { padding: 0; cursor: zoom-in; }
+  button.lc-thumb:hover { border-color: var(--primary); }
+  /* «Посмотреть крупно» (catalog.zoom): рисунок образца в настоящих пропорциях поверх страницы */
+  .lib-zoom { max-width: 94vw; max-height: 94vh; padding: 12px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface);
+              color: var(--text-primary); box-shadow: var(--shadow-2); }
+  .lib-zoom::backdrop { background: rgb(0 0 0 / .55); }
+  .lz-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .lz-head b { flex: 1; font-weight: 600; }
+  .lz-link { font-size: var(--fs-md); color: var(--primary-text); white-space: nowrap; }
+  .lz-link[hidden] { display: none; }
+  .lz-modes { display: flex; gap: 4px; }
+  .lz-modes[hidden] { display: none; }
+  .lz-modes button { padding: 3px 10px; border: 1px solid var(--border); border-radius: var(--r-full); background: none; color: var(--text-secondary); font-size: var(--fs-md); }
+  .lz-modes button[aria-pressed=true] { background: var(--selection); color: var(--text-primary); border-color: var(--border-hover); }
+  .lz-view { margin: 0 auto; border-radius: var(--r-sm); }
+  .lz-note { margin: 8px 0 0; font-size: var(--fs-sm); color: var(--text-muted); }
+  .lc-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .lc-title b { font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; }
+  .lc-title small { color: var(--text-muted); font-size: var(--fs-sm); }
+  .lc-price { margin-top: 2px; font-size: var(--fs-lg); font-weight: 600; }
+  .lc-fold { display: none; width: 26px; height: 26px; }
+  .lc-fold[aria-expanded=false] .i { transform: rotate(-90deg); }
+  .lc-body { flex: 1; min-height: 0; overflow-y: auto; }
+  .lc-rows { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; margin: 0; font-size: var(--fs-sm); }
+  .lc-rows dt { color: var(--text-muted); }
+  .lc-rows dd { margin: 0; color: var(--text-primary); overflow-wrap: anywhere; display: flex; align-items: center; gap: 6px; }
+  .lc-links { margin: 6px 0 0; font-size: var(--fs-sm); }
+  .lc-links a, #edSub a { color: var(--primary-text); }
+  .lc-act { flex: none; display: flex; flex-direction: column; gap: 6px; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border); }
+  .lc-status { margin: 0; font-size: var(--fs-sm); color: var(--text-secondary); }
+  .lc-status.on { color: var(--primary-text); }
+  .lc-btns { display: flex; gap: 6px; }
+  .lc-btns .btn-primary { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .lc-btns .i { width: 16px; height: 16px; }
+  .lc-scope { margin: 0; font-size: var(--fs-sm); color: var(--text-muted); }
+  .lc-instant { display: flex; align-items: center; gap: 8px; font-size: var(--fs-sm); color: var(--text-secondary); cursor: pointer; }
+  .lc-empty { margin: 0; }
+  .lib-link { padding: 0; border: 0; background: none; color: var(--primary-text); font: inherit; cursor: pointer; }
+  /* свой материал (own.js): форма поверх страницы */
+  #ownForm { width: min(440px, 92vw); padding: 16px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface);
+             color: var(--text-primary); box-shadow: var(--shadow-2); }
+  #ownForm::backdrop { background: rgb(0 0 0 / .35); }
+  .own-form { display: flex; flex-direction: column; gap: 10px; margin: 0; }
+  .own-form h3 { margin: 0; font-size: var(--fs-lg); }
+  .own-form .sum { margin: -4px 0 0; }
+  .own-drop { display: flex; align-items: center; gap: 10px; padding: 8px; border: 1px dashed var(--border-hover); border-radius: var(--r-sm);
+              color: var(--text-secondary); font-size: var(--fs-md); cursor: pointer; }
+  .own-drop.over { border-color: var(--primary); }
+  .own-drop input { display: none; }
+  .own-drop:has(input:disabled) { cursor: default; border-style: solid; }
+  .own-thumb { flex: none; width: 72px; height: 72px; border-radius: var(--r-sm); background: var(--input-background) center / cover; background-blend-mode: multiply; }
+  .own-field { display: flex; flex-direction: column; gap: 4px; font-size: var(--fs-md); color: var(--text-secondary); }
+  .own-field small { color: var(--text-muted); }
+  .own-field :is(input:not([type]), input[type=number], input[type=url], textarea) { padding: 5px 8px; border: 1px solid var(--border); border-radius: var(--r-sm);
+             background: var(--input-background); color: var(--text-primary); font: inherit; font-size: var(--fs-lg); }
+  .own-field textarea { resize: vertical; }
+  .own-row { display: flex; gap: 8px; }
+  .own-row > * { flex: 1; min-width: 0; }
+  .own-tabs { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .own-tabs label { display: flex; align-items: center; gap: 6px; color: var(--text-primary); cursor: pointer; }
+  .own-form .seg { margin: 0; }
+  .own-acts { display: flex; gap: 8px; }
+  .own-acts span { flex: 1; }
+  .ed-acts { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+  .ed-acts .btn { padding: 5px 4px; }
+  @media (max-width: 900px) { #drawer { display: none; } .lib-tabs { overflow-x: auto; max-width: 100%; } .lib-tabs button { flex: none; }
+                              #libFind { margin-left: 0; max-width: none; } .lib-bar { flex-wrap: nowrap; } .lib-bar:first-child { flex-wrap: wrap; } }
+  @media (min-width: 901px) {
+    /* где лента — main[data-drawer] (catalog.js): снизу, как была, слева от сцены или у правого края окна; рамка — по внутреннему краю.
+       Размер — --drawer-h / --drawer-w (тянут за ручку), не больше половины сцены и когда окно потом сузят */
+    #drawer { position: relative; height: var(--drawer-h, min(42vh, 380px)); max-height: 50%; }
+    main:is([data-drawer=left], [data-drawer=right]) { flex-direction: row; }
+    main:is([data-drawer=left], [data-drawer=right]) > #drawer { height: auto; max-height: none; width: var(--drawer-w, 400px); max-width: 50%; border-top: 0; }
+    main[data-drawer=left] > #drawer { order: -1; border-right: 1px solid var(--border); }
+    main[data-drawer=right] > #drawer { border-left: 1px solid var(--border); }
+    /* сбоку: вкладки переносятся рядом с кнопками места и ✕ (при 400 px — в две строки, поля уже), под ними поиск во всю ширину */
+    /* сбоку: вкладка — тоже выпадашкой; первая строка — вкладка, источник, группа, место, ✕; вторая — поиск, раскладка, «+» */
+    main:is([data-drawer=left], [data-drawer=right]) .lib-tabs { display: none; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-drop[data-drop=tab] { display: inline-flex; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-bar { gap: 6px; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-drop { flex: 1 1 40%; max-width: none; order: 1; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-drop[data-drop=tab] { flex: 1 1 120px; order: 0; }
+    main:is([data-drawer=left], [data-drawer=right]) :is(#libFind, #libLayouts, [data-lib=own]) { order: 2; }
+    main:is([data-drawer=left], [data-drawer=right]) #libFind { flex: 1 1 140px; min-width: 0; max-width: none; margin-left: 0; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-dock { margin-left: auto; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-body { flex-direction: column; gap: 8px; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-card-pane { width: auto; max-height: 55%; }
+    main:is([data-drawer=left], [data-drawer=right]) .lc-fold { display: inline-grid; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-card-pane.folded :is(.lc-body, .lc-scope, .lc-instant) { display: none; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-card-pane.folded .lc-thumb { width: 40px; height: 40px; }
+    /* ручка размера на внутреннем крае: зона 6 px, линия 2 px цветом акцента — при наведении, фокусе с клавиатуры и пока тянут */
+    .lib-grip { position: absolute; z-index: 3; left: 0; right: 0; top: -3px; height: 6px; cursor: row-resize; touch-action: none; outline: none; }
+    .lib-grip::after { content: ""; position: absolute; left: 0; right: 0; top: 2px; height: 2px; background: var(--primary); opacity: 0; }
+    .lib-grip:hover::after, .lib-grip:focus-visible::after, .lib-grip.drag::after { opacity: 1; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-grip { top: 0; bottom: 0; width: 6px; height: auto; cursor: col-resize; }
+    main:is([data-drawer=left], [data-drawer=right]) .lib-grip::after { top: 0; bottom: 0; left: 2px; right: auto; width: 2px; height: auto; }
+    main[data-drawer=left] .lib-grip { left: auto; right: -3px; }
+    main[data-drawer=right] .lib-grip { left: -3px; right: auto; }
+  }
+
+  /* «Съёмка»: кадры поверх сцены — вкладки комнат, слева промпт, справа кадры; на узком экране — друг под другом */
+  [data-panel=shoot] .ghead { margin-top: var(--sp-4); }
+  [data-panel=shoot] .seg { margin-bottom: 4px; }
+  [data-panel=shoot] .sh-acts { display: flex; flex-direction: column; gap: 6px; margin: var(--sp-3) 4px; }
+  [data-panel=shoot] .sync-note { margin-top: var(--sp-3); }
+  details.shoot summary .n { font-variant-numeric: tabular-nums; }
+  .sh-ai { display: flex; flex-direction: column; gap: 6px; margin: 4px 4px 0; }
+  .sh-field { display: flex; align-items: center; gap: 8px; font-size: var(--fs-md); color: var(--text-secondary); }
+  .sh-field span { flex: 0 0 64px; }
+  :is(#shModel, #shModelOwn input) { font-size: var(--fs-sm); } /* id модели длинный: gemini-nano-banana-2.1 */
+  .sh-field :is(select, input) { flex: 1; min-width: 0; padding: 5px 8px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary); font: inherit; }
+  .sh-key-row { display: flex; align-items: center; gap: 4px; }
+  .sh-key-row .opt { flex: 1; margin: 0; }
+  .sh-key-row .btn { padding: 2px 6px; font-size: var(--fs-sm); }
+  [data-panel=shoot] .sh-ai .sync-note { margin-top: 0; }
+  #shots { position: absolute; inset: 0; z-index: 7; display: flex; flex-direction: column; gap: var(--sp-3); padding: var(--sp-3) var(--sp-4); background: var(--background); }
+  .sh-head, .sh-bar { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
+  .sh-head b { font-size: var(--fs-xl); font-weight: 600; }
+  .sh-grow { flex: 1; }
+  :is(.sh-head, .sh-bar, .sh-cover) .btn:not(.btn-icon) { display: inline-flex; align-items: center; gap: 6px; }
+  .sh-bar { gap: var(--sp-1); }
+  .sh-bar .seg { margin: 0; }
+  .sh-bar .seg label { padding: 4px 10px; font-size: var(--fs-md); }
+  #shTabs .n { opacity: .7; font-variant-numeric: tabular-nums; }
+  .shoot-view { margin-bottom: 2px; }
+  .shoot-view .n { margin-left: auto; color: var(--text-muted); font-size: var(--fs-sm); }
+  .sh-options summary { display: flex; align-items: center; gap: 6px; padding: 2px 0; color: var(--text-secondary); font-size: var(--fs-md); cursor: pointer; }
+  .sh-options summary .n { color: var(--text-muted); font-size: var(--fs-sm); }
+  /* две колонки: части текста и подробности «Материалов» */
+  #shOptions { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
+  #shOptions small { display: block; padding: 4px 6px 0; color: var(--text-muted); font-size: var(--fs-sm); }
+  #shOptions .opt { gap: 8px; padding: 4px 6px; font-size: var(--fs-md); }
+  #shOptions .opt:has(:disabled) { opacity: .45; cursor: default; }
+  .sh-presets { display: flex; align-items: center; gap: var(--sp-2); color: var(--text-secondary); font-size: var(--fs-md); }
+  .sh-presets .n { color: var(--text-muted); font-size: var(--fs-sm); }
+  .sh-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(300px, 440px) minmax(0, 1fr); gap: var(--sp-4); }
+  .sh-prompt { display: flex; flex-direction: column; gap: var(--sp-2); min-height: 0; }
+  .sh-prompt .sync-note { margin: 0; }
+  #shPrompt { flex: 1; min-height: 200px; resize: none; padding: 8px 10px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background);
+              color: var(--text-primary); font: inherit; font-size: var(--fs-md); line-height: 1.45; }
+  #shRows { min-height: 0; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); align-content: start; gap: var(--sp-4) var(--sp-3); }
+  /* строка — кадр и ответ нейросети рядом; строка под мышью получит Ctrl+V */
+  .sh-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--sp-2); padding: 4px; border: 1px solid transparent; border-radius: var(--r-md); }
+  .sh-row.target { border-color: var(--border); background: var(--surface); }
+  .sh-answer { position: relative; margin: 0; min-width: 0; }
+  .sh-drop { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; aspect-ratio: 16 / 9; padding: 8px; text-align: center;
+             border: 1.5px dashed var(--border-hover); border-radius: var(--r-sm); color: var(--text-muted); font-size: var(--fs-md); cursor: pointer; }
+  .sh-drop b { color: var(--text-secondary); font-weight: 600; }
+  .sh-drop:hover, .sh-answer.over, .sh-drop.over { border-color: var(--primary); color: var(--text-secondary); }
+  .sh-answer.over, .sh-drop.over { outline: 2px dashed var(--primary); outline-offset: 2px; }
+  /* нейросеть по ключу: рисует, ошибка, «Обработать» / «ещё раз» */
+  .sh-busy { cursor: default; border-style: solid; color: var(--text-secondary); animation: sh-pulse 1.6s ease-in-out infinite; }
+  @keyframes sh-pulse { 50% { border-color: var(--primary); } }
+  .sh-busy small { font-variant-numeric: tabular-nums; }
+  .sh-err { margin: 4px 0 0; color: var(--error); font-size: var(--fs-sm); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .sh-answer > .btn:not(.btn-primary) { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding: 4px 10px; }
+  .sh-again { flex: none; color: var(--text-muted); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+  .sh-row.target .sh-drop small::after { content: " · Ctrl+V — сюда"; color: var(--primary-text); }
+  .sh-answer img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-hover); }
+  .sh-answer figcaption { display: flex; align-items: center; gap: 2px; padding-top: 4px; font-size: var(--fs-md); color: var(--text-secondary); }
+  .sh-answer figcaption span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sh-answer > .btn-primary { margin-top: 4px; padding: 4px 10px; }
+  .sh-answer > .n { display: inline-block; margin-top: 4px; color: var(--text-muted); font-size: var(--fs-sm); }
+  .mine-vars { margin-top: 4px; font-size: var(--fs-sm); color: var(--text-muted); }
+  .mine-vars summary { cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mine-vars summary b { color: var(--text-secondary); font-weight: 600; }
+  .mine-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+  .mine-chips .chip { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mine-chips .chip:disabled { opacity: 1; cursor: default; }
+  #mineList { margin: 0 4px 6px; }
+  .mine-row { display: flex; align-items: flex-start; gap: 8px; padding: 6px 2px; border-bottom: 1px solid var(--divider); }
+  .mine-row img { flex: none; width: 72px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; background: var(--surface-hover); }
+  .mine-main { flex: 1; min-width: 0; font-size: var(--fs-md); }
+  .mine-main > b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-weight: 600; line-height: 1.3; }
+  .mine-main select { width: 100%; padding: 4px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary); font: inherit; }
+  .mine-row .btn-icon { width: 26px; height: 26px; }
+  .sh-side { display: flex; gap: 4px; }
+  .sh-view-bar .chip { background: rgb(255 255 255 / .1); border-color: rgb(255 255 255 / .3); color: #fff; }
+  .sh-view-bar .chip[aria-pressed=true] { background: var(--primary); border-color: var(--primary); color: var(--text-on-primary); }
+  .sh-view-bar .chip:disabled { opacity: .35; cursor: default; }
+  .sh-tools { display: flex; align-items: center; gap: var(--sp-3); flex-wrap: wrap; }
+  .sh-tools .opt { padding: 2px 6px; font-size: var(--fs-md); color: var(--text-secondary); }
+  .sh-frame { position: relative; margin: 0; }
+  .sh-open { display: block; width: 100%; padding: 0; border: 0; border-radius: var(--r-sm); background: none; cursor: zoom-in; }
+  .sh-frame img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-hover); }
+  .sh-frame.picked img { outline: 2px solid var(--primary); outline-offset: 2px; }
+  /* галочка — в правом верхнем углу кадра, на подложке: видна на светлом и тёмном кадре */
+  .sh-pick { position: absolute; top: 6px; right: 6px; display: grid; place-items: center; padding: 5px; border-radius: var(--r-sm); background: var(--scrim); cursor: pointer; }
+  /* мини-галерея поверх окна кадров: кадр целиком, ←/→ — соседние, Esc — закрыть */
+  #shView { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 16px 64px 64px; background: rgb(0 0 0 / .9); }
+  #shView img { grid-area: 1 / 1; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: var(--r-sm); } /* кадр и ответ — в одной ячейке, друг на друге */
+  #shView .sh-over { opacity: .5; pointer-events: none; }
+  .sh-nav { position: absolute; top: 50%; left: 12px; display: grid; place-items: center; width: 44px; height: 44px; margin-top: -32px; border: 0; border-radius: 50%;
+            background: rgb(255 255 255 / .12); color: #fff; }
+  .sh-nav.next { left: auto; right: 12px; }
+  .sh-nav:hover:not(:disabled) { background: rgb(255 255 255 / .25); }
+  .sh-nav:disabled { opacity: .25; cursor: default; }
+  .sh-view-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: var(--sp-2); padding: 8px 16px; color: #fff; font-size: var(--fs-lg); }
+  .sh-view-bar .n { color: rgb(255 255 255 / .6); font-variant-numeric: tabular-nums; }
+  .sh-view-bar .btn-quiet { color: #fff; }
+  .sh-view-bar .opt { color: #fff; font-size: var(--fs-md); }
+  .sh-view-bar .opt:hover { background: rgb(255 255 255 / .12); }
+  @media (max-width: 900px) { #shView { padding: 8px 8px 64px; } .sh-nav { top: auto; bottom: 64px; margin: 0; } }
+  .sh-frame figcaption { display: flex; align-items: center; gap: 2px; padding-top: 4px; font-size: var(--fs-md); color: var(--text-secondary); }
+  .sh-frame figcaption span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  @media (max-width: 900px) { #shots { overflow-y: auto; } .sh-body { flex: none; display: flex; flex-direction: column; } #shPrompt { flex: none; height: 50vh; } #shRows { overflow: visible; } }
+  /* шторка на время съёмки: последний кадр и ход очереди; клики до сцены не доходят */
+  #shootCover { position: absolute; inset: 0; z-index: 8; display: grid; place-items: center; background: var(--background); }
+  .sh-cover { display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); color: var(--text-secondary); font-size: var(--fs-lg); }
+  .sh-cover img { width: min(480px, 80vw); aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-hover); }
+
+  /* окно «Раскладка» (tiler.js): слева форма, справа чертёж поверхности в мм */
+  #tiles { position: absolute; inset: 0; z-index: 7; display: flex; flex-direction: column; padding: var(--sp-2) var(--sp-3); background: var(--background);
+           --tl-mark: #f5b800; --tl-mark-ink: #2a2000; } /* отметка «по плитке» на шаге 2 — жёлтая; от палитры не зависит, как --ink-* сцены */
+  .tl-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(300px, 400px) minmax(0, 1fr); gap: var(--sp-3); }
+  /* левая колонка: шапка (название, что выбрано, вкладки) закреплена, группы формы прокручиваются под ней */
+  .tl-side { min-height: 0; display: flex; flex-direction: column; }
+  .tl-top { flex: none; display: flex; flex-direction: column; gap: 6px; padding-bottom: var(--sp-2); border-bottom: 1px solid var(--border); }
+  .tl-title { display: flex; align-items: baseline; gap: var(--sp-2); min-height: 32px; }
+  .tl-title b { font-size: var(--fs-xl); font-weight: 600; line-height: 32px; }
+  .tl-form { flex: 1; min-height: 0; overflow-y: auto; padding-right: var(--sp-1); }
+  /* степпер окна: шаг 1 — раскладка и линии, шаг 2 — что резать по плитке */
+  .tl-steps { display: flex; gap: 4px; }
+  .tl-steps button { flex: 1; display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px; border: 1px solid var(--border); border-radius: var(--r-sm); background: none;
+                     color: var(--text-secondary); font-size: var(--fs-md); font-weight: 600; white-space: nowrap; }
+  .tl-steps button i { flex: none; width: 18px; height: 18px; border-radius: 50%; background: var(--surface-hover); font-style: normal; font-size: var(--fs-sm); line-height: 18px; text-align: center; }
+  .tl-steps button.on { border-color: var(--primary); background: var(--selection); color: var(--text-primary); }
+  .tl-steps button.on i { background: var(--primary); color: var(--text-on-primary); }
+  .tl-steps button:disabled { opacity: .5; cursor: default; }
+  .tl-step2 { display: flex; flex-direction: column; gap: var(--sp-2); padding-top: var(--sp-2); }
+  .tl-tile { display: flex; align-items: center; gap: 6px; border-radius: var(--r-sm); }
+  .tl-tile:has(input:checked) { background: color-mix(in srgb, var(--tl-mark) 18%, transparent); box-shadow: inset 3px 0 0 var(--tl-mark); } /* та же жёлтая, что на чертеже */
+  .tl-tile-head { margin-top: 6px; color: var(--text-primary); font-size: var(--fs-md); font-weight: 600; }
+  .tl-tile span { flex: 1; min-width: 0; }
+  .tl-tile small { flex: none; color: var(--text-secondary); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; text-align: right; }
+  .tl-tile.tl-refused span { color: var(--text-muted); }
+  .tl-bar .btn .i { width: 15px; height: 15px; vertical-align: -2px; }
+  .tl-group { border-bottom: 1px solid var(--border); }
+  .tl-group > summary { display: flex; align-items: center; gap: 6px; padding: 7px 2px; cursor: pointer; list-style: none; user-select: none; color: var(--text-primary); font-size: var(--fs-md); }
+  .tl-group > summary::-webkit-details-marker { display: none; }
+  .tl-group > summary:hover { background: var(--surface-hover); }
+  .tl-group > summary b { font-weight: 600; white-space: nowrap; }
+  .tl-group > summary .n { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+  .tl-group .tl-chev { flex: none; width: 14px; height: 14px; color: var(--text-muted); transition: transform .12s; }
+  .tl-group[open] .tl-chev { transform: rotate(90deg); }
+  .tl-group .tl-glyph { flex: none; width: 16px; height: 16px; color: var(--text-secondary); }
+  .tl-in { display: flex; flex-direction: column; gap: var(--sp-2); padding: 2px 2px var(--sp-3) 22px; }
+  .tl-rot { transform: rotate(90deg); }
+  :is(.tl-kind, .tl-bar .seg) label { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  :is(.tl-kind, .tl-bar .seg) .i { width: 15px; height: 15px; }
+  .tl-title .sum { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tl-title .btn { flex: none; align-self: center; }
+  /* чертёж с подсказкой инструмента поверх его верхнего края: своей строки она не занимает */
+  .tl-paper { position: relative; flex: 1; min-height: 0; display: flex; }
+  .tl-hint { position: absolute; left: 8px; right: 8px; top: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-muted); font-size: var(--fs-sm); pointer-events: none; }
+  .tl-row { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
+  .tl-row label:not(.opt, .seg label) { display: inline-flex; align-items: center; gap: 6px; color: var(--text-secondary); font-size: var(--fs-md); }
+  .tl-row .seg { margin: 0; flex: 1; }
+  .tl-row .seg label { padding: 4px 6px; font-size: var(--fs-md); white-space: nowrap; }
+  .tl-form input[type=number] { width: 72px; }
+  .tl-form :is(input[type=number], select) { padding: 4px 6px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary); font: inherit; font-size: var(--fs-md); }
+  .tl-form input[type=color] { width: 36px; height: 26px; padding: 0; border: 1px solid var(--border); border-radius: var(--r-sm); background: none; }
+  .tl-form .opt { padding: 3px 4px; font-size: var(--fs-md); }
+  .tl-fit { display: grid; gap: 4px; color: var(--text-secondary); font-size: var(--fs-md); font-variant-numeric: tabular-nums; }
+  .tl-fit .chip { cursor: pointer; }
+  .tl-fit .chip.on { border-color: var(--primary); color: var(--text-primary); }
+  .tl-warn { color: var(--warning, var(--text-primary)); }
+  .tl-out { color: var(--text-secondary); font-size: var(--fs-md); line-height: 1.5; font-variant-numeric: tabular-nums; }
+  .tl-out b { color: var(--text-primary); }
+  .tl-bad { color: var(--error); }
+  .tl-vars { display: grid; gap: 1px; }
+  .tl-var { display: grid; grid-template-columns: minmax(0, 1fr) 76px 76px 30px 30px 30px; gap: 6px; align-items: center; padding: 4px 6px; border: 0; border-radius: var(--r-sm); background: none;
+            color: var(--text-primary); font: inherit; font-size: var(--fs-sm); text-align: left; font-variant-numeric: tabular-nums; cursor: pointer; }
+  .tl-var span:not(:first-child) { text-align: right; }
+  .tl-var:not(.tl-var-head):hover { background: var(--surface-hover); }
+  .tl-var.on { background: var(--selection); }
+  .tl-var-head { color: var(--text-muted); cursor: default; }
+  .tl-view { min-height: 0; display: flex; flex-direction: column; gap: var(--sp-2); }
+  .tl-bar { display: flex; align-items: center; gap: var(--sp-2); min-height: 32px; }
+  .tl-bar .btn { flex: none; white-space: nowrap; }
+  .tl-bar .seg { margin: 0; }
+  .tl-bar .seg label { padding: 4px 10px; font-size: var(--fs-md); white-space: nowrap; }
+  /* полоса разрезов под инструментами: настройки выбранного инструмента разреза и линии листа плашками */
+  .tl-cutbar { flex: none; display: flex; flex-direction: column; gap: 6px; padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); }
+  .tl-cuts { display: flex; align-items: flex-start; gap: 8px; }
+  .tl-cuts .btn { flex: none; }
+  .tl-cutnote { flex: none; padding-top: 3px; color: var(--text-secondary); font-size: var(--fs-md); white-space: nowrap; }
+  .tl-pills { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 4px 6px; max-height: 76px; overflow-y: auto; } /* два ряда плашек целиком, дальше — прокрутка */
+  .tl-pill { display: inline-flex; align-items: center; gap: 4px; padding: 1px 2px 1px 9px; border: 1px solid var(--border); border-radius: var(--r-full); color: var(--text-secondary); font-size: var(--fs-md); white-space: nowrap; }
+  .tl-pill .btn { padding: 2px 5px; }
+  .tl-pill:is(:hover, :focus-within) { border-color: var(--ink-selected); } /* её линия подсвечена на чертеже */
+  .tl-cutbar input[type=number] { width: 70px; padding: 2px 5px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--input-background); color: var(--text-primary); font: inherit; font-size: var(--fs-md); }
+  .tl-own { font-size: var(--fs-md); padding: 2px 4px; }
+  .tl-deg { color: var(--text-secondary); font-size: var(--fs-md); white-space: nowrap; }
+  .tl-deg input[type=number] { width: 62px; }
+  .tl-cutbar input.tl-tilt { width: 56px; } /* наклон готовой линии — второе поле её плашки */
+  .tl-lean > span { color: var(--text-secondary); font-size: var(--fs-md); white-space: nowrap; } /* наклон линий пола: подпись и кнопки в ряд, с переносом */
+  #tlSvg .tl-glow { stroke: var(--ink-selected); stroke-width: 6px; stroke-opacity: .85; stroke-linecap: round; fill: none; vector-effect: non-scaling-stroke; pointer-events: none; } /* линия, чья плашка под курсором или в фокусе */
+  #tlSvg .tl-leanwall { stroke: var(--ink-selected); stroke-width: 5px; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: none; } /* стены наклона под курсором на кнопке */
+  .tl-kind { margin: 0; }
+  .tl-kind label { flex: 1; padding: 5px 10px; font-size: var(--fs-md); font-weight: 600; }
+  .tl-form #tlA { width: 60px; }
+  .tl-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--text-secondary); font-size: var(--fs-sm); }
+  .tl-legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .tl-key { --tl-tile: #d9d2c5; box-sizing: border-box; width: 16px; height: 12px; border: 1px solid var(--border); border-radius: 2px; background: var(--tl-tile); }
+  .tl-key-cut { background: color-mix(in srgb, var(--tl-tile) 72%, var(--ink-measure)); }
+  .tl-key-thin { background: color-mix(in srgb, var(--tl-tile) 35%, var(--error)); }
+  .tl-key-grout { height: 3px; border: 0; background: color-mix(in srgb, var(--tl-tile) 60%, #000); }
+  .tl-key-plain { opacity: .5; }
+  .tl-key-on { border: 2px solid var(--primary); }
+  .tl-key-mark { border: 2px solid var(--tl-mark); background: color-mix(in srgb, var(--tl-mark) 42%, var(--tl-tile)); }
+  .tl-key-cutline { height: 0; border: 0; border-top: 2px dashed var(--ink-measure); border-radius: 0; background: none; }
+  .tl-key-above { background: repeating-linear-gradient(45deg, transparent 0 3px, var(--text-muted) 3px 4px); }
+  .tl-key-item { border: 1.5px dashed var(--ink-selected); background: rgb(0 0 0 / .04); }
+  .tl-key-skip { border: 1.5px dashed var(--ink-selected); background: var(--surface); }
+  .tl-key-corner { width: 0; height: 14px; border: 0; border-left: 1px dashed var(--text-muted); border-radius: 0; background: none; }
+  #tlSvg .tl-plain { opacity: .5; }
+  #tlSvg .tl-part.off .tl-tiles, #tlSvg .tl-part.off .tl-grout { opacity: .75; }
+  #tlSvg .tl-part.on .tl-edge { stroke: var(--primary); stroke-width: 2.5px; }
+  /* шаг 2 «По плиткам»: отмеченная часть — жёлтая вуаль, рамка внутрь и плашка с числом плиток; остальные приглушены */
+  #tlSvg.tl-pick .tl-tiles rect:is(.tl-cut, .tl-thin) { fill: var(--tl-tile); } /* подрезка здесь не важна — тоном не выделяется */
+  #tlSvg.tl-pick .tl-part.off { opacity: .6; }
+  #tlSvg.tl-pick .tl-part.tl-no { opacity: .38; } /* по плитке не режется: нет раскладки, пол */
+  #tlSvg.tl-pick .tl-part.on .tl-edge { stroke: color-mix(in srgb, var(--tl-mark) 70%, #000); }
+  #tlSvg .tl-veil { fill: var(--tl-mark); fill-opacity: 0; transition: fill-opacity .12s; }
+  #tlSvg .tl-part.on .tl-veil { fill-opacity: .34; }
+  #tlSvg .tl-part.off:hover .tl-veil { fill-opacity: .16; }
+  #tlSvg .tl-part.off:hover { opacity: .85; }
+  #tlSvg .tl-mark { fill: none; stroke: var(--tl-mark); stroke-width: 9px; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; } /* обрезана по части: видна внутренняя половина */
+  #tlSvg .tl-badge { fill: var(--tl-mark); stroke: rgb(0 0 0 / .28); stroke-width: 1px; vector-effect: non-scaling-stroke; pointer-events: none; }
+  #tlSvg text.tl-badge-text { fill: var(--tl-mark-ink); font-weight: 700; stroke: none; }
+  #tlSvg .tl-above { fill: url(#tlHatch); }
+  #tlSvg .tl-hatch { stroke: var(--text-muted); }
+  #tlSvg :is(.tl-level, .tl-cutline, .tl-aim) { fill: none; vector-effect: non-scaling-stroke; }
+  #tlSvg .tl-level { stroke: var(--text-secondary); stroke-width: 1px; }
+  #tlSvg .tl-cutline { stroke: var(--ink-measure); stroke-width: 2px; stroke-dasharray: 7 4; }
+  #tlSvg .tl-aim { stroke: var(--ink-measure); stroke-width: 2px; pointer-events: none; }
+  #tlSvg .tl-aim.bad { stroke: var(--ink-lock); }
+  #tlSvg .tl-rule line { stroke: var(--error); stroke-width: 2px; fill: none; vector-effect: non-scaling-stroke; pointer-events: none; }
+  #tlSvg .tl-dot { fill: var(--error); stroke: var(--surface); stroke-width: 1.5px; vector-effect: non-scaling-stroke; pointer-events: none; }
+  #tlSvg .tl-rule-text { fill: var(--error); font-weight: 600; }
+  #tlSvg text { fill: var(--text-secondary); pointer-events: none; user-select: none; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  #tlSvg .tl-cap { fill: var(--text-primary); font-weight: 600; }
+  #tlSvg .tl-note-cut { fill: var(--text-primary); font-weight: 600; }
+  #tlSvg { flex: 1; min-height: 0; width: 100%; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface); cursor: grab; touch-action: none; }
+  #tlSvg:active { cursor: grabbing; }
+  #tlSvg .tl-grout { stroke-width: 1px; vector-effect: non-scaling-stroke; }
+  #tlSvg .tl-tiles rect { fill: var(--tl-tile); }
+  #tlSvg .tl-tiles rect.tl-cut { fill: color-mix(in srgb, var(--tl-tile) 72%, var(--ink-measure)); }
+  #tlSvg .tl-tiles rect.tl-thin { fill: color-mix(in srgb, var(--tl-tile) 35%, var(--error)); }
+  #tlSvg :is(.tl-edge, .tl-corner, .tl-item) { fill: none; vector-effect: non-scaling-stroke; }
+  #tlSvg .tl-edge { stroke: var(--text-primary); stroke-width: 1.5px; }
+  #tlSvg .tl-corner { stroke: var(--text-muted); stroke-width: 1px; stroke-dasharray: 2 4; }
+  #tlSvg .tl-item { stroke: var(--ink-selected); stroke-width: 1.5px; stroke-dasharray: 6 4; fill: rgb(0 0 0 / .04); pointer-events: none; }
+  #tlSvg .tl-item.tl-skip { fill: var(--surface); fill-opacity: .85; }
+  @media (max-width: 900px) { #tiles { overflow-y: auto; } .tl-body { flex: none; display: flex; flex-direction: column; } #tlSvg { flex: none; height: 60vh; } }
+
+  body.bare .app.shell { display: block; }
+  body.bare #rail, body.bare #side, body.bare .hud, body.bare #photos, body.bare #tools, body.bare #inspector, body.bare #drawer, body.bare #ctx, body.bare #tiles { display: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div class="app shell">
+  <nav id="rail" aria-label="Навигация">
+    <span class="logo" title="Квартира"><img src="../favicon.svg" alt=""><span class="lbl">Квартира</span></span>
+    <div class="modes" role="group" aria-label="Режим">
+      <a class="btn btn-icon btn-quiet" aria-current="page" aria-label="3D-модель" title="3D-модель: облёт и ходьба"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-box"/></svg><span class="lbl">3D-модель</span></a>
+      <a class="btn btn-icon btn-quiet" id="toPhotos" href="../index.html" aria-label="Фото" title="Фото-кадры наборов отделки — та же комната и набор"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-images"/></svg><span class="lbl">Фото</span></a>
+    </div>
+    <button class="btn btn-icon btn-quiet" data-section="go" aria-pressed="true" aria-controls="side" aria-label="Перейти" title="Перейти"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-map-pin"/></svg><span class="lbl">Перейти</span></button>
+    <button class="btn btn-icon btn-quiet" data-section="looks" aria-pressed="false" aria-controls="side" aria-label="Отделка" title="Отделка"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-paint-roller"/></svg><span class="lbl">Отделка</span></button>
+    <button class="btn btn-icon btn-quiet" data-section="view" aria-pressed="false" aria-controls="side" aria-label="Вид" title="Вид"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-eye"/></svg><span class="lbl">Вид</span><span class="badge" id="hideCount" title="Сколько записей скрыто"></span></button>
+    <button class="btn btn-icon btn-quiet" data-section="shoot" aria-pressed="false" aria-controls="side" aria-label="Съёмка" title="Съёмка"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-aperture"/></svg><span class="lbl">Съёмка</span></button>
+    <button class="btn btn-icon btn-quiet" data-section="saves" aria-pressed="false" aria-controls="side" aria-label="Сохранения" title="Сохранения"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-bookmark"/></svg><span class="lbl">Сохранения</span><span class="badge" id="saveCount" title="Моих чекпоинтов"></span></button>
+    <button class="btn btn-icon btn-quiet rail-end" data-section="keys" aria-pressed="false" aria-controls="side" aria-label="Клавиши" title="Клавиши"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-keyboard"/></svg><span class="lbl">Клавиши</span></button>
+    <button class="btn btn-icon btn-quiet" data-section="settings" aria-pressed="false" aria-controls="side" aria-label="Настройки" title="Настройки"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-settings"/></svg><span class="lbl">Настройки</span></button>
+    <button class="btn btn-icon btn-quiet" data-rail-toggle aria-expanded="false" aria-label="Подписи в полосе"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-panel-left-open"/></svg><svg class="i" aria-hidden="true"><use href="../icons.svg#i-panel-left-close"/></svg><span class="lbl">Свернуть</span></button>
+  </nav>
+  <aside id="side" aria-label="Раздел">
+    <section data-panel="go">
+      <h2>Перейти</h2>
+      <div id="camList"></div>
+      <div class="sum" id="build"></div>
+    </section>
+    <section data-panel="looks" hidden>
+      <div class="side-head"><h2>Отделка</h2><button class="btn btn-quiet" data-go="looks" title="Всем комнатам — отделку сцены Blender">сбросить</button></div>
+      <div id="lookList"></div>
+    </section>
+    <section data-panel="view" hidden>
+      <h2>Вид</h2>
+      <label class="opt sub" title="Швы плитки, паркет, мрамор, роспись — поверх цвета материала"><input type="checkbox" class="check" id="patterns" checked><span>Рисунок поверхностей</span></label>
+      <label class="opt sub" title="Размеры, снятые линейкой (инструмент «Линейка» на плашке над сценой): показать или спрятать все разом"><input type="checkbox" class="check" id="rulersShow" checked><span>Линейки</span></label>
+      <label class="opt sub" id="daylightRow" hidden><input type="checkbox" class="check" id="daylight"><span>Дневной свет</span></label>
+      <label class="opt sub" id="projectionRow" hidden title="Эксперимент: рядом с точкой съёмки фото ложится на стены и мебель — своё («Съёмка» → «В проекцию», «Мои фото») или кадр галереи выбранного пресета. С дневным светом не сочетается"><input type="checkbox" class="check" id="projection"><span>Проекция фото <small style="color:var(--text-muted)">эксперимент</small></span></label>
+      <label class="opt sub" title="Идти по полу на высоте 1,6 м, а не лететь туда, куда смотришь"><input type="checkbox" class="check" id="eye"><span>На высоте глаз</span></label>
+      <div id="hiddenBox" hidden>
+        <div class="ghead">Скрыто</div>
+        <div id="hiddenList"></div>
+        <div class="acts"><button class="btn" data-hide="all" title="Показать всё скрытое; строки остаются в списке (Alt+H)">Показать все</button><button class="btn" data-hide="clear" title="Показать всё и убрать строки">Очистить список</button></div>
+      </div>
+    </section>
+    <section data-panel="shoot" hidden>
+      <h2>Съёмка</h2>
+      <div class="ghead">Кадр</div>
+      <div class="seg" role="radiogroup" aria-label="Свет в кадре" id="shDayRow">
+        <label><input type="radio" name="shLight" value="day">Дневной</label>
+        <label title="Ровный свет без солнца: цвета ближе к цветам материалов"><input type="radio" name="shLight" value="studio">Студийный</label>
+      </div>
+      <label class="opt sub" title="Швы плитки, паркет, мрамор, роспись — поверх цвета материала"><input type="checkbox" class="check" id="shPatterns"><span>Рисунок поверхностей</span></label>
+      <div class="ghead">Камеры<span class="acts"><button data-shoot="all">все</button><button data-shoot="none">ни одной</button></span></div>
+      <div id="shCams"></div>
+      <div class="ghead">Обработка</div>
+      <div class="seg" role="radiogroup" aria-label="Кто превращает кадры в фото">
+        <label title="Скачать кадры и промпт и отдать нейросети в её чате; ответ — обратно в окно кадров"><input type="radio" name="shAi" value="self">Сам</label>
+        <label title="Сайт сам отправит кадры нейросети по твоему ключу API — каждый кадр платный запрос"><input type="radio" name="shAi" value="key">По ключу</label>
+      </div>
+      <div class="sh-ai" id="shAiBox" hidden>
+        <label class="sh-field"><span>Нейросеть</span><select id="shProvider"></select></label>
+        <label class="sh-field"><span>Модель</span><select id="shModel" title="Модели быстро меняются: новой нет в списке — «Другая…»"></select></label>
+        <label class="sh-field" id="shModelOwn" hidden><span></span><input autocomplete="off" spellcheck="false" placeholder="id модели у провайдера" aria-label="Своя модель"></label>
+        <div class="seg" role="radiogroup" aria-label="Качество ответа">
+          <label title="Gemini — 2K (2752×1536), OpenAI — high 2048×1152"><input type="radio" name="shQuality" value="high">Высокое</label>
+          <label title="Gemini — 1K (1376×768), OpenAI — medium: дешевле"><input type="radio" name="shQuality" value="normal">Обычное</label>
+        </div>
+        <label class="sh-field"><span>Ключ</span><input type="password" id="shKey" autocomplete="off" spellcheck="false" placeholder="ключ API"></label>
+        <div class="sh-key-row"><label class="opt sub" title="Без галочки ключ забудется, когда закроешь вкладку"><input type="checkbox" class="check" id="shRemember"><span>Запомнить на этом устройстве</span></label>
+          <button class="btn btn-quiet" data-shoot="forget" title="Стереть ключ этой нейросети из браузера">забыть ключ</button></div>
+        <p class="sync-note" id="shAiNote"></p>
+      </div>
+      <div class="sh-acts">
+        <button class="btn btn-primary" data-shoot="go" title="Кадры Full HD: текущий вид, если отмечен, и отмеченные точки съёмки — те же ракурсы, что у камер Blender"></button>
+        <button class="btn" data-shoot="open" title="Кадры последней съёмки, промпт и ответы нейросети" hidden></button>
+      </div>
+      <div class="ghead">Мои фото <span class="badge" id="mineCount"></span><span class="acts"><button data-shoot="upload" title="Фото с устройства: камера — по имени файла (id камеры в имени), иначе выбрать">загрузить</button></span></div>
+      <input type="file" id="mineFile" accept="image/*" multiple hidden>
+      <div id="mineList"></div>
+      <p class="sync-note">Свои фото — для «Проекции фото» и «Фото с этой точки», в вариантах отделки с нажатой меткой. Живут только в этом браузере.</p>
+      <p class="sync-note">Кадр сайта — то, что видно в 3D, сразу с правками сайта: Full HD, ракурс камеры Blender один в один, за секунды. Он проще фото-кадра Blender: нет бликов, отражений в стекле и зеркалах, рёбра мебели острые, у ткани нет рельефа. Свет студийный — ровный, цвета как у материалов; дневной — запечённое солнце, пятна и мягкие тени. Нейросеть всё равно перерисует свет и фактуру. Нужен честный кадр — попроси агента «сфоткай комнату» (Blender, около полутора минут на кадр).</p>
+    </section>
+    <section data-panel="saves" hidden>
+      <h2>Сохранения</h2>
+      <div class="save-new"><input type="text" id="saveLabel" placeholder="Название чекпоинта" autocomplete="off"><button class="btn" data-save="new" title="Запомнить пресеты комнат, правки отделки и расстановку">Сохранить</button></div>
+      <div id="saveList"></div>
+      <div class="ghead"><span class="acts"><button data-save="link" title="Скопировать ссылку на эту отделку и точку обзора">ссылка</button><button data-save="export" title="Все мои чекпоинты — файлом">экспорт</button><button data-save="import" title="Добавить чекпоинты из файла">импорт</button></span></div>
+      <input type="file" id="saveFile" accept="application/json,.json" hidden>
+      <div class="ghead">В Blender</div>
+      <div class="sync"><button class="btn" data-sync="copy" title="Отделка, разрезы стен и расстановка — одним пакетом в буфер обмена">Скопировать изменения</button><button class="btn btn-quiet" data-sync="file" title="Тот же пакет файлом">Скачать файлом</button></div>
+      <p class="sync-note">Дальше скажи агенту: «перенеси изменения с сайта».</p>
+    </section>
+    <section data-panel="keys" hidden>
+      <h2>Клавиши</h2>
+      <dl id="keyList"></dl>
+    </section>
+    <section data-panel="settings" hidden>
+      <h2>Настройки</h2>
+      <div id="gfx"></div>
+      <div id="dragDir"></div>
+      <div id="settings"></div>
+    </section>
+  </aside>
+  <main>
+    <div id="stage">
+    <canvas id="view" tabindex="0"></canvas>
+    <svg id="rulers" aria-hidden="true"></svg>
+    <div id="tools" role="toolbar" aria-label="Инструменты">
+      <div class="seg" role="radiogroup" aria-label="Режим камеры">
+        <label title="Макет — квартира снаружи: вращать мышью, колесо — ближе, двойной клик по комнате — войти внутрь"><input type="radio" name="mode" value="orbit" checked><svg class="i" aria-hidden="true"><use href="../icons.svg#i-rotate-3d"/></svg>Макет</label>
+        <label title="Ходьба — свободная камера внутри: W A S D, Q / E, мышь"><input type="radio" name="mode" value="walk"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-footprints"/></svg>Ходьба</label>
+      </div>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="btn btn-icon btn-quiet" data-tool="paint" aria-pressed="true" aria-label="Выбор" title="Выбор — клик по поверхности: перекрасить, переместить предмет (G), скрыть (H), запереть (L); найти по словам, скачать набор для Blender"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-mouse-pointer-2"/></svg><span class="badge" id="edCount" title="Сколько правок поверх отделки комнат и предметов не на месте"></span></button>
+      <button class="btn btn-icon btn-quiet" data-tool="rule" aria-pressed="false" aria-label="Линейка" title="Линейка — расстояние между двумя точками или рулетка от стены до преграды; Delete — удалить выбранную"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-ruler"/></svg><span class="badge" id="ruCount" title="Сколько линеек в сцене"></span></button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="btn btn-icon btn-quiet" data-act="undo" aria-label="Отменить" title="Отменить — Ctrl+Z" disabled><svg class="i" aria-hidden="true"><use href="../icons.svg#i-undo-2"/></svg></button>
+      <button class="btn btn-icon btn-quiet" data-act="redo" aria-label="Вернуть" title="Вернуть — Ctrl+Shift+Z" disabled><svg class="i" aria-hidden="true"><use href="../icons.svg#i-redo-2"/></svg></button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="btn btn-icon btn-quiet" data-act="library" aria-pressed="false" aria-label="Материалы" title="Материалы — лента под сценой: полы, стены, плитка, мебель, камень, картины; Egger, AGT, RAL, NCS"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-swatch-book"/></svg></button>
+    </div>
+    <section id="inspector" aria-label="Свойства инструмента">
+      <div data-card="paint">
+        <div id="cutter" hidden>
+          <div class="ed-head"><b id="cutLabel"></b><button data-cut="done" title="Выйти из режима — Esc">✕</button></div>
+          <div class="seg" role="radiogroup" aria-label="Как резать">
+            <label title="Разрез сверху донизу: стена делится на части по длине"><input type="radio" name="cutDir" value="v" checked>Вертикально</label>
+            <label title="Разрез по высоте: часть под курсором делится на низ и верх"><input type="radio" name="cutDir" value="h">Горизонтально</label>
+          </div>
+          <div id="cutLean" hidden><span title="Куда идут линии этого направления: по осям плана или вдоль стены комнаты. Все линии одного направления параллельны — готовые повернутся вместе, каждая вокруг своей середины">Линии идут вдоль</span><span class="cut-leans" id="cutLeanPick" role="group" aria-label="Наклон линий"></span></div>
+          <div id="cutList"></div>
+          <div class="ed-acts">
+            <button class="btn" data-cut="clear" title="Убрать все разрезы: стена снова целая">Убрать все</button>
+          </div>
+          <div class="sum" id="cutHint"></div>
+        </div>
+        <div id="editor" hidden>
+          <div class="ed-head"><b id="edLabel"></b><button data-ed="close" title="Снять выделение">✕</button></div>
+          <div class="ed-tools" role="toolbar" aria-label="Действия с выделенным">
+            <button class="btn btn-icon" data-ed="move" aria-pressed="false" aria-label="Переместить"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-move"/></svg></button>
+            <button class="btn btn-icon" data-ed="hide" aria-label="Скрыть" title="Скрыть выделенное — H: строка появится в «Вид» → «Скрыто»"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-eye-off"/></svg></button>
+            <button class="btn btn-icon" data-ed="lock" aria-pressed="false" aria-label="Замок"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-lock"/></svg></button>
+            <button class="btn btn-icon btn-danger" data-ed="remove" aria-label="Удалить"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-trash-2"/></svg></button>
+          </div>
+          <div id="mvTools" hidden>
+            <div class="seg" role="radiogroup" aria-label="Что делает гизмо">
+              <label title="Тянуть за стрелку — вдоль оси, за квадрат — свободно по полу. Клавиша G"><input type="radio" name="mvMode" value="translate" checked>Сдвиг</label>
+              <label title="Тянуть за кольцо. Клавиша R"><input type="radio" name="mvMode" value="rotate">Поворот</label>
+            </div>
+            <label class="opt sub" title="По умолчанию предмет ездит по полу и вращается вокруг вертикали. С галочкой — ещё высота и наклоны"><input type="checkbox" class="check" id="mvAll"><span>Все оси: высота и наклон</span></label>
+            <div class="mv-fields" title="Сдвиг от места в модели, мм: X — на восток (вправо на плане), Y — на север (вверх на плане), Z — вверх. Угол — вокруг вертикали, против часовой, если смотреть сверху">
+              <label>X, мм<input type="number" id="mvX" step="10"></label>
+              <label>Y, мм<input type="number" id="mvY" step="10"></label>
+              <label>Z, мм<input type="number" id="mvZ" step="10"></label>
+              <label>Угол, °<input type="number" id="mvTurn" step="5"></label>
+            </div>
+            <button class="btn" data-mv="home" title="Вернуть предмет туда, где он стоит в модели">На место</button>
+          </div>
+          <details id="edParts" hidden><summary id="edPartsSum" title="Что выделено, по предметам; раскрыть — список, где поверхность можно убрать"></summary><div id="edPartList"></div></details>
+          <div class="sum" id="edSub"></div>
+          <div class="sum" id="edSize" title="Размеры из модели, мм: поверхности и предмета, частью которого она служит (корпус с фасадами и ручками). Ширина × глубина × высота"></div>
+          <div class="sum" id="edPiece" hidden><span id="edPieceText"></span> <button class="btn" data-ed="detach" hidden title="Сделать фрагмент отдельной поверхностью: красить и скрывать его отдельно">Отделить</button></div>
+          <div class="sum" id="edHidden" hidden>Скрыта <button class="btn" data-ed="unhide">Показать</button></div>
+          <div class="seg" role="radiogroup" aria-label="Что красить" title="Число — сколько поверхностей покрасится">
+            <label title="Только выделенное"><input type="radio" name="scope" value="object" checked><span id="edScopeOne">Поверхность</span> <span class="n" data-count="object"></span></label>
+            <label title="Материалы выделенного в пределах их комнат"><input type="radio" name="scope" value="room">В комнате <span class="n" data-count="room"></span></label>
+            <label title="Материалы выделенного во всех комнатах"><input type="radio" name="scope" value="all">Везде <span class="n" data-count="all"></span></label>
+          </div>
+          <div class="ed-row">
+            <input type="color" id="edColor" aria-label="Цвет">
+            <input type="text" id="edHex" maxlength="7" spellcheck="false" aria-label="Цвет, #rrggbb">
+            <button class="btn" data-ed="pipette" title="Взять материал с другой поверхности">Пипетка</button>
+          </div>
+          <div id="edPalette" title="Цвета квартиры"></div>
+          <label class="ed-row">Шероховатость<input type="range" id="edRough" min="0" max="1" step="0.05"></label>
+          <div id="edPlace" hidden>
+            <div class="sum" id="edPlaceTitle">Рисунок: поворот, привязка и сдвиг, мм</div>
+            <div class="seg" id="edTurn" role="radiogroup" aria-label="Поворот рисунка" title="Поворот рисунка четвертями оборота, если стоять к поверхности лицом. У плитки, отрезанной «Раскладкой», рисунок поворачивается в её ячейке — шов на месте. Клавиши [ и ] — довернуть выделенное на 90°">
+              <label title="Как в образце"><input type="radio" name="turn" value="0" checked>0°</label>
+              <label title="На 90° против часовой — клавиша ["><input type="radio" name="turn" value="90">↺ 90°</label>
+              <label title="Вверх ногами"><input type="radio" name="turn" value="180">180°</label>
+              <label title="На 90° по часовой — клавиша ]"><input type="radio" name="turn" value="-90">↻ 90°</label>
+            </div>
+            <div class="seg" id="edPin" role="radiogroup" aria-label="Привязка рисунка" title="К чему привязан рисунок. К краю или середине поверхности — едет за ней, когда она меняется; «как есть» — лежит, как задаёт сам рисунок (декор и плитка — в координатах всей стены)">
+              <label><input type="radio" name="pin" value="" checked>как есть</label>
+              <label title="Левый край рисунка — на левом краю поверхности"><input type="radio" name="pin" value="left">слева</label>
+              <label title="Середина рисунка — в середине поверхности"><input type="radio" name="pin" value="center">центр</label>
+              <label title="Правый край рисунка — на правом краю поверхности"><input type="radio" name="pin" value="right">справа</label>
+            </div>
+            <div class="ed-row ed-shift" id="edShift">
+              <label title="Сдвиг рисунка вправо, мм; влево — с минусом">→<input type="number" id="edShiftX" step="10" aria-label="Сдвиг рисунка вправо, мм"></label>
+              <label title="Сдвиг рисунка вверх, мм; вниз — с минусом">↑<input type="number" id="edShiftY" step="10" aria-label="Сдвиг рисунка вверх, мм"></label>
+              <button class="btn" data-ed="unshift" title="Убрать сдвиг">0</button>
+              <button class="btn" data-ed="shift" aria-pressed="false" title="Двигать рисунок мышью: пока кнопка нажата, тяни по выделенной поверхности — рисунок идёт за курсором. Esc — выключить">Двигать</button>
+            </div>
+          </div>
+          <div class="ed-acts">
+            <button class="btn" data-ed="library" title="Лента материалов под сценой: полы, стены, плитка, мебель, камень, картины; Egger, RAL, NCS">Материалы</button>
+            <button class="btn" data-ed="bare" title="Снять рисунок (плитку, паркет, дерево) — останется ровный цвет">Без рисунка</button>
+            <button class="btn" data-ed="revert" title="Снять правку с этой поверхности: вернуть отделку комнаты. Правка снимается целиком — и с поверхностей, что красились вместе с ней">Как было</button>
+            <button class="btn" data-ed="tiles" title="Раскладка плитки и доски на выделенных стенах и полах: размер, шов, схема, угол, подрезка, нарезка стены и пола на части и по плитке, смета" hidden>Раскладка</button>
+            <button class="btn" data-ed="split" title="Разрезать стену или пол на части, чтобы красить их отдельно" hidden>Разделить</button>
+            <button class="btn" data-ed="attach" title="Вернуть фрагмент в объект; его покраска уйдёт" hidden>Присоединить</button>
+            <button class="btn" data-ed="join" title="Убрать разрезы между выделенными частями стены или пола: слитая часть берёт отделку последней выбранной. Объединяются соседние части; часть, поделённую на низ и верх, выделяй целиком" hidden>Объединить</button>
+          </div>
+          <div class="sum" id="edHint"></div>
+        </div>
+        <div class="find-row">
+          <svg class="i" aria-hidden="true"><use href="../icons.svg#i-search"/></svg>
+          <input type="search" id="find" placeholder="Найти: стена у ванны" aria-label="Найти поверхность по словам" autocomplete="off">
+          <button class="btn btn-icon btn-quiet more" aria-expanded="false" aria-controls="paintMore" aria-label="Найденное, изменённое, группы" title="Найденное, изменённое, группы"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-chevron-down"/></svg></button>
+        </div>
+        <div id="paintMore" hidden>
+          <div id="findList"></div>
+          <details id="edChanged" hidden><summary title="Что перекрашено поверх отделки комнат; клик по строке — выделить её поверхности и править дальше или вернуть «как было»">Изменено: <span id="edChangedCount"></span></summary><div id="edChangedList"></div></details>
+          <details id="edGroups"><summary title="Свои группы поверхностей: клик — выделить, Shift+клик — добавить к выделению. Живут в этом браузере">Группы: <span id="edGroupsCount"></span></summary>
+            <div id="edGroupList"></div><button class="btn" data-ed="group" title="Запомнить выделенное группой">＋ Группа из выделенного</button></details>
+          <details id="mvMoved" hidden><summary title="Что стоит не там, где в модели; клик по строке — выделить предмет, ✕ — вернуть на место">Перемещено: <span id="mvMovedCount"></span></summary>
+            <div id="mvList"></div><button class="btn btn-danger" data-mv="reset" title="Все предметы — на места из модели">Вернуть всё</button></details>
+          <details id="mvGone" hidden><summary title="Предметы, убранные из этого варианта квартиры; клик по строке — вернуть">Удалено: <span id="mvGoneCount"></span></summary>
+            <div id="mvGoneList"></div><button class="btn" data-mv="restore" title="Вернуть в квартиру все удалённые предметы">Вернуть все</button></details>
+        </div>
+        <div class="card-foot">
+          <button class="btn" data-ed="save" title="Вся раскраска сайта — файлом набора для Blender"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-download"/></svg>Скачать набор</button>
+          <button class="btn btn-danger" data-ed="reset" title="Убрать все правки, оставить выбранные пресеты"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-rotate-ccw"/></svg>Сбросить</button>
+        </div>
+      </div>
+      <div data-card="rule" hidden>
+        <div class="card-title">Линейка</div>
+        <div class="seg" role="radiogroup" aria-label="Как мерить">
+          <label title="Клик — первая точка, клик — вторая. Точка ложится на поверхность под курсором"><input type="radio" name="ruKind" value="points" checked>Две точки</label>
+          <label title="Один клик: от точки на поверхности по нормали до первой преграды — от стены до стены, от стены до дивана, от пола до потолка"><input type="radio" name="ruKind" value="tape">Рулетка</label>
+        </div>
+        <label class="opt sub" id="ruSnapRow" title="Точка прилипает к углу или ребру поверхности, если курсор ближе 10 пикселей: приблизь камеру — привязка тоньше. Shift — временно без неё"><input type="checkbox" class="check" id="ruSnap" checked><span>Привязка к углам и рёбрам</span></label>
+        <label class="opt sub" id="ruThroughRow" hidden title="Луч рулетки не замечает мебель, технику и декор: останавливается только на стенах, полу, потолке, окнах и дверях"><input type="checkbox" class="check" id="ruThrough"><span>Сквозь мебель</span></label>
+        <div class="sum" id="ruHint"></div>
+        <div id="ruList"></div>
+        <div class="card-foot">
+          <button class="btn btn-danger" data-ru="clear" title="Убрать все линейки"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-trash-2"/></svg>Очистить все</button>
+        </div>
+      </div>
+    </section>
+    <section id="tiles" hidden aria-label="Раскладка"></section>
+    <section id="shots" hidden aria-label="Кадры съёмки">
+      <div class="sh-head">
+        <b>Кадры съёмки</b><span class="sum" id="shSum"></span><span class="sh-grow"></span>
+        <button class="btn" data-shoot="ai-all" hidden title="Кадры без ответа — нейросети по ключу, промптом открытой вкладки языка: каждый кадр платный запрос"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-sparkles"/></svg><span></span></button>
+        <button class="btn" data-shoot="zip-picked" title="Отмеченные кадры и промпты их комнат одним zip" disabled><svg class="i" aria-hidden="true"><use href="../icons.svg#i-download"/></svg><span>Скачать выделенные</span></button>
+        <button class="btn" data-shoot="zip" title="Все кадры и промпты комнат одним zip: папка на комнату, кадр назван по камере"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-download"/></svg>Скачать всё</button>
+        <button class="btn btn-danger" data-shoot="clear" title="Убрать кадры этой съёмки"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-trash-2"/></svg>Очистить</button>
+        <button class="btn btn-icon btn-quiet" data-shoot="close" aria-label="Закрыть" title="Закрыть — Esc; кадры останутся до новой съёмки"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-x"/></svg></button>
+      </div>
+      <div class="sh-tools"><div class="lib-chips" id="shTabs"></div>
+        <label class="opt" title="Отметить или снять все кадры этой комнаты"><input type="checkbox" class="check" id="shPickAll"><span>Все кадры комнаты</span></label></div>
+      <div class="sh-body">
+        <div class="sh-prompt">
+          <div class="sh-bar">
+            <div class="seg" role="radiogroup" aria-label="Язык промпта"><label><input type="radio" name="shLang" value="ru">Русский</label><label><input type="radio" name="shLang" value="en">English</label></div>
+            <button class="btn btn-icon btn-quiet" data-shoot="info" aria-label="Про языки промпта" title="Правка одного языка не переносится в другой. Английский нейросети понимают точнее"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-info"/></svg></button>
+            <span class="sh-grow"></span>
+            <button class="btn" data-shoot="rebuild" title="Вернуть промпт, собранный по отделке комнаты, — без своих правок">Собрать заново</button>
+            <button class="btn btn-primary" data-shoot="copy" title="Промпт этой вкладки — в буфер обмена"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-copy"/></svg>Копировать</button>
+          </div>
+          <div class="sh-presets"><span>Набор:</span><span class="lib-chips" id="shPresets"></span><span class="n" id="shPresetSum"></span></div>
+          <details class="sh-options" open><summary>Что писать в промпт <span class="n" id="shOptionsSum"></span></summary>
+            <div id="shOptions"></div>
+          </details>
+          <p class="sync-note" id="shEdited" hidden>Текст этой вкладки правлен руками: галочки его не меняют. «Собрать заново» — собрать по галочкам.</p>
+          <p class="sync-note" id="shInfo" hidden>Русский и английский — два отдельных текста: правка одного в другой не переносится, правь тот, что отправишь. Английский нейросети понимают точнее, поэтому он открыт по умолчанию.</p>
+          <textarea id="shPrompt" spellcheck="false" aria-label="Промпт для нейросети"></textarea>
+        </div>
+        <div id="shRows"></div>
+      </div>
+      <div id="shView" hidden role="dialog" aria-label="Кадр съёмки">
+        <img alt=""><img alt="" class="sh-over" hidden>
+        <button class="sh-nav" data-shoot="prev" aria-label="Предыдущий кадр" title="Предыдущий кадр — ←"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-chevron-left"/></svg></button>
+        <button class="sh-nav next" data-shoot="next" aria-label="Следующий кадр" title="Следующий кадр — →"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-chevron-right"/></svg></button>
+        <div class="sh-view-bar">
+          <span id="shViewLabel"></span><span class="n" id="shViewPos"></span><span class="sh-grow"></span>
+          <span class="sh-side" role="group" aria-label="Что показать"><button class="chip" data-shoot="view-frame" title="Кадр сайта — ↑ / ↓">Кадр</button><button class="chip" data-shoot="view-answer" title="Ответ нейросети — ↑ / ↓">Ответ</button><button class="chip" data-shoot="view-mix" title="Ответ полупрозрачно поверх кадра: совпали ли контуры — ↑ / ↓">Наложение</button></span>
+          <label class="opt" title="Отметить кадр для «Скачать выделенные» — пробел"><input type="checkbox" class="check" id="shViewPick"><span>Выбран</span></label>
+          <button class="btn btn-icon btn-quiet" data-shoot="view-copy" aria-label="Копировать кадр" title="Копировать кадр — потом Ctrl+V в чате нейросети"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-copy"/></svg></button>
+          <button class="btn btn-icon btn-quiet" data-shoot="view-save" aria-label="Скачать кадр" title="Скачать кадр, PNG 1920×1080"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-download"/></svg></button>
+          <button class="btn btn-icon btn-quiet" data-shoot="view-close" aria-label="Закрыть" title="Закрыть — Esc"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-x"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <div id="shootCover" hidden><div class="sh-cover"><img alt=""><span id="shootStep"></span><button class="btn" data-shoot="stop" title="Остановить — Esc; снятое останется"><svg class="i" aria-hidden="true"><use href="../icons.svg#i-square-stop"/></svg>Стоп</button></div></div>
+    <div class="ctx" id="ctx" role="menu" hidden></div>
+    <div class="hud" id="cross" hidden></div>
+    <div class="hud" id="toast" style="opacity:0"></div>
+    <div class="hud" id="hint"></div>
+    <div class="hud" id="status">Загрузка модели…</div>
+    </div>
+    <section id="drawer" hidden aria-label="Материалы"></section>
+  </main>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

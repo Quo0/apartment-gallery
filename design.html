@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дизайн-система сайта</title>
+<script src="theme.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="site.css">
+<style>
+  /* Образцы компонентов: .go и .badge — из site.css; здесь только состояния, которые 3d/index.html задаёт по месту
+     (.hover — наведение без мыши, выбранная строка, число справа в строке, счётчик цветом акцента). */
+  body { padding: var(--sp-5) var(--sp-4) 64px; }
+  main { max-width: 1080px; margin: 0 auto; }
+  h1 { margin: 0 0 var(--sp-2); font-size: var(--fs-2xl); font-weight: 600; }
+  h2 { margin: 40px 0 var(--sp-3); padding-bottom: var(--sp-2); border-bottom: 1px solid var(--divider); font-size: var(--fs-xl); font-weight: 600; }
+  p.lead, .note { color: var(--text-secondary); font-size: var(--fs-md); margin: 0 0 var(--sp-3); max-width: 70ch; }
+  code { font: var(--fs-sm) ui-monospace, Consolas, monospace; color: var(--text-secondary); }
+  .top { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: var(--sp-5); align-items: start; }
+  @media (max-width: 800px) { .top { grid-template-columns: 1fr; } }
+  #settings { padding: var(--sp-3); background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--r-md); box-shadow: var(--shadow-2); }
+  #settings h2 { margin: 0 0 var(--sp-2); padding: 0; border: 0; }
+  #settings .seg { margin: 0; }
+  #settings .btn { margin-top: var(--sp-3); }
+
+  .grid { display: grid; gap: var(--sp-3); }
+  #roles { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .role { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--sp-3); align-items: center; padding: var(--sp-2); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); }
+  .role .sw { height: 56px; border-radius: var(--r-sm); border: 1px solid var(--border-hover); }
+  .role b { display: block; font-size: var(--fs-md); font-weight: 600; }
+  .role small { display: block; color: var(--text-secondary); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+  .role .hex { color: var(--text-primary); }
+  .role .cr.low { color: var(--warning); }
+  #ink { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  .ink .stage { padding: 0; border: 0; height: 56px; border-radius: var(--r-sm); background: #8d8a84; display: grid; place-items: center; }
+  .ink .stage i { width: 70%; height: 24px; border: 3px solid var(--c); border-radius: 3px; box-shadow: 0 0 0 1px var(--ink-halo); }
+  .scrim { display: inline-block; padding: 6px 12px; border-radius: var(--r-sm); background: var(--scrim); color: #fff; font-size: var(--fs-md); }
+
+  .fs-row { display: grid; grid-template-columns: 110px 60px minmax(0, 1fr); gap: var(--sp-3); align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--divider); }
+  .fs-row code:first-child { color: var(--text-primary); }
+  .fs-row .ex { color: var(--text-primary); }
+  .sp-row { display: flex; align-items: center; gap: var(--sp-3); padding: 4px 0; font-size: var(--fs-sm); }
+  .sp-row code { width: 70px; }
+  .sp-row i { display: block; height: 16px; background: var(--primary); opacity: .7; border-radius: 2px; }
+  .rad { display: flex; gap: var(--sp-4); flex-wrap: wrap; }
+  .rad div { width: 110px; height: 64px; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--border-hover); font-size: var(--fs-sm); color: var(--text-secondary); }
+  .shadows { display: flex; gap: var(--sp-5); flex-wrap: wrap; padding: var(--sp-4); background: var(--background); border-radius: var(--r-md); }
+  .shadows div { width: 160px; height: 80px; display: grid; place-items: center; background: var(--surface-elevated); border-radius: var(--r-md); font-size: var(--fs-sm); color: var(--text-secondary); }
+
+  .row { display: flex; gap: var(--sp-3); flex-wrap: wrap; align-items: center; margin-bottom: var(--sp-3); }
+  .cell { display: grid; gap: var(--sp-2); }
+  .cell > small { color: var(--text-muted); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .07em; font-weight: 600; }
+  .stage { padding: var(--sp-4); background: var(--sidebar); border: 1px solid var(--border); border-radius: var(--r-md); }
+  .field { background: var(--input-background); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 6px 10px; color: var(--text-primary); font: inherit; font-size: var(--fs-md); min-width: 200px; }
+  .field::placeholder { color: var(--text-muted); }
+  .field:focus-visible { border-color: var(--focus-ring); }
+  .opt { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: var(--r-sm); }
+  .go.hover { background: var(--surface); }
+  .go[aria-pressed=true] { background: var(--selection); font-weight: 600; }
+  .go small { margin-left: auto; color: var(--text-muted); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+  .badge.on { background: var(--primary); color: var(--text-on-primary); font-weight: 600; }
+  .panel { width: 280px; max-width: 100%; padding: var(--sp-3); background: var(--sidebar); border: 1px solid var(--border); border-radius: var(--r-md); }
+  .panel.float { display: block; background: var(--surface); box-shadow: var(--shadow-1); width: 300px; }
+  .ghead-demo { margin: 0 0 6px; font-size: var(--fs-xs); font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--text-muted); }
+  .menu { width: 220px; padding: 4px; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--r-md); box-shadow: var(--shadow-2); }
+  .menu .go { gap: 8px; padding: 5px 6px; background: none; font-size: var(--fs-md); }
+  .menu .go:hover:not(:disabled), .menu .go.hover { background: var(--surface); }
+  .menu .go:disabled { color: var(--text-muted); cursor: default; }
+  .menu .go > span { flex: 1; }
+  .menu .go .i { width: 16px; height: 16px; color: var(--text-muted); }
+  .menu kbd { color: var(--text-muted); font: inherit; font-size: var(--fs-sm); }
+  .menu hr { margin: 4px 0; border: 0; border-top: 1px solid var(--divider); }
+
+  #icons { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: var(--sp-2); }
+  .icon { display: grid; justify-items: center; gap: 6px; padding: var(--sp-3) var(--sp-2); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-sm); font-size: var(--fs-xs); color: var(--text-secondary); text-align: center; word-break: break-all; }
+  .icon svg { width: 24px; height: 24px; color: var(--text-primary); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Дизайн-система сайта</h1>
+  <p class="lead">Цвета, шрифт, отступы и компоненты общего <code>site.css</code> вживую. Палитру можно сменить в меню слева: страница перекрасится, так проверяют новые палитры. Тема и палитра — те же, что на 3D-сайте и в галерее.</p>
+  <div class="top">
+    <div id="settings"></div>
+    <p class="note">Источник палитр — <code>web/themes.json</code>, <code>npm run themes</code> собирает <code>themes.css</code> и проверяет контраст. Образцы ниже читают значения из применённой палитры. Контраст — отношение цвета к <code>--surface</code> (текст должен давать не меньше 4,5, акцент и кольцо фокуса — не меньше 3).</p>
+  </div>
+
+  <h2>Цвета</h2>
+  <div id="roles" class="grid"></div>
+
+  <h2>Цвета сцены</h2>
+  <p class="note">Одни на все темы: обводка читается на стенах квартиры, а не на панели. Подложка подсказок и кадров поверх сцены — тёмная, текст на ней белый.</p>
+  <div id="ink" class="grid"></div>
+  <div class="row" style="margin-top:var(--sp-3)"><span class="scrim">Подсказка поверх сцены</span><code>--scrim</code></div>
+
+  <h2>Шрифт</h2>
+  <p class="note">Системный: <code>system-ui, "Segoe UI", sans-serif</code>. Насыщенность 400 и 600, межстрочный 1,35, числа — <code>tabular-nums</code>.</p>
+  <div id="fonts"></div>
+
+  <h2>Отступы и скругления</h2>
+  <div id="spaces"></div>
+  <div class="rad" style="margin-top:var(--sp-4)">
+    <div style="border-radius:var(--r-sm)">--r-sm 6</div>
+    <div style="border-radius:var(--r-md)">--r-md 10</div>
+    <div style="border-radius:var(--r-full)">--r-full 999</div>
+  </div>
+
+  <h2>Тени</h2>
+  <div class="shadows">
+    <div style="box-shadow:var(--shadow-1)">--shadow-1: плашка, карточка</div>
+    <div style="box-shadow:var(--shadow-2)">--shadow-2: меню, окна</div>
+  </div>
+
+  <h2>Компоненты</h2>
+  <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))">
+    <div class="cell"><small>Кнопки</small>
+      <div class="row">
+        <button class="btn">Обычная</button><button class="btn btn-primary">Основная</button>
+        <button class="btn btn-quiet">Тихая</button><button class="btn btn-danger">Опасная</button>
+        <button class="btn btn-icon" id="demoIcon" title="Кнопка-иконка" aria-label="Кнопка-иконка"></button>
+      </div>
+      <small>Неактивные</small>
+      <div class="row">
+        <button class="btn" disabled>Обычная</button><button class="btn btn-primary" disabled>Основная</button>
+        <button class="btn btn-quiet" disabled>Тихая</button><button class="btn btn-danger" disabled>Опасная</button>
+        <button class="btn btn-icon" id="demoIconOff" disabled aria-label="Неактивная иконка"></button>
+      </div>
+    </div>
+    <div class="cell"><small>Переключатель .seg</small>
+      <div class="seg" role="radiogroup" aria-label="Образец">
+        <label><input type="radio" name="demo-seg" checked>Макет</label><label><input type="radio" name="demo-seg">Ходьба</label>
+      </div>
+      <small>Галочка .check и фишка .chip</small>
+      <div class="row">
+        <label class="opt"><input type="checkbox" class="check" checked>Включено</label>
+        <label class="opt"><input type="checkbox" class="check">Выключено</label>
+      </div>
+      <div class="row">
+        <button class="chip" aria-pressed="false">Дерево</button><button class="chip" aria-pressed="true">Камень</button><span class="badge">3</span><span class="badge on">12</span>
+      </div>
+    </div>
+    <div class="cell"><small>Поле</small>
+      <div class="row"><input class="field" placeholder="Найти поверхность" aria-label="Поле"><input class="field" value="Введённый текст" aria-label="Поле с текстом"></div>
+      <small>Строки списка .go</small>
+      <div class="stage">
+        <button class="go">Обычная <small>12</small></button>
+        <button class="go hover">Наведение <small>5</small></button>
+        <button class="go" aria-pressed="true">Выбранная <small>1</small></button>
+      </div>
+    </div>
+    <div class="cell"><small>Панель раздела</small>
+      <div class="panel"><div class="ghead-demo">Перейти</div><button class="go">Кухня-гостиная <small>11</small></button><button class="go" aria-pressed="true">Спальня <small>2</small></button><button class="go">Прихожая <small>4</small></button></div>
+    </div>
+    <div class="cell"><small>Карточка над сценой</small>
+      <div class="panel float"><div class="ghead-demo">Поверхность</div><div style="font-weight:600;margin-bottom:6px">Стена у окна</div><div class="row" style="margin:0"><button class="btn btn-primary">Применить</button><button class="btn btn-danger">Сбросить</button></div></div>
+    </div>
+    <div class="cell"><small>Меню правой кнопки</small>
+      <div class="menu"><button class="go"><svg class="i" aria-hidden="true"><use href="icons.svg#i-move"/></svg><span>Переместить</span><kbd>G</kbd></button><button class="go"><svg class="i" aria-hidden="true"><use href="icons.svg#i-eye-off"/></svg><span>Скрыть</span><kbd>H</kbd></button><button class="go" disabled><svg class="i" aria-hidden="true"><use href="icons.svg#i-trash-2"/></svg><span>Удалить</span><kbd>Del</kbd></button><hr><button class="go hover"><svg class="i" aria-hidden="true"><use href="icons.svg#i-square-dashed-mouse-pointer"/></svg><span>Выделить</span><svg class="i" aria-hidden="true"><use href="icons.svg#i-chevron-right"/></svg></button><button class="go"><svg class="i" aria-hidden="true"><use href="icons.svg#i-group"/></svg><span>В группу</span><svg class="i" aria-hidden="true"><use href="icons.svg#i-chevron-right"/></svg></button></div>
+    </div>
+  </div>
+
+  <h2>Иконки</h2>
+  <p class="note">Lucide, лицензия ISC; спрайт <code>icons.svg</code> собирает <code>npm run vendor</code>. Цвет — <code>currentColor</code>, размер 18 px.</p>
+  <div id="icons" class="grid"></div>
+</main>
+<script>
+(() => {
+  const ROLES = ["background", "surface", "surface-hover", "surface-elevated", "sidebar", "primary", "primary-hover", "primary-active", "primary-light", "secondary",
+    "text-primary", "text-secondary", "text-muted", "text-on-primary", "border", "border-hover", "divider", "input-background", "focus-ring", "selection",
+    "success", "warning", "error", "info"];
+  const INKS = ["selected", "hover", "lock", "measure"];
+  const FONTS = [["--fs-xs", 11, "Заголовок группы, счётчики"], ["--fs-sm", 12, "Подписи, подсказки, вторичный текст"], ["--fs-md", 13, "Основной текст, кнопки"],
+    ["--fs-lg", 14, "Строки списков, заголовок карточки"], ["--fs-xl", 16, "Заголовок панели"], ["--fs-2xl", 20, "Заголовок страницы"]];
+  const SPACES = [["--sp-1", 4], ["--sp-2", 8], ["--sp-3", 12], ["--sp-4", 16], ["--sp-5", 24]];
+  const probe = document.createElement("i");
+  probe.style.cssText = "position:absolute;visibility:hidden";
+  document.body.append(probe);
+  // Цвет токена в рабочем виде rgb → [r, g, b]: пишем в фон пробы, браузер приводит любую запись к rgb().
+  const rgb = (token) => {
+    probe.style.background = `var(${token})`;
+    return getComputedStyle(probe).backgroundColor.match(/[\d.]+/g).slice(0, 3).map(Number);
+  };
+  const hex = (c) => "#" + c.map((v) => Math.round(v).toString(16).padStart(2, "0")).join("").toUpperCase();
+  const lum = (c) => { const [r, g, b] = c.map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  const ratio = (a, b) => { const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x); return (hi + 0.05) / (lo + 0.05); };
+  const el = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+
+  function colors() {
+    const surface = rgb("--surface");
+    document.querySelector("#roles").replaceChildren(...ROLES.map((r) => {
+      const c = rgb(`--${r}`), cr = ratio(c, surface);
+      // норма: текст 4,5, акцент и кольцо фокуса 3; остальные роли — справочно
+      const need = /^text-(primary|secondary|muted)$/.test(r) ? 4.5 : /^(primary|focus-ring)$/.test(r) ? 3 : 0;
+      return el(`<div class="role"><div class="sw" style="background:var(--${r})"></div><div><b>${r}</b><small>--${r}</small><small class="hex">${hex(c)}</small>
+        <small class="cr${need && cr < need ? " low" : ""}">с --surface ${cr.toFixed(2)}${need ? ` (≥ ${need})` : ""}</small></div></div>`);
+    }));
+  }
+  document.querySelector("#ink").replaceChildren(...INKS.map((k) => el(`<div class="role ink" style="grid-template-columns:1fr"><div class="stage" style="--c:var(--ink-${k})"><i></i></div><div><b>${k}</b><small>--ink-${k}</small></div></div>`)));
+  document.querySelector("#fonts").replaceChildren(...FONTS.map(([t, px, use]) => el(`<div class="fs-row"><code>${t}</code><code>${px} px</code><span class="ex" style="font-size:var(${t})">${use}: Спальня, 12,4 м²</span></div>`)));
+  document.querySelector("#spaces").replaceChildren(...SPACES.map(([t, px]) => el(`<div class="sp-row"><code>${t}</code><code>${px} px</code><i style="width:var(${t})"></i></div>`)));
+
+  colors();
+  window.addEventListener("themechange", colors);
+  theme.menu(document.querySelector("#settings"));
+
+  // Иконки: все символы спрайта, имена читаем из самого файла.
+  const use = (id) => `<svg class="i"><use href="${"icons.svg#" + id}"/></svg>`;
+  fetch("icons.svg").then((r) => r.text()).then((text) => {
+    const ids = [...text.matchAll(/<symbol id="([^"]+)"/g)].map((m) => m[1]);
+    document.querySelector("#icons").replaceChildren(...ids.map((id) => el(`<div class="icon">${use(id).replace('class="i"', 'class="i" width="24" height="24"')}<span>${id.replace(/^i-/, "")}</span></div>`)));
+    document.querySelector("#demoIcon").innerHTML = use(ids.includes("i-settings") ? "i-settings" : ids[0]);
+    document.querySelector("#demoIconOff").innerHTML = use(ids.includes("i-trash-2") ? "i-trash-2" : ids[0]);
+  });
+})();
+</script>
+</body>
+</html>

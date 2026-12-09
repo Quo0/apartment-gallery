@@ -1,0 +1,866 @@
+{
+ "source": "mosklinker.ru, sevesglassblock.com",
+ "date": "2026-12-05",
+ "blocks": [
+  {
+   "id": "glass-jinghua-ledyanoy",
+   "name": "Jinghua Ледяной 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Лёд",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/bestsvetnyy/product/Stekloblok-Jinghua-Ledyanoy-19x19x8-Bescvetnyy",
+   "seves": null,
+   "file": "jinghua-ledyanoy.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-jinghua-ledyanoy-tuman",
+   "name": "Jinghua Ледяной Туман 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Лёд",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/bestsvetnyy/product/stekloblok-jinghua-ledyanoy-tuman-19x19x8",
+   "seves": null,
+   "file": "jinghua-ledyanoy-tuman.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-883-aktis",
+   "name": "Vitrablok Актис 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Актис",
+   "frosted": false,
+   "type": "",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-aktis-bestsvetnyy-19x19x8",
+   "seves": "https://www.sevesglassblock.com/product/883-aktis/",
+   "file": "883-aktis.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-alpha",
+   "name": "Vitrablok Альфа 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Альфа",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-alfa-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-alpha/",
+   "file": "19198-alpha.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-arctic",
+   "name": "Vitrablok Арктика 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Арктик",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-arktika-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/arctic-clear-19198-arctic/",
+   "file": "19198-arctic.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-deco",
+   "name": "Vitrablok Деко 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Деко",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-deko-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-deco/",
+   "file": "19198-deco.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-digona",
+   "name": "Vitrablok Диагональная Волна 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Волна",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-diagonalnaya-volna-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-digona/",
+   "file": "19198-digona.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-clearview",
+   "name": "Vitrablok Гладкий 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Гладкий (без узора)",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-gladkiy-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-clearview/",
+   "file": "19198-clearview.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-clearview-sahara-2s",
+   "name": "Vitrablok Гладкий Матовый 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Гладкий (без узора)",
+   "frosted": true,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-gladkiy-matovyy-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-clearview-sahara-2s/",
+   "file": "19198-clearview-sahara-2s.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-sponge",
+   "name": "Vitrablok Губка 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Губка",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-gubka-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-sponge/",
+   "file": "19198-sponge.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-883-aktis",
+   "name": "Vitrablok Империал Актис 197×197×80",
+   "size": [
+    197.0,
+    197.0,
+    80.0
+   ],
+   "pattern": "Актис",
+   "frosted": false,
+   "type": "",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-imperial-aktis-bestsvetnyy-197x197x80",
+   "seves": "https://www.sevesglassblock.com/product/883-aktis/",
+   "file": "883-aktis.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19,7×19,7×8 см"
+  },
+  {
+   "id": "glass-8x8x3-icy",
+   "name": "Vitrablok Империал Айс 197×197×80",
+   "size": [
+    197.0,
+    197.0,
+    80.0
+   ],
+   "pattern": "Айс",
+   "frosted": false,
+   "type": "",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-imperial-ays-bestsvetnyy-197x197x80",
+   "seves": "https://www.sevesglassblock.com/product/8x8x3-icy/",
+   "file": "8x8x3-icy.jpg",
+   "face": [
+    197.0,
+    197.0
+   ],
+   "group": "19,7×19,7×8 см"
+  },
+  {
+   "id": "glass-6x8x3-dm",
+   "name": "Vitrablok Империал ДМ 146×197×80 -",
+   "size": [
+    146.0,
+    197.0,
+    80.0
+   ],
+   "pattern": "ДМ",
+   "frosted": false,
+   "type": "",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-imperial-dm-146x197x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/6x8x3-dm/",
+   "file": "6x8x3-dm.jpg",
+   "face": [
+    146.0,
+    197.0
+   ],
+   "group": "14,6×19,7×8 см"
+  },
+  {
+   "id": "glass-8x8x3-dm",
+   "name": "Vitrablok Империал ДМ 197×197×80",
+   "size": [
+    197.0,
+    197.0,
+    80.0
+   ],
+   "pattern": "ДМ",
+   "frosted": false,
+   "type": "",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-imperial-dm-bestsvetnyy-197x197x80",
+   "seves": "https://www.sevesglassblock.com/product/8x8x3-dm/",
+   "file": "8x8x3-dm.jpg",
+   "face": [
+    197.0,
+    197.0
+   ],
+   "group": "19,7×19,7×8 см"
+  },
+  {
+   "id": "glass-19198-inca",
+   "name": "Vitrablok Инка 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Инка",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-inka-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-inca/",
+   "file": "19198-inca.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-maya",
+   "name": "Vitrablok Майя 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Майя",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-mayya-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-maya/",
+   "file": "19198-maya.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-midarc",
+   "name": "Vitrablok Мидарк 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Мидарк",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-midark-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-midarc/",
+   "file": "19198-midarc.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-cuneis",
+   "name": "Vitrablok Мороз 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Мороз",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-moroz-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-cuneis/",
+   "file": "19198-cuneis.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-marina",
+   "name": "Vitrablok Морской 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Морской",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-morskoy-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-marina/",
+   "file": "19198-marina.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-paralline",
+   "name": "Vitrablok Параллель 190×190×80",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Параллель",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-parallel-190x190x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-paralline/",
+   "file": "19198-paralline.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-pyramid",
+   "name": "Vitrablok Пирамида 190×190×80",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Пирамида",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-piramida-190x190x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-pyramid/",
+   "file": "19198-pyramid.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19108-arctic",
+   "name": "Vitrablok Половинка Арктика 19×9×8",
+   "size": [
+    190.0,
+    90.0,
+    80.0
+   ],
+   "pattern": "Арктик",
+   "frosted": false,
+   "type": "Половинка",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-polovinka-arktika-19x9x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/arctic-clear-19108-arctic/",
+   "file": "19108-arctic.jpg",
+   "face": [
+    90.0,
+    190.0
+   ],
+   "group": "19×9×8 см"
+  },
+  {
+   "id": "glass-19098-wave-sahara-2s",
+   "name": "Vitrablok Половинка Матовый Волна 19×9×8",
+   "size": [
+    190.0,
+    90.0,
+    80.0
+   ],
+   "pattern": "Волна",
+   "frosted": true,
+   "type": "Половинка",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-polovinka-matovyy-19x9x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19098-wave-sahara-2s/",
+   "file": "19098-wave-sahara-2s.jpg",
+   "face": [
+    90.0,
+    190.0
+   ],
+   "group": "19×9×8 см"
+  },
+  {
+   "id": "glass-19098-wave",
+   "name": "Vitrablok Половинка Волна 190×90×80",
+   "size": [
+    190.0,
+    90.0,
+    80.0
+   ],
+   "pattern": "Волна",
+   "frosted": false,
+   "type": "Половинка",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-polovinka-volna-190x90x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19098-wave/",
+   "file": "19098-wave.jpg",
+   "face": [
+    90.0,
+    190.0
+   ],
+   "group": "19×9×8 см"
+  },
+  {
+   "id": "glass-19198-lozenge",
+   "name": "Vitrablok Ромбы 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Ромбы",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-romby-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-lozenge/",
+   "file": "19198-lozenge.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-samba",
+   "name": "Vitrablok Самба 190×190×80",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Самба",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-samba-190x190x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-samba/",
+   "file": "19198-samba.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-savona",
+   "name": "Vitrablok Савона 190×190×80",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Савона",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-savona-190x190x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-savona/",
+   "file": "19198-savona.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-cross-small",
+   "name": "Vitrablok Сетка 190×190×80",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Сетка",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-setka-190x190x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-cross-small/",
+   "file": "19198-cross-small.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-cross-large",
+   "name": "Vitrablok Сетка Большая 190×190×80",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Сетка большая",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-setka-bolshaya-190x190x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-cross-large/",
+   "file": "19198-cross-large.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-stella",
+   "name": "Vitrablok Стелла 190×190×80",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Стелла",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-stella-190x190x80-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-stella/",
+   "file": "19198-stella.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-linear-end-wave",
+   "name": "Vitrablok Торцевой Волна 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Волна",
+   "frosted": false,
+   "type": "Торцевой",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-tortsevoy-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-linear-end-wave/",
+   "file": "19198-linear-end-wave.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-198-linear-end-arctic",
+   "name": "Vitrablok Торцевой Арктика 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Арктика",
+   "frosted": false,
+   "type": "Торцевой",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-tortsevoy-arktika-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/arctic-clear-198-linear-end-arctic/",
+   "file": "198-linear-end-arctic.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-optical",
+   "name": "Vitrablok Водопад 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Водопад",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-vodopad-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-optical/",
+   "file": "19198-optical.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-wave",
+   "name": "Vitrablok Волна 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Волна",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-volna-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-wave/",
+   "file": "19198-wave.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-wave-sahara-2s",
+   "name": "Vitrablok Волна Матовый 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Волна",
+   "frosted": true,
+   "type": "Стандартный",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-volna-matovyy-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-wave-sahara-2s/",
+   "file": "19198-wave-sahara-2s.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-19198-double-end-wave",
+   "name": "Vitrablok Завершающий Волна 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Волна",
+   "frosted": false,
+   "type": "Завершающий",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-zavershayuschiy-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/clear-19198-double-end-wave/",
+   "file": "19198-double-end-wave.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-198-double-end-arctic",
+   "name": "Vitrablok Завершающий Арктика 19×19×8",
+   "size": [
+    190.0,
+    190.0,
+    80.0
+   ],
+   "pattern": "Арктика",
+   "frosted": false,
+   "type": "Завершающий",
+   "url": "https://www.mosklinker.ru/collection/steklobloki/product/stekloblok-vitrablok-zavershayuschiy-arktika-19x19x8-bestsvetnyy",
+   "seves": "https://www.sevesglassblock.com/product/arctic-clear-198-double-end-arctic/",
+   "file": "198-double-end-arctic.jpg",
+   "face": [
+    190.0,
+    190.0
+   ],
+   "group": "19×19×8 см"
+  },
+  {
+   "id": "glass-191910-clearview",
+   "name": "Vitrablok Гладкий 19×19×10",
+   "size": [
+    190,
+    190,
+    100
+   ],
+   "pattern": "Гладкий",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.sevesglassblock.com/product/191910-clearview/",
+   "seves": "https://www.sevesglassblock.com/product/191910-clearview/",
+   "file": "191910-clearview.jpg",
+   "face": [
+    190,
+    190
+   ],
+   "group": "19×19×10 см"
+  },
+  {
+   "id": "glass-191910-clearview-sahara-2s",
+   "name": "Vitrablok Гладкий матовый 19×19×10",
+   "size": [
+    190,
+    190,
+    100
+   ],
+   "pattern": "Гладкий",
+   "frosted": true,
+   "type": "Стандартный",
+   "url": "https://www.sevesglassblock.com/product/191910-clearview-sahara-2s/",
+   "seves": "https://www.sevesglassblock.com/product/191910-clearview-sahara-2s/",
+   "file": "191910-clearview-sahara-2s.jpg",
+   "face": [
+    190,
+    190
+   ],
+   "group": "19×19×10 см"
+  },
+  {
+   "id": "glass-191910-wave",
+   "name": "Vitrablok Волна 19×19×10",
+   "size": [
+    190,
+    190,
+    100
+   ],
+   "pattern": "Волна",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.sevesglassblock.com/product/191910-wave/",
+   "seves": "https://www.sevesglassblock.com/product/191910-wave/",
+   "file": "191910-wave.jpg",
+   "face": [
+    190,
+    190
+   ],
+   "group": "19×19×10 см"
+  },
+  {
+   "id": "glass-191910-wave-sahara-2s",
+   "name": "Vitrablok Волна матовый 19×19×10",
+   "size": [
+    190,
+    190,
+    100
+   ],
+   "pattern": "Волна",
+   "frosted": true,
+   "type": "Стандартный",
+   "url": "https://www.sevesglassblock.com/product/191910-wave-sahara-2s/",
+   "seves": "https://www.sevesglassblock.com/product/191910-wave-sahara-2s/",
+   "file": "191910-wave-sahara-2s.jpg",
+   "face": [
+    190,
+    190
+   ],
+   "group": "19×19×10 см"
+  },
+  {
+   "id": "glass-191910-cross-small",
+   "name": "Vitrablok Сетка 19×19×10",
+   "size": [
+    190,
+    190,
+    100
+   ],
+   "pattern": "Сетка",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.sevesglassblock.com/product/191910-cross-small/",
+   "seves": "https://www.sevesglassblock.com/product/191910-cross-small/",
+   "file": "191910-cross-small.jpg",
+   "face": [
+    190,
+    190
+   ],
+   "group": "19×19×10 см"
+  },
+  {
+   "id": "glass-191910-cross-large",
+   "name": "Vitrablok Сетка большая 19×19×10",
+   "size": [
+    190,
+    190,
+    100
+   ],
+   "pattern": "Сетка большая",
+   "frosted": false,
+   "type": "Стандартный",
+   "url": "https://www.sevesglassblock.com/product/191910-cross-large/",
+   "seves": "https://www.sevesglassblock.com/product/191910-cross-large/",
+   "file": "191910-cross-large.jpg",
+   "face": [
+    190,
+    190
+   ],
+   "group": "19×19×10 см"
+  }
+ ]
+}

@@ -1,0 +1,2148 @@
+{
+ "source": "kerama-marazzi.com",
+ "date": "2026-12-05",
+ "tiles": [
+  {
+   "code": "KM6012B0410R",
+   "id": "kerama-km6012b0410r",
+   "name": "Марсель белый глянцевый структура обрезной",
+   "series": "Марсель",
+   "group": "Белый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 10.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "3D",
+   "pattern": "Мрамор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#e8e8e6",
+   "faces": [
+    "KM6012B0410R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km6012b0410r/"
+  },
+  {
+   "code": "KM2020B0010N",
+   "id": "kerama-km2020b0010n",
+   "name": "Пикассо белый глянцевый структура",
+   "series": "Пикассо",
+   "group": "Белый",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "3D",
+   "pattern": "Моноколор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#f1f0f4",
+   "faces": [
+    "KM2020B0010N-1.jpg",
+    "KM2020B0010N-2.jpg",
+    "KM2020B0010N-3.jpg",
+    "KM2020B0010N-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km2020b0010n/"
+  },
+  {
+   "code": "KM6060G0471R",
+   "id": "kerama-km6060g0471r",
+   "name": "Эстерель белый матовый обрезной",
+   "series": "Эстерель",
+   "group": "Белый",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#cbc7be",
+   "faces": [
+    "KM6060G0471R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6060g0471r/"
+  },
+  {
+   "code": "KM26373",
+   "id": "kerama-km26373",
+   "name": "Мажорель белый глянцевый",
+   "series": "Мажорель",
+   "group": "Белый",
+   "size": [
+    60.0,
+    285.0
+   ],
+   "thickness": 10.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Майолика",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#e5e2d5",
+   "faces": [
+    "KM26373-1.jpg",
+    "KM26373-2.jpg",
+    "KM26373-3.jpg",
+    "KM26373-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km26373/"
+  },
+  {
+   "code": "KM4080B0001R",
+   "id": "kerama-km4080b0001r",
+   "name": "Гране 2 белый матовый структура обрезной",
+   "series": "Гране",
+   "group": "Белый",
+   "size": [
+    400.0,
+    800.0
+   ],
+   "thickness": 10.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "3D",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#ebeae6",
+   "faces": [
+    "KM4080B0001R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km4080b0001r/"
+  },
+  {
+   "code": "KM6012G1831R",
+   "id": "kerama-km6012g1831r",
+   "name": "Спектрум серый светлый матовый обрезной",
+   "series": "Спектрум",
+   "group": "Белый",
+   "size": [
+    600.0,
+    1200.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#d4d3cf",
+   "faces": [
+    "KM6012G1831R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6012g1831r/"
+  },
+  {
+   "code": "KM6012B0021R",
+   "id": "kerama-km6012b0021r",
+   "name": "Танжер 1 белый матовый структура обрезной",
+   "series": "Танжер",
+   "group": "Белый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 10.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "3D",
+   "pattern": "Моноколор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#f8f8f8",
+   "faces": [
+    "KM6012B0021R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km6012b0021r/"
+  },
+  {
+   "code": "KM3090B0160R",
+   "id": "kerama-km3090b0160r",
+   "name": "Тубкаль белый глянцевый структура обрезной",
+   "series": "Тубкаль",
+   "group": "Белый",
+   "size": [
+    300.0,
+    895.0
+   ],
+   "thickness": 10.5,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "3D",
+   "pattern": "Мрамор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#dad9d6",
+   "faces": [
+    "KM3090B0160R-1.jpg",
+    "KM3090B0160R-2.jpg",
+    "KM3090B0160R-3.jpg",
+    "KM3090B0160R-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km3090b0160r/"
+  },
+  {
+   "code": "KM3090B0291R",
+   "id": "kerama-km3090b0291r",
+   "name": "Про Травертин бежевый светлый матовый обрезной",
+   "series": "Про Травертин",
+   "group": "Бежевый",
+   "size": [
+    300.0,
+    895.0
+   ],
+   "thickness": 9.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Камень, Травертин",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#e4d9c9",
+   "faces": [
+    "KM3090B0291R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km3090b0291r/"
+  },
+  {
+   "code": "KM6060G0711R",
+   "id": "kerama-km6060g0711r",
+   "name": "Арль бежевый светлый матовый обрезной",
+   "series": "Арль",
+   "group": "Бежевый",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#cdc6bf",
+   "faces": [
+    "KM6060G0711R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6060g0711r/"
+  },
+  {
+   "code": "KM2020B0001N",
+   "id": "kerama-km2020b0001n",
+   "name": "Валлорис бежевый светлый матовый",
+   "series": "Валлорис",
+   "group": "Бежевый",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Котто",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#eeebe5",
+   "faces": [
+    "KM2020B0001N-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km2020b0001n/"
+  },
+  {
+   "code": "KM1380G0001R",
+   "id": "kerama-km1380g0001r",
+   "name": "Лавр бежевый светлый матовый обрезной",
+   "series": "Лавр",
+   "group": "Бежевый",
+   "size": [
+    130.0,
+    800.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#d1cabe",
+   "faces": [
+    "KM1380G0001R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km1380g0001r/"
+  },
+  {
+   "code": "KM3090B0201R",
+   "id": "kerama-km3090b0201r",
+   "name": "Тараскон Стоун бежевый светлый матовый обрезной",
+   "series": "Тараскон",
+   "group": "Бежевый",
+   "size": [
+    300.0,
+    895.0
+   ],
+   "thickness": 9.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#c6bbaf",
+   "faces": [
+    "KM3090B0201R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km3090b0201r/"
+  },
+  {
+   "code": "KM3060B0231R",
+   "id": "kerama-km3060b0231r",
+   "name": "Авиньон бежевый светлый матовый обрезной",
+   "series": "Авиньон",
+   "group": "Бежевый",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#e4e1da",
+   "faces": [
+    "KM3060B0231R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km3060b0231r/"
+  },
+  {
+   "code": "KM3060B0251R",
+   "id": "kerama-km3060b0251r",
+   "name": "Руссильон бежевый светлый матовый обрезной",
+   "series": "Руссильон",
+   "group": "Бежевый",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#e1d9d0",
+   "faces": [
+    "KM3060B0251R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km3060b0251r/"
+  },
+  {
+   "code": "KM8016G0251R",
+   "id": "kerama-km8016g0251r",
+   "name": "Бриансон бежевый светлый матовый обрезной",
+   "series": "Бриансон",
+   "group": "Бежевый",
+   "size": [
+    800.0,
+    1600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#c4beb3",
+   "faces": [
+    "KM8016G0251R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km8016g0251r/"
+  },
+  {
+   "code": "KM6060G0623R",
+   "id": "kerama-km6060g0623r",
+   "name": "Ним серый лаппатированный обрезной",
+   "series": "Ним",
+   "group": "Серый",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Орнамент",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#c1bfbc",
+   "faces": [
+    "KM6060G0623R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6060g0623r/"
+  },
+  {
+   "code": "KM6012G1361R8",
+   "id": "kerama-km6012g1361r8",
+   "name": "Пунтум серый светлый матовый обрезной",
+   "series": "Пунтум",
+   "group": "Серый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 8.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#ada59c",
+   "faces": [
+    "KM6012G1361R8-1.jpg",
+    "KM6012G1361R8-2.jpg",
+    "KM6012G1361R8-3.jpg",
+    "KM6012G1361R8-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6012g1361r8/"
+  },
+  {
+   "code": "KM1010G0081S",
+   "id": "kerama-km1010g0081s",
+   "name": "Касабланка серый светлый матовый",
+   "series": "Касабланка",
+   "group": "Серый",
+   "size": [
+    98.0,
+    98.0
+   ],
+   "thickness": 7.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#c2bab0",
+   "faces": [
+    "KM1010G0081S-1.jpg",
+    "KM1010G0081S-2.jpg",
+    "KM1010G0081S-3.jpg",
+    "KM1010G0081S-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km1010g0081s/"
+  },
+  {
+   "code": "KM26391",
+   "id": "kerama-km26391",
+   "name": "Медина 1 серый матовый структура",
+   "series": "Медина",
+   "group": "Серый",
+   "size": [
+    60.0,
+    285.0
+   ],
+   "thickness": 10.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "3D",
+   "pattern": "Моноколор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#9c9e9b",
+   "faces": [
+    "KM26391-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km26391/"
+  },
+  {
+   "code": "KM6012G1401R8",
+   "id": "kerama-km6012g1401r8",
+   "name": "Сплит серый светлый матовый обрезной",
+   "series": "Сплит",
+   "group": "Серый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 8.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#b9b4ad",
+   "faces": [
+    "KM6012G1401R8-1.jpg",
+    "KM6012G1401R8-2.jpg",
+    "KM6012G1401R8-3.jpg",
+    "KM6012G1401R8-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6012g1401r8/"
+  },
+  {
+   "code": "SL1232G0261R6",
+   "id": "kerama-sl1232g0261r6",
+   "name": "Surface Laboratory/Вельвет серый светлый обрезной",
+   "series": "Вельвет",
+   "group": "Серый",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "3D",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#a8a4a0",
+   "faces": [
+    "SL1232G0261R6-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sl1232g0261r6/"
+  },
+  {
+   "code": "SL1232G0351R6",
+   "id": "kerama-sl1232g0351r6",
+   "name": "Surface Laboratory/Чеппо Супериор серый матовый обрезной",
+   "series": "Чеппо Супериор",
+   "group": "Серый",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#92908b",
+   "faces": [
+    "SL1232G0351R6-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sl1232g0351r6/"
+  },
+  {
+   "code": "KM3030M0191N",
+   "id": "kerama-km3030m0191n",
+   "name": "Таделакт серый светлый матовый",
+   "series": "Таделакт",
+   "group": "Серый",
+   "size": [
+    298.0,
+    298.0
+   ],
+   "thickness": 3.5,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#c9c3ba",
+   "faces": [
+    "KM3030M0191N-1.jpg",
+    "KM3030M0191N-2.jpg",
+    "KM3030M0191N-3.jpg",
+    "KM3030M0191N-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km3030m0191n/"
+  },
+  {
+   "code": "SL1232G0342R6",
+   "id": "kerama-sl1232g0342r6",
+   "name": "Surface Laboratory/Лава чёрный лаппатированный обрезной",
+   "series": "Лава",
+   "group": "Чёрный",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#5b5244",
+   "faces": [
+    "SL1232G0342R6-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sl1232g0342r6/"
+  },
+  {
+   "code": "KM0715B0051N",
+   "id": "kerama-km0715b0051n",
+   "name": "Касба чёрный матовый структура",
+   "series": "Касба",
+   "group": "Чёрный",
+   "size": [
+    74.0,
+    150.0
+   ],
+   "thickness": 8.2,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "3D",
+   "pattern": "Моноколор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#363636",
+   "faces": [
+    "KM0715B0051N-1.jpg",
+    "KM0715B0051N-2.jpg",
+    "KM0715B0051N-3.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km0715b0051n/"
+  },
+  {
+   "code": "20071",
+   "id": "kerama-20071",
+   "name": "Темари черный матовый",
+   "series": "Темари",
+   "group": "Чёрный",
+   "size": [
+    298.0,
+    298.0
+   ],
+   "thickness": 3.5,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Мозаичная",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#242424",
+   "faces": [
+    "20071-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/20071/"
+  },
+  {
+   "code": "KM2012G0011R",
+   "id": "kerama-km2012g0011r",
+   "name": "Манифик вуд чёрный матовый обрезной",
+   "series": "Манифик вуд",
+   "group": "Чёрный",
+   "size": [
+    200.0,
+    1195.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#414142",
+   "faces": [
+    "KM2012G0011R-1.jpg",
+    "KM2012G0011R-2.jpg",
+    "KM2012G0011R-3.jpg",
+    "KM2012G0011R-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km2012g0011r/"
+  },
+  {
+   "code": "KM8016G0131R",
+   "id": "kerama-km8016g0131r",
+   "name": "Портленд антрацит матовый обрезной",
+   "series": "Портленд",
+   "group": "Чёрный",
+   "size": [
+    800.0,
+    1600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "V2",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#585453",
+   "faces": [
+    "KM8016G0131R-1.jpg",
+    "KM8016G0131R-2.jpg",
+    "KM8016G0131R-3.jpg",
+    "KM8016G0131R-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km8016g0131r/"
+  },
+  {
+   "code": "KM1212G0051R",
+   "id": "kerama-km1212g0051r",
+   "name": "Про Чементо антрацит матовый обрезной",
+   "series": "Про Чементо",
+   "group": "Чёрный",
+   "size": [
+    1195.0,
+    1195.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "V1",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#4b5051",
+   "faces": [
+    "KM1212G0051R-1.jpg",
+    "KM1212G0051R-2.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km1212g0051r/"
+  },
+  {
+   "code": "KM6060G0021R",
+   "id": "kerama-km6060g0021r",
+   "name": "Бричиола чёрный матовый обрезной",
+   "series": "Бричиола",
+   "group": "Чёрный",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Камень",
+   "variability": "V1",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#5c5856",
+   "faces": [
+    "KM6060G0021R-1.jpg",
+    "KM6060G0021R-2.jpg",
+    "KM6060G0021R-3.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6060g0021r/"
+  },
+  {
+   "code": "DD071200R6",
+   "id": "kerama-dd071200r6",
+   "name": "Surface Laboratory/Конкрит чёрный матовый обрезной",
+   "series": "Конкрит",
+   "group": "Чёрный",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "V2",
+   "uses": [
+    "walls"
+   ],
+   "color": "#4b4c4e",
+   "faces": [
+    "DD071200R6-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/dd071200r6/"
+  },
+  {
+   "code": "KM8016G0162R",
+   "id": "kerama-km8016g0162r",
+   "name": "Вердон коричневый лаппатированный обрезной",
+   "series": "Вердон",
+   "group": "Коричневый",
+   "size": [
+    800.0,
+    1600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#4b3e35",
+   "faces": [
+    "KM8016G0162R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km8016g0162r/"
+  },
+  {
+   "code": "KM1515B0040N",
+   "id": "kerama-km1515b0040n",
+   "name": "Фес коричневый глянцевый",
+   "series": "Фес",
+   "group": "Коричневый",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "thickness": 7.7,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Майолика",
+   "variability": "V4",
+   "uses": [
+    "walls"
+   ],
+   "color": "#716659",
+   "faces": [
+    "KM1515B0040N-1.jpg",
+    "KM1515B0040N-2.jpg",
+    "KM1515B0040N-3.jpg",
+    "KM1515B0040N-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km1515b0040n/"
+  },
+  {
+   "code": "KM4040G0031N",
+   "id": "kerama-km4040g0031n",
+   "name": "Хадду коричневый матовый",
+   "series": "Хадду",
+   "group": "Коричневый",
+   "size": [
+    402.0,
+    402.0
+   ],
+   "thickness": 8.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Котто",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#625950",
+   "faces": [
+    "KM4040G0031N-1.jpg",
+    "KM4040G0031N-2.jpg",
+    "KM4040G0031N-3.jpg",
+    "KM4040G0031N-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km4040g0031n/"
+  },
+  {
+   "code": "KM2080G0021R",
+   "id": "kerama-km2080g0021r",
+   "name": "Лимба коричневый матовый обрезной",
+   "series": "Лимба",
+   "group": "Коричневый",
+   "size": [
+    200.0,
+    800.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#8f7c6b",
+   "faces": [
+    "KM2080G0021R-1.jpg",
+    "KM2080G0021R-2.jpg",
+    "KM2080G0021R-3.jpg",
+    "KM2080G0021R-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km2080g0021r/"
+  },
+  {
+   "code": "KM6012G2161R8",
+   "id": "kerama-km6012g2161r8",
+   "name": "Люберон коричневый матовый обрезной",
+   "series": "Люберон",
+   "group": "Коричневый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 8.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#847363",
+   "faces": [
+    "KM6012G2161R8-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6012g2161r8/"
+  },
+  {
+   "code": "KM1040G0031N",
+   "id": "kerama-km1040g0031n",
+   "name": "Аргания коричневый матовый",
+   "series": "Аргания",
+   "group": "Коричневый",
+   "size": [
+    99.0,
+    402.0
+   ],
+   "thickness": 8.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "V4",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#987057",
+   "faces": [
+    "KM1040G0031N-1.jpg",
+    "KM1040G0031N-2.jpg",
+    "KM1040G0031N-3.jpg",
+    "KM1040G0031N-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km1040g0031n/"
+  },
+  {
+   "code": "SG077002R6",
+   "id": "kerama-sg077002r6",
+   "name": "Surface Laboratory/Эмперадор лаппатированный обрезной",
+   "series": "Эмперадор",
+   "group": "Коричневый",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Мрамор",
+   "variability": "V3",
+   "uses": [
+    "walls"
+   ],
+   "color": "#645142",
+   "faces": [
+    "SG077002R6-1.jpg",
+    "SG077002R6-2.jpg",
+    "SG077002R6-3.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg077002r6/"
+  },
+  {
+   "code": "SG075900R6",
+   "id": "kerama-sg075900r6",
+   "name": "Surface Laboratory/Майолика коричневый обрезной",
+   "series": "Майолика",
+   "group": "Коричневый",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Фьюжн",
+   "variability": "V3",
+   "uses": [
+    "walls"
+   ],
+   "color": "#533825",
+   "faces": [
+    "SG075900R6-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg075900r6/"
+  },
+  {
+   "code": "SG572892R",
+   "id": "kerama-sg572892r",
+   "name": "Риальто бордо лаппатированный обрезной",
+   "series": "Риальто",
+   "group": "Красный",
+   "size": [
+    800.0,
+    1600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Мрамор",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#756053",
+   "faces": [
+    "SG572892R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg572892r/"
+  },
+  {
+   "code": "9043",
+   "id": "kerama-9043",
+   "name": "Тракай бордо глянцевый",
+   "series": "Тракай",
+   "group": "Красный",
+   "size": [
+    85.0,
+    285.0
+   ],
+   "thickness": 8.5,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Кирпич, Майолика",
+   "variability": "V2",
+   "uses": [
+    "walls"
+   ],
+   "color": "#5b4238",
+   "faces": [
+    "9043-1.jpg",
+    "9043-2.jpg",
+    "9043-3.jpg",
+    "9043-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/9043/"
+  },
+  {
+   "code": "15152",
+   "id": "kerama-15152",
+   "name": "Бельканто бордо матовый",
+   "series": "Бельканто",
+   "group": "Красный",
+   "size": [
+    150.0,
+    400.0
+   ],
+   "thickness": 8.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#74362b",
+   "faces": [
+    "15152-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/15152/"
+  },
+  {
+   "code": "16014",
+   "id": "kerama-16014",
+   "name": "Граньяно красный глянцевый",
+   "series": "Граньяно",
+   "group": "Красный",
+   "size": [
+    74.0,
+    150.0
+   ],
+   "thickness": 6.9,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Грань/диамантато",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#d22d19",
+   "faces": [
+    "16014-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/16014/"
+  },
+  {
+   "code": "9023",
+   "id": "kerama-9023",
+   "name": "Аккорд коралловый грань глянцевый",
+   "series": "Аккорд",
+   "group": "Красный",
+   "size": [
+    85.0,
+    285.0
+   ],
+   "thickness": 9.2,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Грань/диамантато",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#c26457",
+   "faces": [
+    "9023-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/9023/"
+  },
+  {
+   "code": "2823",
+   "id": "kerama-2823",
+   "name": "Баттерфляй красный глянцевый",
+   "series": "Баттерфляй",
+   "group": "Красный",
+   "size": [
+    85.0,
+    285.0
+   ],
+   "thickness": 9.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#e11c23",
+   "faces": [
+    "2823-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/2823/"
+  },
+  {
+   "code": "5107",
+   "id": "kerama-5107",
+   "name": "Калейдоскоп красный матовый",
+   "series": "Калейдоскоп",
+   "group": "Красный",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#f15b5c",
+   "faces": [
+    "5107-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/5107/"
+  },
+  {
+   "code": "SG623020R",
+   "id": "kerama-sg623020r",
+   "name": "Радуга красный обрезной",
+   "series": "Радуга",
+   "group": "Красный",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#c41617",
+   "faces": [
+    "SG623020R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg623020r/"
+  },
+  {
+   "code": "KM6012B0350R",
+   "id": "kerama-km6012b0350r",
+   "name": "Сен-Тропе розовый светлый глянцевый обрезной",
+   "series": "Сен-Тропе",
+   "group": "Розовый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 9.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Оникс",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#ece8e1",
+   "faces": [
+    "KM6012B0350R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km6012b0350r/"
+  },
+  {
+   "code": "14071R",
+   "id": "kerama-14071r",
+   "name": "Веро розовый светлый глянцевый обрезной",
+   "series": "Веро",
+   "group": "Розовый",
+   "size": [
+    400.0,
+    1200.0
+   ],
+   "thickness": 10.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Мрамор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#e0dbda",
+   "faces": [
+    "14071R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/14071r/"
+  },
+  {
+   "code": "16088",
+   "id": "kerama-16088",
+   "name": "Монтальбано розовый светлый матовый",
+   "series": "Монтальбано",
+   "group": "Розовый",
+   "size": [
+    74.0,
+    150.0
+   ],
+   "thickness": 6.9,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Майолика",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#dcc3b6",
+   "faces": [
+    "16088-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/16088/"
+  },
+  {
+   "code": "11138R",
+   "id": "kerama-11138r",
+   "name": "Марсо розовый структура матовый обрезной",
+   "series": "Марсо",
+   "group": "Розовый",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Капитоне/стёжка",
+   "pattern": "Бетон/штукатурка",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#cbb2ae",
+   "faces": [
+    "11138R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/11138r/"
+  },
+  {
+   "code": "SG50006022R",
+   "id": "kerama-sg50006022r",
+   "name": "Ониче розовый лаппатированный обрезной",
+   "series": "Ониче",
+   "group": "Розовый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 9.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Оникс",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#b8aaa2",
+   "faces": [
+    "SG50006022R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg50006022r/"
+  },
+  {
+   "code": "16077",
+   "id": "kerama-16077",
+   "name": "Тортона розовый светлый матовый",
+   "series": "Тортона",
+   "group": "Розовый",
+   "size": [
+    74.0,
+    150.0
+   ],
+   "thickness": 6.9,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#ebdbcf",
+   "faces": [
+    "16077-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/16077/"
+  },
+  {
+   "code": "14007R",
+   "id": "kerama-14007r",
+   "name": "Монфорте розовый панель матовый обрезной",
+   "series": "Монфорте",
+   "group": "Розовый",
+   "size": [
+    400.0,
+    1200.0
+   ],
+   "thickness": 12.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Панель/буазери",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#daafaa",
+   "faces": [
+    "14007R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/14007r/"
+  },
+  {
+   "code": "5186",
+   "id": "kerama-5186",
+   "name": "Калейдоскоп розовый темный матовый",
+   "series": "Ателье, Калейдоскоп",
+   "group": "Розовый",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#d57372",
+   "faces": [
+    "5186-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/5186/"
+  },
+  {
+   "code": "7254",
+   "id": "kerama-7254",
+   "name": "Каннареджо оранжевый матовый",
+   "series": "Каннареджо",
+   "group": "Жёлтый",
+   "size": [
+    200.0,
+    500.0
+   ],
+   "thickness": 8.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#c29479",
+   "faces": [
+    "7254-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/7254/"
+  },
+  {
+   "code": "26361",
+   "id": "kerama-26361",
+   "name": "Кампанила оранжевый матовый",
+   "series": "Кампанила",
+   "group": "Жёлтый",
+   "size": [
+    60.0,
+    285.0
+   ],
+   "thickness": 10.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Кирпич",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#9f6854",
+   "faces": [
+    "26361-1.jpg",
+    "26361-2.jpg",
+    "26361-3.jpg",
+    "26361-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/26361/"
+  },
+  {
+   "code": "5240",
+   "id": "kerama-5240",
+   "name": "Капри жёлтый глянцевый",
+   "series": "Симфония, Капри",
+   "group": "Жёлтый",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V2",
+   "uses": [
+    "walls"
+   ],
+   "color": "#eacf89",
+   "faces": [
+    "5240-1.jpg",
+    "5240-2.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/5240/"
+  },
+  {
+   "code": "7104T",
+   "id": "kerama-7104t",
+   "name": "Городские цветы оранжевый матовый",
+   "series": "Стокгольм, Городские цветы",
+   "group": "Жёлтый",
+   "size": [
+    200.0,
+    500.0
+   ],
+   "thickness": 8.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#f78137",
+   "faces": [
+    "7104T-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/7104t/"
+  },
+  {
+   "code": "5109",
+   "id": "kerama-5109",
+   "name": "Калейдоскоп ярко-желтый матовый",
+   "series": "Большое путешествие, Калейдоскоп",
+   "group": "Жёлтый",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#f8e63c",
+   "faces": [
+    "5109-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/5109/"
+  },
+  {
+   "code": "17066",
+   "id": "kerama-17066",
+   "name": "Витраж оранжевый глянцевый",
+   "series": "Витраж",
+   "group": "Жёлтый",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "thickness": 6.9,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Майолика",
+   "variability": "V2",
+   "uses": [
+    "walls"
+   ],
+   "color": "#cd8f71",
+   "faces": [
+    "17066-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/17066/"
+  },
+  {
+   "code": "16055",
+   "id": "kerama-16055",
+   "name": "Клемансо оливковый грань глянцевый",
+   "series": "Клемансо",
+   "group": "Жёлтый",
+   "size": [
+    74.0,
+    150.0
+   ],
+   "thickness": 9.2,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Грань/диамантато",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#b2aa3e",
+   "faces": [
+    "16055-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/16055/"
+  },
+  {
+   "code": "9021",
+   "id": "kerama-9021",
+   "name": "Монпарнас жёлтый глянцевый",
+   "series": "Монпарнас",
+   "group": "Жёлтый",
+   "size": [
+    85.0,
+    285.0
+   ],
+   "thickness": 8.5,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Майолика",
+   "variability": "V2",
+   "uses": [
+    "walls"
+   ],
+   "color": "#f7e4a7",
+   "faces": [
+    "9021-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/9021/"
+  },
+  {
+   "code": "KM1060G0011R",
+   "id": "kerama-km1060g0011r",
+   "name": "Монпелье зелёный светлый матовый обрезной",
+   "series": "Монпелье",
+   "group": "Зеленый",
+   "size": [
+    96.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#c3c2b5",
+   "faces": [
+    "KM1060G0011R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km1060g0011r/"
+  },
+  {
+   "code": "5305",
+   "id": "kerama-5305",
+   "name": "Адриатика зелёный глянцевый",
+   "series": "Адриатика",
+   "group": "Зеленый",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Майолика",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#abb1a5",
+   "faces": [
+    "5305-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/5305/"
+  },
+  {
+   "code": "11275R",
+   "id": "kerama-11275r",
+   "name": "Чементо зелёный матовый обрезной",
+   "series": "Чементо",
+   "group": "Зеленый",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#617069",
+   "faces": [
+    "11275R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/11275r/"
+  },
+  {
+   "code": "SG50000222R",
+   "id": "kerama-sg50000222r",
+   "name": "Риальто Нобиле зелёный тёмный лаппатированный обрезной",
+   "series": "Риальто Нобиле",
+   "group": "Зеленый",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 9.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Мрамор",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#505441",
+   "faces": [
+    "SG50000222R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg50000222r/"
+  },
+  {
+   "code": "11223R",
+   "id": "kerama-11223r",
+   "name": "Серенада зелёный глянцевый обрезной",
+   "series": "Серенада",
+   "group": "Зеленый",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Мрамор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#60655d",
+   "faces": [
+    "11223R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/11223r/"
+  },
+  {
+   "code": "19077",
+   "id": "kerama-19077",
+   "name": "Сеттиньяно зелёный грань глянцевый",
+   "series": "Сеттиньяно",
+   "group": "Зеленый",
+   "size": [
+    99.0,
+    200.0
+   ],
+   "thickness": 9.2,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Грань/диамантато",
+   "pattern": "Оникс",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#4a534a",
+   "faces": [
+    "19077-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/19077/"
+  },
+  {
+   "code": "SG075200R6",
+   "id": "kerama-sg075200r6",
+   "name": "Surface Laboratory/Купрум зелёный обрезной",
+   "series": "Купрум",
+   "group": "Зеленый",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Металл",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#6b7975",
+   "faces": [
+    "SG075200R6-1.jpg",
+    "SG075200R6-2.jpg",
+    "SG075200R6-3.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg075200r6/"
+  },
+  {
+   "code": "6410",
+   "id": "kerama-6410",
+   "name": "Левада зеленый глянцевый",
+   "series": "Левада",
+   "group": "Зеленый",
+   "size": [
+    250.0,
+    400.0
+   ],
+   "thickness": 8.8,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Флора",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#8c9882",
+   "faces": [
+    "6410-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/6410/"
+  },
+  {
+   "code": "SL1232G0042R6",
+   "id": "kerama-sl1232g0042r6",
+   "name": "Surface Laboratory/Бардилио синий лаппатированный обрезной",
+   "series": "Бардилио",
+   "group": "Синий",
+   "size": [
+    1195.0,
+    3200.0
+   ],
+   "thickness": 6.0,
+   "surface": "Лаппатированная/полированная",
+   "roughness": 0.15,
+   "relief": "Гладкая",
+   "pattern": "Мрамор",
+   "variability": "V4",
+   "uses": [
+    "walls"
+   ],
+   "color": "#abb3b8",
+   "faces": [
+    "SL1232G0042R6-1.jpg",
+    "SL1232G0042R6-2.jpg",
+    "SL1232G0042R6-3.jpg",
+    "SL1232G0042R6-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sl1232g0042r6/"
+  },
+  {
+   "code": "SG640220R",
+   "id": "kerama-sg640220r",
+   "name": "Гварди синий матовый обрезной",
+   "series": "Гварди",
+   "group": "Синий",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Металл",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#6a6b6f",
+   "faces": [
+    "SG640220R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/sg640220r/"
+  },
+  {
+   "code": "KM2020B0020N",
+   "id": "kerama-km2020b0020n",
+   "name": "Пикассо синий светлый глянцевый структура",
+   "series": "Пикассо",
+   "group": "Синий",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "3D",
+   "pattern": "Моноколор",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#cddce3",
+   "faces": [
+    "KM2020B0020N-1.jpg",
+    "KM2020B0020N-2.jpg",
+    "KM2020B0020N-3.jpg",
+    "KM2020B0020N-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km2020b0020n/"
+  },
+  {
+   "code": "KM1060G0021R",
+   "id": "kerama-km1060g0021r",
+   "name": "Монпелье синий светлый матовый обрезной",
+   "series": "Монпелье",
+   "group": "Синий",
+   "size": [
+    96.0,
+    600.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Дерево",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#bec3c3",
+   "faces": [
+    "KM1060G0021R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km1060g0021r/"
+  },
+  {
+   "code": "KM6012B0340R",
+   "id": "kerama-km6012b0340r",
+   "name": "Сен-Тропе синий глянцевый обрезной",
+   "series": "Сен-Тропе",
+   "group": "Синий",
+   "size": [
+    600.0,
+    1195.0
+   ],
+   "thickness": 9.0,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Оникс",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#69757e",
+   "faces": [
+    "KM6012B0340R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km6012b0340r/"
+  },
+  {
+   "code": "KM4080B0021R",
+   "id": "kerama-km4080b0021r",
+   "name": "Гране синий светлый матовый структура обрезной",
+   "series": "Гране",
+   "group": "Синий",
+   "size": [
+    400.0,
+    800.0
+   ],
+   "thickness": 11.0,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "3D",
+   "pattern": "Камень",
+   "variability": "",
+   "uses": [
+    "walls"
+   ],
+   "color": "#cad7e0",
+   "faces": [
+    "KM4080B0021R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/km4080b0021r/"
+  },
+  {
+   "code": "KM6012G1941R",
+   "id": "kerama-km6012g1941r",
+   "name": "Спектрум синий сапфир матовый обрезной",
+   "series": "Спектрум",
+   "group": "Синий",
+   "size": [
+    600.0,
+    1200.0
+   ],
+   "thickness": 9.0,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#697989",
+   "faces": [
+    "KM6012G1941R-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km6012g1941r/"
+  },
+  {
+   "code": "KM3030M0161N",
+   "id": "kerama-km3030m0161n",
+   "name": "Таделакт синий светлый матовый",
+   "series": "Таделакт",
+   "group": "Синий",
+   "size": [
+    298.0,
+    298.0
+   ],
+   "thickness": 3.5,
+   "surface": "Натуральная/матовая",
+   "roughness": 0.65,
+   "relief": "Гладкая",
+   "pattern": "Бетон/штукатурка",
+   "variability": "",
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "color": "#727a83",
+   "faces": [
+    "KM3030M0161N-1.jpg",
+    "KM3030M0161N-2.jpg",
+    "KM3030M0161N-3.jpg",
+    "KM3030M0161N-4.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/gres/km3030m0161n/"
+  },
+  {
+   "code": "9020",
+   "id": "kerama-9020",
+   "name": "Монпарнас сиреневый глянцевый",
+   "series": "Монпарнас",
+   "group": "Фиолетовый",
+   "size": [
+    85.0,
+    285.0
+   ],
+   "thickness": 8.5,
+   "surface": "Глянцевая",
+   "roughness": 0.08,
+   "relief": "Гладкая",
+   "pattern": "Майолика",
+   "variability": "V2",
+   "uses": [
+    "walls"
+   ],
+   "color": "#c2b8be",
+   "faces": [
+    "9020-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/9020/"
+  },
+  {
+   "code": "5114",
+   "id": "kerama-5114",
+   "name": "Калейдоскоп фиолетовый матовый",
+   "series": "Калейдоскоп",
+   "group": "Фиолетовый",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "thickness": 6.9,
+   "surface": "Матовая",
+   "roughness": 0.55,
+   "relief": "Гладкая",
+   "pattern": "Моноколор",
+   "variability": "V1",
+   "uses": [
+    "walls"
+   ],
+   "color": "#886993",
+   "faces": [
+    "5114-1.jpg"
+   ],
+   "url": "https://kerama-marazzi.com/catalog/ceramic_tile/5114/"
+  }
+ ]
+}

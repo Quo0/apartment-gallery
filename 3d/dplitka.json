@@ -1,0 +1,2561 @@
+{
+ "source": "3dplitka.ru",
+ "date": "2026-12-08",
+ "tiles": [
+  {
+   "code": "27676",
+   "id": "dplitka-794247",
+   "name": "Blau",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794247.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794247/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#4e4e57"
+  },
+  {
+   "code": "27677",
+   "id": "dplitka-794249",
+   "name": "Glacier",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794249.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794249/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#5c625e"
+  },
+  {
+   "code": "27678",
+   "id": "dplitka-794250",
+   "name": "Grau",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794250.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794250/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#b7b4ad"
+  },
+  {
+   "code": "27679",
+   "id": "dplitka-794251",
+   "name": "Grun",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794251.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794251/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#897e5e"
+  },
+  {
+   "code": "27680",
+   "id": "dplitka-794252",
+   "name": "Minze",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794252.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794252/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#a8a477"
+  },
+  {
+   "code": "27682",
+   "id": "dplitka-794254",
+   "name": "Schwarz",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794254.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794254/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#4b4746"
+  },
+  {
+   "code": "27687",
+   "id": "dplitka-794257",
+   "name": "Band Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794257.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794257/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#765f50"
+  },
+  {
+   "code": "27691",
+   "id": "dplitka-794259",
+   "name": "Blatt Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794259.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794259/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#bdb0a6"
+  },
+  {
+   "code": "27697",
+   "id": "dplitka-794261",
+   "name": "Blume Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794261.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794261/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#978476"
+  },
+  {
+   "code": "27690",
+   "id": "dplitka-794262",
+   "name": "Domino Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794262.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794262/",
+   "price": {
+    "value": 5460,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#90847e"
+  },
+  {
+   "code": "27689",
+   "id": "dplitka-794263",
+   "name": "Domino Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794263.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794263/",
+   "price": {
+    "value": 8256,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#675a55"
+  },
+  {
+   "code": "27696",
+   "id": "dplitka-794264",
+   "name": "Karo Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794264.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794264/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#bfb0ad"
+  },
+  {
+   "code": "27695",
+   "id": "dplitka-794265",
+   "name": "Karo Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794265.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794265/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#7f7b76"
+  },
+  {
+   "code": "27702",
+   "id": "dplitka-794266",
+   "name": "Korola Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794266.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794266/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#b7b0a7"
+  },
+  {
+   "code": "27693",
+   "id": "dplitka-794269",
+   "name": "Mark Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794269.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794269/",
+   "price": {
+    "value": 5460,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#a38165"
+  },
+  {
+   "code": "27700",
+   "id": "dplitka-794270",
+   "name": "Punkt Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794270.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794270/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#3a3330"
+  },
+  {
+   "code": "27699",
+   "id": "dplitka-794271",
+   "name": "Punkt Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794271.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794271/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#9e8270"
+  },
+  {
+   "code": "27686",
+   "id": "dplitka-794272",
+   "name": "Strich Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794272.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794272/",
+   "price": {
+    "value": 8256,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#7a6d6b"
+  },
+  {
+   "code": "27681",
+   "id": "dplitka-794253",
+   "name": "Rose",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794253.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794253/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#d4a591"
+  },
+  {
+   "code": "27692",
+   "id": "dplitka-794258",
+   "name": "Blatt Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794258.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794258/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#b9b3b0"
+  },
+  {
+   "code": "27698",
+   "id": "dplitka-794260",
+   "name": "Blume Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794260.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794260/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#94867d"
+  },
+  {
+   "code": "27694",
+   "id": "dplitka-794268",
+   "name": "Mark Cold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794268.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794268/",
+   "price": {
+    "value": 5460,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#9a8273"
+  },
+  {
+   "code": "27685",
+   "id": "dplitka-794273",
+   "name": "Strich Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794273.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794273/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#715b50"
+  },
+  {
+   "code": "27683",
+   "id": "dplitka-794274",
+   "name": "Terrakotta",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794274.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794274/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#b47043"
+  },
+  {
+   "code": "27701",
+   "id": "dplitka-794267",
+   "name": "Korola Warm",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794267.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794267/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#b19e8f"
+  },
+  {
+   "code": "27684",
+   "id": "dplitka-794255",
+   "name": "Weiss",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794255.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794255/",
+   "price": {
+    "value": 5480,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#faf6f5"
+  },
+  {
+   "code": "27688",
+   "id": "dplitka-794256",
+   "name": "Port Gold",
+   "brand": "Equipe",
+   "series": "Bauhome",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "глянцевая",
+   "roughness": 0.08,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "794256.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-794256/",
+   "price": {
+    "value": 6322,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#bcae9a"
+  },
+  {
+   "code": "HYD_GRC_OC",
+   "id": "dplitka-519705",
+   "name": "Ocean",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "519705.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-519705/",
+   "price": {
+    "value": 4382,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#bbbaba"
+  },
+  {
+   "code": "510194",
+   "id": "dplitka-510194",
+   "name": "Silver",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "510194.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-510194/",
+   "price": {
+    "value": 4382,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#c2bebc"
+  },
+  {
+   "code": "510198",
+   "id": "dplitka-510198",
+   "name": "Ocean",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "510198.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-510198/",
+   "price": {
+    "value": 4382,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#dadce2"
+  },
+  {
+   "code": "510196",
+   "id": "dplitka-510196",
+   "name": "Silver",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "510196.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-510196/",
+   "price": {
+    "value": 4382,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#e8e7e6"
+  },
+  {
+   "code": "510193",
+   "id": "dplitka-510193",
+   "name": "Andy Mix",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "510193.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "color": "#dbd9da"
+  },
+  {
+   "code": "510195",
+   "id": "dplitka-510195",
+   "name": "Ocean",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "510195.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "color": "#e7e7e9"
+  },
+  {
+   "code": "510197",
+   "id": "dplitka-510197",
+   "name": "Oxford Mix",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "510197.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "color": "#e0d9d9"
+  },
+  {
+   "code": "528001",
+   "id": "dplitka-528001",
+   "name": "Grace",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "528001.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "color": "#e3e0e2"
+  },
+  {
+   "code": "528002",
+   "id": "dplitka-528002",
+   "name": "Ocean",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "528002.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "color": "#e5e9f0"
+  },
+  {
+   "code": "528003",
+   "id": "dplitka-528003",
+   "name": "Silver",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "528003.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "color": "#eae9e8"
+  },
+  {
+   "code": "528004",
+   "id": "dplitka-528004",
+   "name": "Ocean",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "528004.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "color": "#ececf0"
+  },
+  {
+   "code": "528005",
+   "id": "dplitka-528005",
+   "name": "Visone",
+   "brand": "Kerlife ceramicas",
+   "series": "Hydraulic",
+   "material": "Керамика",
+   "size": [
+    450.0,
+    450.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "528005.jpg"
+   ],
+   "url": "https://3dplitka.ru/category-510191/",
+   "price": {
+    "value": 97,
+    "currency": "RUB",
+    "from": true
+   },
+   "color": "#dfdad8"
+  },
+  {
+   "code": "781971",
+   "id": "dplitka-781971",
+   "name": "Light Shards",
+   "brand": "Creto",
+   "series": "Cray",
+   "material": "Керамогранит",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "781971.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-781971/",
+   "price": {
+    "value": 2190,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#f2efe7"
+  },
+  {
+   "code": "778789",
+   "id": "dplitka-778789",
+   "name": "Dark",
+   "brand": "Creto",
+   "series": "Cray",
+   "material": "Керамогранит",
+   "size": [
+    600.0,
+    600.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "778789.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-778789/",
+   "price": {
+    "value": 2190,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#221f1c"
+  },
+  {
+   "code": "NB_P0023",
+   "id": "dplitka-778779",
+   "name": "Light",
+   "brand": "Creto",
+   "series": "Cray",
+   "material": "Керамогранит",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "778779.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-778779/",
+   "price": {
+    "value": 1850,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#f8f8f3"
+  },
+  {
+   "code": "NB_P0019",
+   "id": "dplitka-778769",
+   "name": "Calculus",
+   "brand": "Creto",
+   "series": "Cray",
+   "material": "Керамогранит",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "778769.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-778769/",
+   "price": {
+    "value": 1850,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#f2efe9"
+  },
+  {
+   "code": "ND_P0024",
+   "id": "dplitka-778800",
+   "name": "Mix",
+   "brand": "Creto",
+   "series": "Cray",
+   "material": "Керамогранит",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "778800.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-778800/",
+   "price": {
+    "value": 1250,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#e3e1da"
+  },
+  {
+   "code": "NB_P0022",
+   "id": "dplitka-778776",
+   "name": "Dark",
+   "brand": "Creto",
+   "series": "Cray",
+   "material": "Керамогранит",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "778776.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-778776/",
+   "price": {
+    "value": 1850,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#262624"
+  },
+  {
+   "code": "ND_P0021",
+   "id": "dplitka-778795",
+   "name": "Bianco",
+   "brand": "Creto",
+   "series": "Cray",
+   "material": "Керамогранит",
+   "size": [
+    300.0,
+    600.0
+   ],
+   "surface": "полуматовая",
+   "roughness": 0.5,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "778795.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-778795/",
+   "price": {
+    "value": 1190,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#f1eee7"
+  },
+  {
+   "code": "795573",
+   "id": "dplitka-795573",
+   "name": "Nube",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795573.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795573/",
+   "price": {
+    "value": 7494,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#98a0b0"
+  },
+  {
+   "code": "795580",
+   "id": "dplitka-795580",
+   "name": "Grafito",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795580.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795580/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#262623"
+  },
+  {
+   "code": "795584",
+   "id": "dplitka-795584",
+   "name": "Grafito",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795584.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795584/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#262523"
+  },
+  {
+   "code": "795586",
+   "id": "dplitka-795586",
+   "name": "Pardo",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795586.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795586/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#c3b8a4"
+  },
+  {
+   "code": "795576",
+   "id": "dplitka-795576",
+   "name": "Cielo",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795576.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795576/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#a1a6aa"
+  },
+  {
+   "code": "795578",
+   "id": "dplitka-795578",
+   "name": "Cielo",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795578.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795578/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#e1e2e1"
+  },
+  {
+   "code": "795585",
+   "id": "dplitka-795585",
+   "name": "Cielo",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795585.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795585/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#d8d6ce"
+  },
+  {
+   "code": "795575",
+   "id": "dplitka-795575",
+   "name": "Blanco",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795575.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795575/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#fafaf3"
+  },
+  {
+   "code": "795582",
+   "id": "dplitka-795582",
+   "name": "Blanco",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795582.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795582/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#fdfaee"
+  },
+  {
+   "code": "795571",
+   "id": "dplitka-795571",
+   "name": "Nacar",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795571.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795571/",
+   "price": {
+    "value": 7494,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#fcfaf1"
+  },
+  {
+   "code": "795579",
+   "id": "dplitka-795579",
+   "name": "Gris",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795579.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795579/",
+   "price": {
+    "value": 7843,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#d3d0ca"
+  },
+  {
+   "code": "795570",
+   "id": "dplitka-795570",
+   "name": "Humo",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамогранит",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795570.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795570/",
+   "price": {
+    "value": 7494,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#dedad8"
+  },
+  {
+   "code": "795567",
+   "id": "dplitka-795567",
+   "name": "Grey",
+   "brand": "Vives",
+   "series": "Alameda",
+   "material": "Керамика",
+   "size": [
+    200.0,
+    200.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "795567.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795567/",
+   "price": {
+    "value": 7494,
+    "currency": "RUB",
+    "unit": "м²"
+   },
+   "color": "#2f2b28"
+  },
+  {
+   "code": "795533",
+   "id": "dplitka-795533",
+   "name": "Marfil",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795533.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795533/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#d9d4d0"
+  },
+  {
+   "code": "795535",
+   "id": "dplitka-795535",
+   "name": "Ocre",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795535.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795535/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#e4ccac"
+  },
+  {
+   "code": "795538",
+   "id": "dplitka-795538",
+   "name": "Bonnie",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795538.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795538/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#66645e"
+  },
+  {
+   "code": "795542",
+   "id": "dplitka-795542",
+   "name": "Marquee",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795542.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795542/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#5c5955"
+  },
+  {
+   "code": "795543",
+   "id": "dplitka-795543",
+   "name": "Popart",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795543.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795543/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#6d5a45"
+  },
+  {
+   "code": "795527",
+   "id": "dplitka-795527",
+   "name": "Ambar",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795527.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795527/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#906842"
+  },
+  {
+   "code": "795529",
+   "id": "dplitka-795529",
+   "name": "Celeste",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795529.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795529/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#b1b8c3"
+  },
+  {
+   "code": "795544",
+   "id": "dplitka-795544",
+   "name": "Saville",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795544.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795544/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#c9c0b6"
+  },
+  {
+   "code": "795545",
+   "id": "dplitka-795545",
+   "name": "Wha",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795545.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795545/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#686663"
+  },
+  {
+   "code": "795539",
+   "id": "dplitka-795539",
+   "name": "Cavern",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795539.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795539/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#c7cfd9"
+  },
+  {
+   "code": "795531",
+   "id": "dplitka-795531",
+   "name": "Humo",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795531.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795531/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#c6c2bf"
+  },
+  {
+   "code": "795536",
+   "id": "dplitka-795536",
+   "name": "Bethel",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795536.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795536/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#806548"
+  },
+  {
+   "code": "795532",
+   "id": "dplitka-795532",
+   "name": "Marengo",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795532.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795532/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#433e39"
+  },
+  {
+   "code": "795540",
+   "id": "dplitka-795540",
+   "name": "Ferus",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795540.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795540/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#c1aea3"
+  },
+  {
+   "code": "795537",
+   "id": "dplitka-795537",
+   "name": "Bonnie",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795537.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795537/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#bcb5ad"
+  },
+  {
+   "code": "795534",
+   "id": "dplitka-795534",
+   "name": "Nacar",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795534.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795534/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#f5f5f1"
+  },
+  {
+   "code": "795541",
+   "id": "dplitka-795541",
+   "name": "Fluxus",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795541.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795541/",
+   "price": {
+    "value": 182,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#a2784e"
+  },
+  {
+   "code": "795530",
+   "id": "dplitka-795530",
+   "name": "Chocolate",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    150.0,
+    150.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "795530.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-795530/",
+   "price": {
+    "value": 176,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#443323"
+  },
+  {
+   "code": "855346",
+   "id": "dplitka-855346",
+   "name": "Celeste",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855346.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855346/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#b1b8c3"
+  },
+  {
+   "code": "855335",
+   "id": "dplitka-855335",
+   "name": "Leslie",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855335.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855335/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#dfdad2"
+  },
+  {
+   "code": "855334",
+   "id": "dplitka-855334",
+   "name": "Afton",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855334.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855334/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#b7a490"
+  },
+  {
+   "code": "855348",
+   "id": "dplitka-855348",
+   "name": "Humo",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855348.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855348/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#c6c2bf"
+  },
+  {
+   "code": "855350",
+   "id": "dplitka-855350",
+   "name": "Marfil",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855350.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855350/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#d9d4d0"
+  },
+  {
+   "code": "855337",
+   "id": "dplitka-855337",
+   "name": "Flaps",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855337.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855337/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#f1eee7"
+  },
+  {
+   "code": "855338",
+   "id": "dplitka-855338",
+   "name": "Marengo",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855338.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855338/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#615f5b"
+  },
+  {
+   "code": "855340",
+   "id": "dplitka-855340",
+   "name": "Marengo",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855340.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855340/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#867669"
+  },
+  {
+   "code": "855351",
+   "id": "dplitka-855351",
+   "name": "Nacar",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855351.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855351/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#f5f5f1"
+  },
+  {
+   "code": "855336",
+   "id": "dplitka-855336",
+   "name": "Nimbin",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855336.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855336/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#bcbec1"
+  },
+  {
+   "code": "855352",
+   "id": "dplitka-855352",
+   "name": "Ocre",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855352.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855352/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#e4ccac"
+  },
+  {
+   "code": "855341",
+   "id": "dplitka-855341",
+   "name": "Harris",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855341.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855341/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#a5a9ae"
+  },
+  {
+   "code": "855339",
+   "id": "dplitka-855339",
+   "name": "Nacar",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855339.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855339/",
+   "price": {
+    "value": 580,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#f8f7f5"
+  },
+  {
+   "code": "855345",
+   "id": "dplitka-855345",
+   "name": "Ambar",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855345.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855345/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#906842"
+  },
+  {
+   "code": "855347",
+   "id": "dplitka-855347",
+   "name": "Chocolate",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамогранит",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "матовая",
+   "roughness": 0.55,
+   "uses": [
+    "floors",
+    "walls"
+   ],
+   "faces": [
+    "855347.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855347/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#906842"
+  },
+  {
+   "code": "855349",
+   "id": "dplitka-855349",
+   "name": "Mix",
+   "brand": "Vives",
+   "series": "Pop Tile",
+   "material": "Керамика",
+   "size": [
+    293.0,
+    293.0
+   ],
+   "surface": "глянцевая",
+   "roughness": 0.08,
+   "uses": [
+    "walls"
+   ],
+   "faces": [
+    "855349.jpg"
+   ],
+   "url": "https://3dplitka.ru/product-855349/",
+   "price": {
+    "value": 556,
+    "currency": "RUB",
+    "unit": "шт"
+   },
+   "color": "#433e39"
+  }
+ ]
+}
